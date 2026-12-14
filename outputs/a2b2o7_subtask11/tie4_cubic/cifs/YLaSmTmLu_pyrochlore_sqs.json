@@ -1,0 +1,8 @@
+{
+  "geometry": "5x2x2",
+  "sqs_objective": 0.80078125,
+  "n_cations": 640,
+  "n_oxygen": 1120,
+  "n_atoms": 1760,
+  "iterations": 100000
+}

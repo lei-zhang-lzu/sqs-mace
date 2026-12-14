@@ -1,0 +1,21 @@
+{
+  "tag": "py_lasm_n1_r07",
+  "energy": -828.9321899414062,
+  "per_cation": -25.904130935668945,
+  "n_atoms": 88,
+  "n_cation": 32,
+  "atomic_fmax": 0.028082646429538727,
+  "steps": 23,
+  "converged": true,
+  "volume": 1231.5911379503211,
+  "volume_per_cation": 38.487223060947535,
+  "lengths": [
+    10.718907769949594,
+    10.719277644014113,
+    10.71890783511874
+  ],
+  "min_distance": 2.0791170729484536,
+  "model": "mace-mpa-0-medium",
+  "dtype": "float32",
+  "fmax_target": 0.05
+}

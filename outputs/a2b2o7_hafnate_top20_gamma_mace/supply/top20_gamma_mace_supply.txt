@@ -1,0 +1,72 @@
+这些图怎么来的
+
+对象：Fan 盒内、硬门「至少 2 个大半径 RE（La/Sm/Gd）且至少 1 个小半径 RE（Y/Yb/Lu）」后，
+按 A 位质量无序度 Gamma_M 降序取前 20 条等摩尔 (RE)2Hf2O7。
+
+能量：MACE medium-mpa-0，float32，FrechetCellFilter + LBFGS，fmax=0.05 eV/A，最多 120 步。
+轻量双相胞：五元母相约 110 原子（40 阳离子）；三元碎片约 66 原子，二元约 110 原子。
+每条组成算：母相萤石、母相烧绿石、2+3 与 3+2 的大端烧绿石 + 小端萤石。
+切分按 Shannon CN8 半径：大端进 pyro，小端进 fluorite。
+
+定义：
+  dE_F-P = E(母相萤石) - E(母相烧绿石)，单位 meV/cation；正值表示烧绿石更低。
+  mix = x E_P(大) + (1-x) E_F(小)；2+3 取 x=0.4，3+2 取 x=0.6。
+  mix-P = mix - E(母相烧绿石)；正值表示拆分比单相烧绿石高（焓不驱动双相）。
+  dE_PF = min(E_F,E_P) - mix；负值表示相对最优单相，拆分仍不利。
+
+
+声子无序散射（完整 Abeles/Wan 点缺陷）：
+  Gamma_Abeles = sum x_i[(dM/M)^2 + (2/9)(6.4*gamma_G*(1+nu)/(1-nu))^2 (dR/R)^2]
+  默认 nu=0.25，gamma_G=1.5（文献取值扫描，非实测 kappa 拟合）。
+  对每条组成用 MACE 最优拆分的大/小端半胞计算 Gamma，
+  再做体积加权 halves_Gamma；Gamma 越大表示无序散射越强、低 kappa 代理越靠前。
+  参考：Abeles 1963；Sci. Rep. 2024；arXiv:2405.15078（HE 简化式作对照）。
+
+图中英文标题；读图与结论用中文。
+
+T1  读图：横轴是 Gamma_M 名次，柱高是 A 位质量无序度。橙色为样例 LaSmGdYLu。 结论：硬门后按低热导代理排序；第 1 名 YLaGdYbLu，样例排第 20。 这张图只反映质量无序，不是熔点，也不是双相焓。
+
+T2  读图：柱高是母相 E(萤石)-E(烧绿石)，单位 meV/cation。正值=烧绿石更低。 结论：20 条全部为正，约 +160 到 +300 meV/cation。 在本短名单里，单相烧绿石相对单相萤石全面占优。
+
+T3  读图：每条组成两根柱：蓝=2+3 的 mix-P，橙=3+2 的 mix-P，单位 meV/cation。 结论：全部为正，拆分都高于母相烧绿石。多数组成 3+2 低于 2+3（16/20）。 最接近零的是 YLaGdTmLu 与 YLaSmTmLu 的 3+2（约 +3 与 +5）。
+
+T4  读图：按各组成「更优拆法」的 mix-P 升序排列；越靠左越接近双相焓。 结论：没有一条 mix-P 变负。前列仍是含 Tm+Lu 的 3+2。 LaSmGdYLu 的更优拆法是 3+2，约 +42 meV/cation，处于中游。
+
+T5  读图：横轴 Gamma_M，纵轴更优拆法的 mix-P。颜色区分 3+2（橙）与 2+3（蓝）。 结论：高 Gamma_M 并不自动对应更低的拆分惩罚。 低热导代理与双相焓是两道闸，不能乘成一个标量最优。
+
+K1  读图：横轴为假定 Gruneisen gamma_G，纵轴为点缺陷 Gamma。 红=LaSmGdYLu 单相 Abeles/Wan；蓝=3+2 加权半胞；绿=HE 简化式。 结论：完整式下应变/尺寸项可占主；gamma_G=1.5 时单相 Gamma约 0.235， 3+2 加权约 0.113（约母相 48%）。不是绝对 W/mK。
+
+K2  读图：按各组成 MACE 最优拆分的加权半胞 Gamma_Abeles 排序； 越靠上/数值越大，无序散射越强，低 kappa 代理越靠前。红为 LaSmGdYLu。 结论：短名单内低 kappa 代理前列为 YLaGdDyLu、YLaGdHoLu、YLaSmDyLu 等； LaSmGdYLu 约第 16 名。仅作相对排序，假设本底 Umklapp 相近。
+
+总结
+
+筛选：Fan + >=2 {La,Sm,Gd} + >=1 {Y,Yb,Lu}，再按 Gamma_M 取前 20。
+计算：轻量胞 MACE medium-mpa-0 float32；68 个独特胞全部弛豫。
+
+从图得出的结论：
+1. 20 条母相全部是烧绿石低于萤石（约 160-300 meV/cation）。
+2. 20 条的 2+3 与 3+2 拆分相对母相烧绿石全部为正；焓不支持自发 P+F。
+3. 16/20 更偏向 3+2；4 条含双 Yb 小端的组成反而 2+3 略好。
+4. 拆分惩罚最小：YLaGdTmLu 3+2（+2.7）、YLaSmTmLu 3+2（+5.2）meV/cation。
+5. 样例 LaSmGdYLu：3+2 +41.7，2+3 +69.8；与先前大胞同序，但轻量胞数值不同。
+6. Gamma_M 高不等于 mix-P 低；低热导预筛与双相焓要分开报。
+
+7. 声子散射采用 Abeles/Wan 完整式（非 Gamma_M+Gamma_r 直加）；
+   gamma_G=1.5、nu=0.25。Gamma 越大越偏低 kappa（代理）。
+8. 按最优拆分加权 Gamma：低 kappa 代理前三为 YLaGdDyLu、YLaGdHoLu、YLaSmDyLu；
+   LaSmGdYLu 约第 16/20。未含相界 Kapitza，不是实测 W/mK。
+
+限制：轻量胞、0 K 附近、按半径切分、无界面与烧结动力学；不能写成实验双相名单。
+
+表头数字（meV/cation）：
+  #3 YLaGdTmLu  best=3+2  mix-P=+2.7  2+3=+24.7  3+2=+2.7
+  #4 YLaSmTmLu  best=3+2  mix-P=+5.2  2+3=+28.4  3+2=+5.2
+  #5 YLaGdErLu  best=3+2  mix-P=+34.3  2+3=+116.4  3+2=+34.3
+  样例 LaSmGdYLu: best=3+2  mix-P=+41.7  2+3=+69.8  3+2=+41.7
+  独特胞数 68；完成拆分记录 40。
+
+声子散射代理（Abeles/Wan，halves_Gamma，越大越偏低 kappa）：
+  kappa代理#1 YLaGdDyLu 3+2  Gamma_halves=0.1522
+  kappa代理#2 YLaGdHoLu 3+2  Gamma_halves=0.1452
+  kappa代理#3 YLaSmDyLu 3+2  Gamma_halves=0.1413
+  样例 LaSmGdYLu: kappa代理#16/20  Gamma_halves=0.1130  Gamma_parent=0.2346

@@ -1,0 +1,207 @@
+{
+  "model": "mace-mpa-0-medium",
+  "method": "pymatgen PhaseDiagram (GCLP / convex hull), closed system",
+  "note": "Entries are the MACE cells already relaxed for this project: HfO2, RE2O3, four half-cell SQS, and two five-element parents. Elemental terminals are zero-energy references so pymatgen can build the hull; only relative stability among the MACE oxides/cells is meaningful. Phases outside this set are missing. Oxygen chemical potential is not scanned.",
+  "target_formula": "La2 Sm2 Gd2 Y2 Lu2 Hf10 O35",
+  "n_cations_in_target": 20.0,
+  "entries": [
+    {
+      "name": "HfO2",
+      "formula": "HfO2",
+      "energy": -970.0316772460938,
+      "eV_per_cation": -30.31348991394043
+    },
+    {
+      "name": "Y2O3_mean",
+      "formula": "Y2O3",
+      "energy": -717.2737274169922,
+      "eV_per_cation": -22.414803981781006
+    },
+    {
+      "name": "La2O3_mean",
+      "formula": "La2O3",
+      "energy": -664.8670043945312,
+      "eV_per_cation": -20.7770938873291
+    },
+    {
+      "name": "Sm2O3_mean",
+      "formula": "Sm2O3",
+      "energy": -653.4584808349609,
+      "eV_per_cation": -20.42057752609253
+    },
+    {
+      "name": "Gd2O3_mean",
+      "formula": "Gd2O3",
+      "energy": -954.2040100097656,
+      "eV_per_cation": -29.818875312805176
+    },
+    {
+      "name": "Lu2O3_mean",
+      "formula": "Lu2O3",
+      "energy": -667.3897705078125,
+      "eV_per_cation": -20.85593032836914
+    },
+    {
+      "name": "LaSm_pyrochlore_sqs",
+      "formula": "LaSmHf2O7",
+      "energy": -6631.5263671875,
+      "eV_per_cation": -25.904399871826172
+    },
+    {
+      "name": "YGdLu_fluorite_sqs",
+      "formula": "Gd2Y2Lu2Hf6O21",
+      "energy": -2960.414794921875,
+      "eV_per_cation": -27.41124810112847
+    },
+    {
+      "name": "LaSmGd_pyrochlore_sqs",
+      "formula": "La2Sm2Gd2Hf6O21",
+      "energy": -23691.24609375,
+      "eV_per_cation": -27.420423719618057
+    },
+    {
+      "name": "YLu_fluorite_sqs",
+      "formula": "YLuHf2O7",
+      "energy": -2820.7109375,
+      "eV_per_cation": -26.11769386574074
+    },
+    {
+      "name": "parent_fluorite",
+      "formula": "La2Sm2Gd2Y2Lu2Hf10O35",
+      "energy": -13362.111328125,
+      "eV_per_cation": -26.72422265625
+    },
+    {
+      "name": "parent_pyrochlore",
+      "formula": "La2Sm2Gd2Y2Lu2Hf10O35",
+      "energy": -17235.083984375,
+      "eV_per_cation": -26.92981872558594
+    }
+  ],
+  "stable_entries": [
+    {
+      "name": "Sm2O3_mean",
+      "formula": "Sm2O3",
+      "eV_per_cation": -20.42057752609253
+    },
+    {
+      "name": "LaSm_pyrochlore_sqs",
+      "formula": "LaSmHf2O7",
+      "eV_per_cation": -25.904399871826172
+    },
+    {
+      "name": "Y2O3_mean",
+      "formula": "Y2O3",
+      "eV_per_cation": -22.414803981781006
+    },
+    {
+      "name": "parent_pyrochlore",
+      "formula": "La2Sm2Gd2Y2Lu2Hf10O35",
+      "eV_per_cation": -26.92981872558594
+    },
+    {
+      "name": "YLu_fluorite_sqs",
+      "formula": "YLuHf2O7",
+      "eV_per_cation": -26.11769386574074
+    },
+    {
+      "name": "HfO2",
+      "formula": "HfO2",
+      "eV_per_cation": -30.31348991394043
+    },
+    {
+      "name": "La2O3_mean",
+      "formula": "La2O3",
+      "eV_per_cation": -20.7770938873291
+    },
+    {
+      "name": "LaSmGd_pyrochlore_sqs",
+      "formula": "La2Sm2Gd2Hf6O21",
+      "eV_per_cation": -27.420423719618057
+    },
+    {
+      "name": "Gd2O3_mean",
+      "formula": "Gd2O3",
+      "eV_per_cation": -29.818875312805176
+    },
+    {
+      "name": "Lu2O3_mean",
+      "formula": "Lu2O3",
+      "eV_per_cation": -20.85593032836914
+    }
+  ],
+  "at_target": {
+    "parent_pyrochlore": {
+      "label": "parent_pyrochlore",
+      "energy": -538.5963745117188,
+      "eV_per_cation": -26.92981872558594,
+      "hull_energy": -538.5963745117188,
+      "e_above_hull_eV_per_atom": 0.0,
+      "e_above_hull_meV_per_atom": 0.0,
+      "e_above_hull_meV_per_cation": 0.0,
+      "decomposition": [
+        {
+          "name": "parent_pyrochlore",
+          "formula": "La2Sm2Gd2Y2Lu2Hf10O35",
+          "amount": 1.0,
+          "eV_per_cation": -26.92981872558594
+        }
+      ]
+    },
+    "parent_fluorite": {
+      "label": "parent_fluorite",
+      "energy": -534.484453125,
+      "eV_per_cation": -26.72422265625,
+      "hull_energy": -538.5963745117188,
+      "e_above_hull_eV_per_atom": 0.07476220703125058,
+      "e_above_hull_meV_per_atom": 74.76220703125058,
+      "e_above_hull_meV_per_cation": 205.5960693359391,
+      "decomposition": [
+        {
+          "name": "parent_pyrochlore",
+          "formula": "La2Sm2Gd2Y2Lu2Hf10O35",
+          "amount": 1.0,
+          "eV_per_cation": -26.92981872558594
+        }
+      ]
+    },
+    "split_2p3_sqs": {
+      "label": "split_2p3_sqs",
+      "energy": -536.170176188151,
+      "eV_per_cation": -26.80850880940755,
+      "hull_energy": -538.5963745117188,
+      "e_above_hull_eV_per_atom": 0.04411269679214058,
+      "e_above_hull_meV_per_atom": 44.11269679214058,
+      "e_above_hull_meV_per_cation": 121.3099161783866,
+      "decomposition": [
+        {
+          "name": "parent_pyrochlore",
+          "formula": "La2Sm2Gd2Y2Lu2Hf10O35",
+          "amount": 1.0,
+          "eV_per_cation": -26.92981872558594
+        }
+      ]
+    },
+    "split_3p2_sqs": {
+      "label": "split_3p2_sqs",
+      "energy": -537.9866355613426,
+      "eV_per_cation": -26.89933177806713,
+      "hull_energy": -538.5963745117188,
+      "e_above_hull_eV_per_atom": 0.011086162734111227,
+      "e_above_hull_meV_per_atom": 11.086162734111227,
+      "e_above_hull_meV_per_cation": 30.486947518805874,
+      "decomposition": [
+        {
+          "name": "parent_pyrochlore",
+          "formula": "La2Sm2Gd2Y2Lu2Hf10O35",
+          "amount": 1.0,
+          "eV_per_cation": -26.92981872558594
+        }
+      ]
+    }
+  },
+  "split_vs_parent_pyrochlore_meV_per_cation": {
+    "2+3": 121.3099161783866,
+    "3+2": 30.48694751880987
+  }
+}

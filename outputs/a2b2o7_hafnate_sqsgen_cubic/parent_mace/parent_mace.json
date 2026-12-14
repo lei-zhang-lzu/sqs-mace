@@ -1,0 +1,44 @@
+{
+  "fluorite": {
+    "cif_init": "outputs/a2b2o7_hafnate_sqsgen_cubic/parent_mace/LaSmGdYLu_fluorite_mace.cif",
+    "cif_relaxed": "outputs/a2b2o7_hafnate_sqsgen_cubic/parent_mace/LaSmGdYLu_fluorite_mace.cif",
+    "atoms": 1375,
+    "n_cations": 500,
+    "oxygen_cn": {
+      "Hf": 6.875,
+      "La": 7.0,
+      "Y": 6.75
+    },
+    "eV": -13362.111328125,
+    "eV_per_cation": -26.72422265625,
+    "atomic_fmax": 0.04568606987595558,
+    "steps": 111,
+    "converged": true,
+    "fmax_target": 0.05,
+    "model": "mace-mpa-0-medium",
+    "dtype": "float32",
+    "cell_relaxation": "FrechetCellFilter",
+    "cell_note": "5x5x5 cubic, continued from the previous MACE cell"
+  },
+  "pyrochlore": {
+    "cif_init": "outputs/a2b2o7_hafnate_sqsgen_cubic/parent_mace/LaSmGdYLu_pyrochlore_5x2x2_init.cif",
+    "cif_relaxed": "outputs/a2b2o7_hafnate_sqsgen_cubic/parent_mace/LaSmGdYLu_pyrochlore_mace.cif",
+    "atoms": 1760,
+    "n_cations": 640,
+    "oxygen_cn": {
+      "Hf": 6.0,
+      "La": 8.0,
+      "Y": 8.0
+    },
+    "eV": -17235.083984375,
+    "eV_per_cation": -26.92981872558594,
+    "atomic_fmax": 0.04867838695645332,
+    "steps": 130,
+    "converged": true,
+    "fmax_target": 0.05,
+    "model": "mace-mpa-0-medium",
+    "dtype": "float32",
+    "cell_relaxation": "FrechetCellFilter",
+    "cell_note": "5x2x2; the 5x5x5 cell is 11000 atoms and does not fit in 16 GB"
+  }
+}

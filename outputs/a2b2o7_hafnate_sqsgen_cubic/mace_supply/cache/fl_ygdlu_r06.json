@@ -1,0 +1,21 @@
+{
+  "tag": "fl_ygdlu_r06",
+  "energy": -2971.464599609375,
+  "per_cation": -27.513561107494212,
+  "n_atoms": 297,
+  "n_cation": 108,
+  "atomic_fmax": 0.0562848336994648,
+  "steps": 200,
+  "converged": false,
+  "volume": 3887.9127951038386,
+  "volume_per_cation": 35.99919254725776,
+  "lengths": [
+    15.7348095214633,
+    15.740569336423087,
+    15.699533538730671
+  ],
+  "min_distance": 1.910766510104298,
+  "model": "mace-mpa-0-medium",
+  "dtype": "float32",
+  "fmax_target": 0.05
+}

@@ -1,0 +1,15 @@
+[2026-11-28T17:17:24+08:00] /mnt/f/Users/lzu/anaconda3/python.exe F:/cursor_project/cursor_project/SQS_MACE/scripts/a2b2o7_hafnate.py --queue F:/cursor_project/cursor_project/SQS_MACE/runs/smoke3/queue/part_01.csv --out F:/cursor_project/cursor_project/SQS_MACE/runs/smoke3 --device cuda --sqs-trials 400 --seed 0
+YHoErYbLu_pyrochlore: 40 cat + 70 O (110 atoms, pyrochlore_Fd-3m, O/M=1.750)
+YHoErYbLu_fluorite: 40 cat + 70 O (110 atoms, fluorite_sqs, O/M=1.750)
+LaSmGdYLu_pyrochlore: 40 cat + 70 O (110 atoms, pyrochlore_Fd-3m, O/M=1.750)
+LaSmGdYLu_fluorite: 40 cat + 70 O (110 atoms, fluorite_sqs, O/M=1.750)
+Loading MACE medium-mpa-0 on cuda ...
+Traceback (most recent call last):
+  File "F:\cursor_project\cursor_project\SQS_MACE\scripts\a2b2o7_hafnate.py", line 499, in <module>
+    main()
+    ~~~~^^
+  File "F:\cursor_project\cursor_project\SQS_MACE\scripts\a2b2o7_hafnate.py", line 398, in main
+    calc = get_mace(device, args.model_path, dtype=dtype)
+  File "F:\cursor_project\cursor_project\SQS_MACE\scripts\he_ceramic_fluorite_sqs.py", line 436, in get_mace
+    from mace.calculators import mace_mp
+ModuleNotFoundError: No module named 'mace'

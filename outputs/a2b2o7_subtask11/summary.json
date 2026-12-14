@@ -1,0 +1,30 @@
+{
+  "subtask": "1.1",
+  "target": "A-site pentanary rare-earth hafnate, (RE)2Hf2O7",
+  "A_pool": [
+    "Y",
+    "La",
+    "Sm",
+    "Gd",
+    "Dy",
+    "Ho",
+    "Er",
+    "Tm",
+    "Yb",
+    "Lu"
+  ],
+  "B": "Hf",
+  "n_formulas": 252,
+  "n_defect_fluorite": 149,
+  "n_pyrochlore": 103,
+  "delta_S_mix_A_over_R": 1.6094379124341003,
+  "named_in_proposal_absent_from_table": [
+    "Ta",
+    "V",
+    "Ti",
+    "Nd",
+    "Eu"
+  ],
+  "not_in_this_step": "Mixing enthalpy is a later DFT descriptor. Neutron absorption, reaction-chain length and swelling are not in the property table.",
+  "note": "Subtask 1.1 fixes B = Hf and takes every combination of five A-site trivalent cations that have a CN=8 radius. Lu and Tm are included. Defect fluorite and pyrochlore are both kept. Ta, V, Ti, Nd and Eu are named in the proposal and are not in element_properties.json."
+}

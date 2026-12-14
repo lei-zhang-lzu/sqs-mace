@@ -1,0 +1,1512 @@
+{
+  "ends": {
+    "Hf": -30.31348991394043,
+    "Y": -22.414803981781006,
+    "La": -20.7770938873291,
+    "Sm": -20.42057752609253,
+    "Gd": -29.818875312805176,
+    "Lu": -20.85593032836914
+  },
+  "ends_fmax_max": 0.06881757080554962,
+  "rows": [
+    {
+      "key": "py_lasm_n1",
+      "label": "(LaSm)2Hf2O7 pyrochlore, 88 atoms",
+      "ready": true,
+      "sqs": {
+        "tag": "py_lasm_n1_sqs",
+        "energy": -828.9382934570312,
+        "per_cation": -25.904321670532227,
+        "n_atoms": 88,
+        "n_cation": 32,
+        "atomic_fmax": 0.04797546565532684,
+        "steps": 22,
+        "converged": true,
+        "volume": 1231.984184108631,
+        "volume_per_cation": 38.49950575339472,
+        "lengths": [
+          10.720473518270929,
+          10.720473410582768,
+          10.719566662553401
+        ],
+        "min_distance": 2.0782788768758547,
+        "model": "mace-mpa-0-medium",
+        "dtype": "float32",
+        "fmax_target": 0.05,
+        "mixing": -43.24075646059166,
+        "fractions": {
+          "Hf": 0.5,
+          "La": 0.25,
+          "Sm": 0.25
+        }
+      },
+      "random": [
+        {
+          "tag": "py_lasm_n1_r00",
+          "energy": -828.947265625,
+          "per_cation": -25.90460205078125,
+          "n_atoms": 88,
+          "n_cation": 32,
+          "atomic_fmax": 0.038107626140117645,
+          "steps": 23,
+          "converged": true,
+          "volume": 1232.097940665299,
+          "volume_per_cation": 38.50306064579059,
+          "lengths": [
+            10.720807820072784,
+            10.720647566452865,
+            10.720047756763712
+          ],
+          "min_distance": 2.0758529331917552,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.267809042032965,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n1_r01",
+          "energy": -828.9519653320312,
+          "per_cation": -25.904748916625977,
+          "n_atoms": 88,
+          "n_cation": 32,
+          "atomic_fmax": 0.0386994443833828,
+          "steps": 25,
+          "converged": true,
+          "volume": 1232.254794183141,
+          "volume_per_cation": 38.50796231822316,
+          "lengths": [
+            10.720747717153877,
+            10.721499005161627,
+            10.720621141369786
+          ],
+          "min_distance": 2.0757547858614207,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.28197944183555,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n1_r02",
+          "energy": -828.9447021484375,
+          "per_cation": -25.904521942138672,
+          "n_atoms": 88,
+          "n_cation": 32,
+          "atomic_fmax": 0.03843916580080986,
+          "steps": 23,
+          "converged": true,
+          "volume": 1232.128828108542,
+          "volume_per_cation": 38.504025878391936,
+          "lengths": [
+            10.721087178254164,
+            10.720704652405658,
+            10.71997993531662
+          ],
+          "min_distance": 2.071719678567826,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.260079733049736,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n1_r03",
+          "energy": -828.9327392578125,
+          "per_cation": -25.90414810180664,
+          "n_atoms": 88,
+          "n_cation": 32,
+          "atomic_fmax": 0.033231522887945175,
+          "steps": 22,
+          "converged": true,
+          "volume": 1232.0788763694165,
+          "volume_per_cation": 38.50246488654427,
+          "lengths": [
+            10.720308932438504,
+            10.72071976702262,
+            10.72030890269426
+          ],
+          "min_distance": 2.078358079990446,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.224009624461324,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n1_r04",
+          "energy": -828.9426879882812,
+          "per_cation": -25.90445899963379,
+          "n_atoms": 88,
+          "n_cation": 32,
+          "atomic_fmax": 0.038828544318675995,
+          "steps": 23,
+          "converged": true,
+          "volume": 1231.9225632039002,
+          "volume_per_cation": 38.49758010012188,
+          "lengths": [
+            10.719879489822658,
+            10.71982667895391,
+            10.720270771152805
+          ],
+          "min_distance": 2.0760964662933254,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.25400670456291,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n1_r05",
+          "energy": -828.9527587890625,
+          "per_cation": -25.904773712158203,
+          "n_atoms": 88,
+          "n_cation": 32,
+          "atomic_fmax": 0.04315110296010971,
+          "steps": 23,
+          "converged": true,
+          "volume": 1232.3850048182194,
+          "volume_per_cation": 38.512031400569356,
+          "lengths": [
+            10.720042643850691,
+            10.722087641168333,
+            10.721870440392877
+          ],
+          "min_distance": 2.073132199148534,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.28437184699703,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n1_r06",
+          "energy": -828.9384765625,
+          "per_cation": -25.904327392578125,
+          "n_atoms": 88,
+          "n_cation": 32,
+          "atomic_fmax": 0.04795460030436516,
+          "steps": 22,
+          "converged": true,
+          "volume": 1231.9843026065912,
+          "volume_per_cation": 38.499509456455975,
+          "lengths": [
+            10.720473937261277,
+            10.719566960282238,
+            10.720473725021778
+          ],
+          "min_distance": 2.0782784934111906,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.24130855409046,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n1_r07",
+          "energy": -828.9321899414062,
+          "per_cation": -25.904130935668945,
+          "n_atoms": 88,
+          "n_cation": 32,
+          "atomic_fmax": 0.028082646429538727,
+          "steps": 23,
+          "converged": true,
+          "volume": 1231.5911379503211,
+          "volume_per_cation": 38.487223060947535,
+          "lengths": [
+            10.718907769949594,
+            10.719277644014113,
+            10.71890783511874
+          ],
+          "min_distance": 2.0791170729484536,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.22235334396492,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n1_r08",
+          "energy": -828.95751953125,
+          "per_cation": -25.904922485351562,
+          "n_atoms": 88,
+          "n_cation": 32,
+          "atomic_fmax": 0.03890523687005043,
+          "steps": 25,
+          "converged": true,
+          "volume": 1232.3056694006189,
+          "volume_per_cation": 38.50955216876934,
+          "lengths": [
+            10.720956540482574,
+            10.721397292027508,
+            10.720956522897577
+          ],
+          "min_distance": 2.077923790301259,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.29872627796589,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n1_r09",
+          "energy": -828.9591064453125,
+          "per_cation": -25.904972076416016,
+          "n_atoms": 88,
+          "n_cation": 32,
+          "atomic_fmax": 0.047773923724889755,
+          "steps": 22,
+          "converged": true,
+          "volume": 1232.1214606557269,
+          "volume_per_cation": 38.503795645491465,
+          "lengths": [
+            10.719964649860072,
+            10.721119632192508,
+            10.72062338229068
+          ],
+          "min_distance": 2.073459925749735,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.30351108828884,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n1_r10",
+          "energy": -828.951904296875,
+          "per_cation": -25.904747009277344,
+          "n_atoms": 88,
+          "n_cation": 32,
+          "atomic_fmax": 0.038711391389369965,
+          "steps": 25,
+          "converged": true,
+          "volume": 1232.2550232627832,
+          "volume_per_cation": 38.507969476961975,
+          "lengths": [
+            10.720621760869145,
+            10.721499659129641,
+            10.720748436722587
+          ],
+          "min_distance": 2.0757547079273926,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.28179541066929,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n1_r11",
+          "energy": -828.9505615234375,
+          "per_cation": -25.904705047607422,
+          "n_atoms": 88,
+          "n_cation": 32,
+          "atomic_fmax": 0.04711822792887688,
+          "steps": 23,
+          "converged": true,
+          "volume": 1231.7720474745056,
+          "volume_per_cation": 38.4928764835783,
+          "lengths": [
+            10.720299596005969,
+            10.71941351275593,
+            10.718953879368339
+          ],
+          "min_distance": 2.074324195007949,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.277746725011404,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        }
+      ],
+      "random_mean": -25.904588222503662,
+      "random_mixing": -43.266474816077526,
+      "sqs_mixing": -43.24075646059166
+    },
+    {
+      "key": "py_lasm_n2",
+      "label": "(LaSm)2Hf2O7 pyrochlore, 704 atoms",
+      "ready": true,
+      "sqs": {
+        "tag": "py_lasm_n2_sqs",
+        "energy": -6631.5263671875,
+        "per_cation": -25.904399871826172,
+        "n_atoms": 704,
+        "n_cation": 256,
+        "atomic_fmax": 0.0427476167678833,
+        "steps": 68,
+        "converged": true,
+        "volume": 9863.243577601519,
+        "volume_per_cation": 38.528295225005934,
+        "lengths": [
+          21.445058869757357,
+          21.446078075318955,
+          21.445917618885527
+        ],
+        "min_distance": 2.070118363373071,
+        "model": "mace-mpa-0-medium",
+        "dtype": "float32",
+        "fmax_target": 0.05,
+        "mixing": -43.24830173840862,
+        "fractions": {
+          "Hf": 0.5,
+          "La": 0.25,
+          "Sm": 0.25
+        }
+      },
+      "random": [
+        {
+          "tag": "py_lasm_n2_r00",
+          "energy": -6631.521484375,
+          "per_cation": -25.904380798339844,
+          "n_atoms": 704,
+          "n_cation": 256,
+          "atomic_fmax": 0.0482451431453228,
+          "steps": 66,
+          "converged": true,
+          "volume": 9863.203567526138,
+          "volume_per_cation": 38.528138935648975,
+          "lengths": [
+            21.4458597153221,
+            21.445640994881977,
+            21.445466955821438
+          ],
+          "min_distance": 2.0681694557475643,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.246461426745945,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n2_r01",
+          "energy": -6631.548828125,
+          "per_cation": -25.90448760986328,
+          "n_atoms": 704,
+          "n_cation": 256,
+          "atomic_fmax": 0.048435088247060776,
+          "steps": 67,
+          "converged": true,
+          "volume": 9862.03247853862,
+          "volume_per_cation": 38.523564369291485,
+          "lengths": [
+            21.444337983297718,
+            21.445392076550863,
+            21.444691116849874
+          ],
+          "min_distance": 2.064798040082054,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.256767172056925,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n2_r02",
+          "energy": -6631.501953125,
+          "per_cation": -25.90430450439453,
+          "n_atoms": 704,
+          "n_cation": 256,
+          "atomic_fmax": 0.04714245721697807,
+          "steps": 68,
+          "converged": true,
+          "volume": 9863.617959356929,
+          "volume_per_cation": 38.529757653738,
+          "lengths": [
+            21.446570188671927,
+            21.444649345319327,
+            21.44664910120199
+          ],
+          "min_distance": 2.071509370183883,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.23910018009525,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n2_r03",
+          "energy": -6631.53466796875,
+          "per_cation": -25.90443229675293,
+          "n_atoms": 704,
+          "n_cation": 256,
+          "atomic_fmax": 0.04202302172780037,
+          "steps": 66,
+          "converged": true,
+          "volume": 9865.500583626495,
+          "volume_per_cation": 38.537111654791,
+          "lengths": [
+            21.44732512097305,
+            21.447209369053773,
+            21.447427227789447
+          ],
+          "min_distance": 2.0692215396314237,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.25143026823517,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n2_r04",
+          "energy": -6631.56494140625,
+          "per_cation": -25.904550552368164,
+          "n_atoms": 704,
+          "n_cation": 256,
+          "atomic_fmax": 0.04628882184624672,
+          "steps": 68,
+          "converged": true,
+          "volume": 9863.72672471861,
+          "volume_per_cation": 38.53018251843207,
+          "lengths": [
+            21.446164710715284,
+            21.446212757638765,
+            21.445727602124173
+          ],
+          "min_distance": 2.0644041262915076,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.26284020054375,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n2_r05",
+          "energy": -6631.49755859375,
+          "per_cation": -25.904287338256836,
+          "n_atoms": 704,
+          "n_cation": 256,
+          "atomic_fmax": 0.049503128975629807,
+          "steps": 67,
+          "converged": true,
+          "volume": 9863.49575601759,
+          "volume_per_cation": 38.52928029694371,
+          "lengths": [
+            21.445588902964527,
+            21.44615817946322,
+            21.445855999174285
+          ],
+          "min_distance": 2.0688245139482966,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.237443899598844,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n2_r06",
+          "energy": -6631.51171875,
+          "per_cation": -25.904342651367188,
+          "n_atoms": 704,
+          "n_cation": 256,
+          "atomic_fmax": 0.05033779516816139,
+          "steps": 67,
+          "converged": true,
+          "volume": 9862.394970133599,
+          "volume_per_cation": 38.52498035208437,
+          "lengths": [
+            21.444953815817954,
+            21.44547124594127,
+            21.444784317720394
+          ],
+          "min_distance": 2.069977030254263,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.2427808034206,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        },
+        {
+          "tag": "py_lasm_n2_r07",
+          "energy": -6631.51220703125,
+          "per_cation": -25.90434455871582,
+          "n_atoms": 704,
+          "n_cation": 256,
+          "atomic_fmax": 0.042808640748262405,
+          "steps": 67,
+          "converged": true,
+          "volume": 9864.382303316057,
+          "volume_per_cation": 38.53274337232835,
+          "lengths": [
+            21.446788540650097,
+            21.446730684610962,
+            21.446011213906583
+          ],
+          "min_distance": 2.068199216575406,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -43.24296483458687,
+          "fractions": {
+            "Hf": 0.5,
+            "La": 0.25,
+            "Sm": 0.25
+          }
+        }
+      ],
+      "random_mean": -25.904391288757324,
+      "random_mixing": -43.247473598160425,
+      "sqs_mixing": -43.24830173840862
+    },
+    {
+      "key": "fl_ygdlu",
+      "label": "(YGdLu)2Hf2O7 fluorite, 324 sites",
+      "ready": true,
+      "sqs": {
+        "tag": "fl_ygdlu_sqs",
+        "energy": -2960.414794921875,
+        "per_cation": -27.41124810112847,
+        "n_atoms": 297,
+        "n_cation": 108,
+        "atomic_fmax": 0.049935586750507355,
+        "steps": 151,
+        "converged": true,
+        "volume": 3927.0350088318733,
+        "volume_per_cation": 36.36143526696179,
+        "lengths": [
+          15.784685883552669,
+          15.771545167981012,
+          15.774683228600214
+        ],
+        "min_distance": 1.9268090692374438,
+        "model": "mace-mpa-0-medium",
+        "dtype": "float32",
+        "fmax_target": 0.05,
+        "mixing": -7.033929329570333,
+        "fractions": {
+          "Gd": 0.16666666666666666,
+          "Hf": 0.5,
+          "Lu": 0.16666666666666666,
+          "Y": 0.16666666666666666
+        }
+      },
+      "random": [
+        {
+          "tag": "fl_ygdlu_r00",
+          "energy": -2967.48095703125,
+          "per_cation": -27.47667552806713,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.047014784067869186,
+          "steps": 174,
+          "converged": true,
+          "volume": 3887.7244640066924,
+          "volume_per_cation": 35.99744874080271,
+          "lengths": [
+            15.743614563065027,
+            15.758302407329905,
+            15.67104652191802
+          ],
+          "min_distance": 1.947927484786481,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -13.346716346195269,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "Lu": 0.16666666666666666,
+            "Y": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "fl_ygdlu_r01",
+          "energy": -2967.0068359375,
+          "per_cation": -27.472285517939813,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.04772542044520378,
+          "steps": 143,
+          "converged": true,
+          "volume": 3901.011765088268,
+          "volume_per_cation": 36.12047930637285,
+          "lengths": [
+            15.727593780620118,
+            15.744386074214505,
+            15.75447891016191
+          ],
+          "min_distance": 1.9297892723938583,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -12.923144761138758,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "Lu": 0.16666666666666666,
+            "Y": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "fl_ygdlu_r02",
+          "energy": -2967.1396484375,
+          "per_cation": -27.473515263310187,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.048398274928331375,
+          "steps": 110,
+          "converged": true,
+          "volume": 3888.6697193807745,
+          "volume_per_cation": 36.00620110537754,
+          "lengths": [
+            15.731169028401974,
+            15.7565357867074,
+            15.688664693711697
+          ],
+          "min_distance": 1.9277131878701388,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -13.041797151597711,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "Lu": 0.16666666666666666,
+            "Y": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "fl_ygdlu_r03",
+          "energy": -2966.751708984375,
+          "per_cation": -27.469923231336807,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.04852623492479324,
+          "steps": 130,
+          "converged": true,
+          "volume": 3892.2340858236234,
+          "volume_per_cation": 36.039204498366885,
+          "lengths": [
+            15.70679267457885,
+            15.7375070436353,
+            15.74692407397078
+          ],
+          "min_distance": 1.9763179429323081,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -12.695218753732346,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "Lu": 0.16666666666666666,
+            "Y": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "fl_ygdlu_r04",
+          "energy": -2959.3466796875,
+          "per_cation": -27.40135814525463,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.04550352692604065,
+          "steps": 152,
+          "converged": true,
+          "volume": 3939.8389359685502,
+          "volume_per_cation": 36.479990147856945,
+          "lengths": [
+            15.79208595913487,
+            15.805632428072018,
+            15.784460767632648
+          ],
+          "min_distance": 1.9261021053950043,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -6.079693652628374,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "Lu": 0.16666666666666666,
+            "Y": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "fl_ygdlu_r05",
+          "energy": -2964.439453125,
+          "per_cation": -27.44851345486111,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.048343151807785034,
+          "steps": 104,
+          "converged": true,
+          "volume": 3911.2983958391355,
+          "volume_per_cation": 36.2157258873994,
+          "lengths": [
+            15.783964312123187,
+            15.738449595623546,
+            15.745210557178769
+          ],
+          "min_distance": 1.9131631453580034,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -10.629489360288009,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "Lu": 0.16666666666666666,
+            "Y": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "fl_ygdlu_r06",
+          "energy": -2971.464599609375,
+          "per_cation": -27.513561107494212,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.0562848336994648,
+          "steps": 200,
+          "converged": false,
+          "volume": 3887.9127951038386,
+          "volume_per_cation": 35.99919254725776,
+          "lengths": [
+            15.7348095214633,
+            15.740569336423087,
+            15.699533538730671
+          ],
+          "min_distance": 1.910766510104298,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -16.905633726918218,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "Lu": 0.16666666666666666,
+            "Y": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "fl_ygdlu_r07",
+          "energy": -2963.7109375,
+          "per_cation": -27.441767939814813,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.04521600157022476,
+          "steps": 135,
+          "converged": true,
+          "volume": 3893.4284751423834,
+          "volume_per_cation": 36.050263658725775,
+          "lengths": [
+            15.776576312272077,
+            15.701379709141992,
+            15.718745645031742
+          ],
+          "min_distance": 1.9499268326723704,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -9.978646100860438,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "Lu": 0.16666666666666666,
+            "Y": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "fl_ygdlu_r08",
+          "energy": -2965.629638671875,
+          "per_cation": -27.45953369140625,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.050433449447155,
+          "steps": 187,
+          "converged": true,
+          "volume": 3889.20613866091,
+          "volume_per_cation": 36.01116795056398,
+          "lengths": [
+            15.766729857595212,
+            15.691775974226516,
+            15.719998594293266
+          ],
+          "min_distance": 1.9329558730447265,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -11.69278054316633,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "Lu": 0.16666666666666666,
+            "Y": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "fl_ygdlu_r09",
+          "energy": -2970.439453125,
+          "per_cation": -27.504069010416668,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.04556892812252045,
+          "steps": 169,
+          "converged": true,
+          "volume": 3869.7481230476637,
+          "volume_per_cation": 35.83100113933022,
+          "lengths": [
+            15.668766913263156,
+            15.73767076743067,
+            15.693338270945937
+          ],
+          "min_distance": 1.9438974649529297,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -15.989785588065939,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "Lu": 0.16666666666666666,
+            "Y": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "fl_ygdlu_r10",
+          "energy": -2966.92919921875,
+          "per_cation": -27.47156665943287,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.04505544528365135,
+          "steps": 132,
+          "converged": true,
+          "volume": 3905.1045214205947,
+          "volume_per_cation": 36.15837519833884,
+          "lengths": [
+            15.737029859290933,
+            15.757784502868368,
+            15.74804523353397
+          ],
+          "min_distance": 1.9172853345023844,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -12.853785459363465,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "Lu": 0.16666666666666666,
+            "Y": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "fl_ygdlu_r11",
+          "energy": -2967.931396484375,
+          "per_cation": -27.480846263744212,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.048029184341430664,
+          "steps": 163,
+          "converged": true,
+          "volume": 3898.4276476456143,
+          "volume_per_cation": 36.096552293014945,
+          "lengths": [
+            15.711049105383456,
+            15.759774910578512,
+            15.744806005182634
+          ],
+          "min_distance": 1.939017884136479,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -13.749131163099857,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "Lu": 0.16666666666666666,
+            "Y": 0.16666666666666666
+          }
+        }
+      ],
+      "random_mean": -27.467801317756557,
+      "random_mixing": -12.49048521725456,
+      "sqs_mixing": -7.033929329570333
+    },
+    {
+      "key": "py_lsg",
+      "label": "(LaSmGd)2Hf2O7 pyrochlore, 2376 atoms",
+      "ready": true,
+      "sqs": {
+        "tag": "py_lsg_sqs",
+        "energy": -23691.24609375,
+        "per_cation": -27.420423719618057,
+        "n_atoms": 2376,
+        "n_cation": 864,
+        "atomic_fmax": 0.048616115003824234,
+        "steps": 169,
+        "converged": true,
+        "volume": 33030.2402155689,
+        "volume_per_cation": 38.22944469394548,
+        "lengths": [
+          32.08732004916518,
+          32.08347043273464,
+          32.08462432783964
+        ],
+        "min_distance": 2.0385208572248215,
+        "model": "mace-mpa-0-medium",
+        "dtype": "float32",
+        "fmax_target": 0.05,
+        "mixing": -41.255935602600715,
+        "fractions": {
+          "Gd": 0.16666666666666666,
+          "Hf": 0.5,
+          "La": 0.16666666666666666,
+          "Sm": 0.16666666666666666
+        }
+      },
+      "random": [
+        {
+          "tag": "py_lsg_r00",
+          "energy": -23691.564453125,
+          "per_cation": -27.4207921911169,
+          "n_atoms": 2376,
+          "n_cation": 864,
+          "atomic_fmax": 0.0496668815612793,
+          "steps": 177,
+          "converged": true,
+          "volume": 32978.21441446746,
+          "volume_per_cation": 38.169229646374376,
+          "lengths": [
+            32.068595990116016,
+            32.069400381740024,
+            32.06685495819732
+          ],
+          "min_distance": 2.042934837394746,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -41.291487697535835,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "La": 0.16666666666666666,
+            "Sm": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "py_lsg_r01",
+          "energy": -23691.6171875,
+          "per_cation": -27.42085322627315,
+          "n_atoms": 2376,
+          "n_cation": 864,
+          "atomic_fmax": 0.05056769400835037,
+          "steps": 169,
+          "converged": true,
+          "volume": 33029.43753758728,
+          "volume_per_cation": 38.228515668503796,
+          "lengths": [
+            32.08515015973109,
+            32.08494920148051,
+            32.08453514323317
+          ],
+          "min_distance": 2.0390149695335955,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -41.297376694856396,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "La": 0.16666666666666666,
+            "Sm": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "py_lsg_r02",
+          "energy": -23691.525390625,
+          "per_cation": -27.420746979890048,
+          "n_atoms": 2376,
+          "n_cation": 864,
+          "atomic_fmax": 0.05035756155848503,
+          "steps": 170,
+          "converged": true,
+          "volume": 33018.987318904576,
+          "volume_per_cation": 38.21642050799141,
+          "lengths": [
+            32.081863619325716,
+            32.080436667340614,
+            32.08218143139715
+          ],
+          "min_distance": 2.0450052310470594,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -41.28712547729845,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "La": 0.16666666666666666,
+            "Sm": 0.16666666666666666
+          }
+        },
+        {
+          "tag": "py_lsg_r03",
+          "energy": -23691.78515625,
+          "per_cation": -27.42104763454861,
+          "n_atoms": 2376,
+          "n_cation": 864,
+          "atomic_fmax": 0.048799797892570496,
+          "steps": 181,
+          "converged": true,
+          "volume": 32964.47711354952,
+          "volume_per_cation": 38.15332999253416,
+          "lengths": [
+            32.06394245333886,
+            32.065181462515966,
+            32.06236717078231
+          ],
+          "min_distance": 2.045912526865545,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -41.31613424187732,
+          "fractions": {
+            "Gd": 0.16666666666666666,
+            "Hf": 0.5,
+            "La": 0.16666666666666666,
+            "Sm": 0.16666666666666666
+          }
+        }
+      ],
+      "random_mean": -27.420860007957177,
+      "random_mixing": -41.298031027891994,
+      "sqs_mixing": -41.255935602600715
+    },
+    {
+      "key": "fl_ylu",
+      "label": "(YLu)2Hf2O7 fluorite, 324 sites",
+      "ready": true,
+      "sqs": {
+        "tag": "fl_ylu_sqs",
+        "energy": -2820.7109375,
+        "per_cation": -26.11769386574074,
+        "n_atoms": 297,
+        "n_cation": 108,
+        "atomic_fmax": 0.09888366609811783,
+        "steps": 200,
+        "converged": false,
+        "volume": 3832.875255935557,
+        "volume_per_cation": 35.48958570310701,
+        "lengths": [
+          15.629923813598216,
+          15.647307159012025,
+          15.67242930452095
+        ],
+        "min_distance": 1.9039385469796755,
+        "model": "mace-mpa-0-medium",
+        "dtype": "float32",
+        "fmax_target": 0.05,
+        "mixing": -13.823003062431447,
+        "fractions": {
+          "Hf": 0.5,
+          "Lu": 0.25,
+          "Y": 0.25
+        }
+      },
+      "random": [
+        {
+          "tag": "fl_ylu_r00",
+          "energy": -2816.77490234375,
+          "per_cation": -26.081249095775462,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.05059542879462242,
+          "steps": 105,
+          "converged": true,
+          "volume": 3847.344439855868,
+          "volume_per_cation": 35.62355962829508,
+          "lengths": [
+            15.662389376401899,
+            15.676355598336068,
+            15.669807551672857
+          ],
+          "min_distance": 1.9468177948321759,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -10.306617329023439,
+          "fractions": {
+            "Hf": 0.5,
+            "Lu": 0.25,
+            "Y": 0.25
+          }
+        },
+        {
+          "tag": "fl_ylu_r01",
+          "energy": -2818.87451171875,
+          "per_cation": -26.10068992332176,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.0837538093328476,
+          "steps": 200,
+          "converged": false,
+          "volume": 3837.7880559847613,
+          "volume_per_cation": 35.535074592451494,
+          "lengths": [
+            15.692568351528264,
+            15.633786554149669,
+            15.643686873603286
+          ],
+          "min_distance": 1.9428411449214185,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -12.182372031126791,
+          "fractions": {
+            "Hf": 0.5,
+            "Lu": 0.25,
+            "Y": 0.25
+          }
+        },
+        {
+          "tag": "fl_ylu_r02",
+          "energy": -2819.5986328125,
+          "per_cation": -26.10739474826389,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.04432672634720802,
+          "steps": 200,
+          "converged": true,
+          "volume": 3834.2570218019314,
+          "volume_per_cation": 35.50237983149936,
+          "lengths": [
+            15.683616202816234,
+            15.652272119343431,
+            15.620203899321302
+          ],
+          "min_distance": 1.9370094001057845,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -12.829289292340546,
+          "fractions": {
+            "Hf": 0.5,
+            "Lu": 0.25,
+            "Y": 0.25
+          }
+        },
+        {
+          "tag": "fl_ylu_r03",
+          "energy": -2819.138916015625,
+          "per_cation": -26.103138111255788,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.09855916351079941,
+          "steps": 200,
+          "converged": false,
+          "volume": 3846.982118563703,
+          "volume_per_cation": 35.62020480151577,
+          "lengths": [
+            15.715320638714111,
+            15.666825961965385,
+            15.625413379018774
+          ],
+          "min_distance": 1.9269876449195738,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -12.418586256984751,
+          "fractions": {
+            "Hf": 0.5,
+            "Lu": 0.25,
+            "Y": 0.25
+          }
+        },
+        {
+          "tag": "fl_ylu_r04",
+          "energy": -2817.990234375,
+          "per_cation": -26.09250217013889,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.05445267632603645,
+          "steps": 200,
+          "converged": false,
+          "volume": 3855.660518672619,
+          "volume_per_cation": 35.700560358079805,
+          "lengths": [
+            15.66542050978946,
+            15.695918105945065,
+            15.681064656806727
+          ],
+          "min_distance": 1.9213233230062978,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -11.392373946124724,
+          "fractions": {
+            "Hf": 0.5,
+            "Lu": 0.25,
+            "Y": 0.25
+          }
+        },
+        {
+          "tag": "fl_ylu_r05",
+          "energy": -2820.64892578125,
+          "per_cation": -26.11711968315972,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.750484049320221,
+          "steps": 200,
+          "converged": false,
+          "volume": 3837.7092176084566,
+          "volume_per_cation": 35.53434460748571,
+          "lengths": [
+            15.691193441629563,
+            15.64841195589426,
+            15.630311025364351
+          ],
+          "min_distance": 1.93692996597324,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -13.767602865415789,
+          "fractions": {
+            "Hf": 0.5,
+            "Lu": 0.25,
+            "Y": 0.25
+          }
+        },
+        {
+          "tag": "fl_ylu_r06",
+          "energy": -2823.400146484375,
+          "per_cation": -26.1425939489294,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.1637646108865738,
+          "steps": 200,
+          "converged": false,
+          "volume": 3816.3939350083374,
+          "volume_per_cation": 35.33698087970683,
+          "lengths": [
+            15.644850628295835,
+            15.608591960784496,
+            15.629152202157796
+          ],
+          "min_distance": 1.956342128483933,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -16.225495858206774,
+          "fractions": {
+            "Hf": 0.5,
+            "Lu": 0.25,
+            "Y": 0.25
+          }
+        },
+        {
+          "tag": "fl_ylu_r07",
+          "energy": -2816.939453125,
+          "per_cation": -26.08277271412037,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.04822506755590439,
+          "steps": 130,
+          "converged": true,
+          "volume": 3853.898213006362,
+          "volume_per_cation": 35.68424271302187,
+          "lengths": [
+            15.619292395224173,
+            15.717170524557847,
+            15.698960692084402
+          ],
+          "min_distance": 1.9115375050852723,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -10.45362415102557,
+          "fractions": {
+            "Hf": 0.5,
+            "Lu": 0.25,
+            "Y": 0.25
+          }
+        },
+        {
+          "tag": "fl_ylu_r08",
+          "energy": -2818.92041015625,
+          "per_cation": -26.101114908854168,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.04913638159632683,
+          "steps": 150,
+          "converged": true,
+          "volume": 3840.8799027949035,
+          "volume_per_cation": 35.56370280365651,
+          "lengths": [
+            15.665396848724319,
+            15.676606352446155,
+            15.640099407814509
+          ],
+          "min_distance": 1.9234339678283914,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -12.223376901358904,
+          "fractions": {
+            "Hf": 0.5,
+            "Lu": 0.25,
+            "Y": 0.25
+          }
+        },
+        {
+          "tag": "fl_ylu_r09",
+          "energy": -2819.013916015625,
+          "per_cation": -26.10198070384838,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.05080864205956459,
+          "steps": 149,
+          "converged": true,
+          "volume": 3821.178205943773,
+          "volume_per_cation": 35.38127968466456,
+          "lengths": [
+            15.576633877399138,
+            15.664759755073998,
+            15.660595854052
+          ],
+          "min_distance": 1.9340162223219004,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -12.306913418905959,
+          "fractions": {
+            "Hf": 0.5,
+            "Lu": 0.25,
+            "Y": 0.25
+          }
+        },
+        {
+          "tag": "fl_ylu_r10",
+          "energy": -2820.91064453125,
+          "per_cation": -26.11954300491898,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.0505862832069397,
+          "steps": 164,
+          "converged": true,
+          "volume": 3821.387997481007,
+          "volume_per_cation": 35.38322219889821,
+          "lengths": [
+            15.625988751065927,
+            15.602092667353682,
+            15.67464686014717
+          ],
+          "min_distance": 1.940745129357286,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -14.0014178701431,
+          "fractions": {
+            "Hf": 0.5,
+            "Lu": 0.25,
+            "Y": 0.25
+          }
+        },
+        {
+          "tag": "fl_ylu_r11",
+          "energy": -2818.44189453125,
+          "per_cation": -26.096684208622687,
+          "n_atoms": 297,
+          "n_cation": 108,
+          "atomic_fmax": 0.05034917965531349,
+          "steps": 153,
+          "converged": true,
+          "volume": 3835.1535906999943,
+          "volume_per_cation": 35.51068139537032,
+          "lengths": [
+            15.645297649517616,
+            15.624245628364402,
+            15.689307741217167
+          ],
+          "min_distance": 1.9180305312723127,
+          "model": "mace-mpa-0-medium",
+          "dtype": "float32",
+          "fmax_target": 0.05,
+          "mixing": -11.795879318088918,
+          "fractions": {
+            "Hf": 0.5,
+            "Lu": 0.25,
+            "Y": 0.25
+          }
+        }
+      ],
+      "random_mean": -26.103898601767455,
+      "random_mixing": -12.491962436562105,
+      "sqs_mixing": -13.823003062431447
+    }
+  ]
+}

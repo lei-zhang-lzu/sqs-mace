@@ -1,0 +1,17 @@
+{
+  "run_id": "smoke2",
+  "state": "failed",
+  "phase": "energy",
+  "items": 2,
+  "cells_expected": 4,
+  "cells_done": 0,
+  "parts_done": 0,
+  "parts": 1,
+  "started_at": "2026-11-28T17:17:13+08:00",
+  "at": "2026-11-28T17:17:13+08:00",
+  "last_heartbeat": 1795857433.9265144,
+  "per_item_min": 0.5,
+  "out_dir": "/mnt/f/cursor_project/cursor_project/SQS_MACE/runs/smoke2",
+  "reason": "part 1 exit 1",
+  "stderr_tail": "/mnt/f/Users/lzu/anaconda3/python.exe: Invalid argument\n"
+}

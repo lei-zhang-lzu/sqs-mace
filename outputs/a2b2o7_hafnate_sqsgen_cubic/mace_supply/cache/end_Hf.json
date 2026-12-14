@@ -1,0 +1,21 @@
+{
+  "tag": "end_Hf",
+  "energy": -970.0316772460938,
+  "per_cation": -30.31348991394043,
+  "n_atoms": 96,
+  "n_cation": 32,
+  "atomic_fmax": 4.192814958514646e-05,
+  "steps": 22,
+  "converged": true,
+  "volume": 1044.1931813242115,
+  "volume_per_cation": 32.63103691638161,
+  "lengths": [
+    10.14519292031171,
+    10.145191629746066,
+    10.145192412457915
+  ],
+  "min_distance": 2.1964903997592318,
+  "model": "mace-mpa-0-medium",
+  "dtype": "float32",
+  "fmax_target": 0.05
+}

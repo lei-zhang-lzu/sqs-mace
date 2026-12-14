@@ -1,0 +1,176 @@
+{
+  "pipeline": "a2b2o7_hafnate_top20_gamma_mace",
+  "gate": "Fan & >=2 {La,Sm,Gd} & >=1 {Y,Yb,Lu}; top N by gamma_M",
+  "top_n": 20,
+  "names": [
+    "YLaGdYbLu",
+    "YLaSmYbLu",
+    "YLaGdTmLu",
+    "YLaSmTmLu",
+    "YLaGdErLu",
+    "YLaGdTmYb",
+    "YLaSmErLu",
+    "YLaGdHoLu",
+    "YLaSmTmYb",
+    "YLaGdErYb",
+    "YLaSmHoLu",
+    "YLaGdDyLu",
+    "YLaSmErYb",
+    "YLaGdHoYb",
+    "YLaSmDyLu",
+    "YLaSmHoYb",
+    "YLaGdDyYb",
+    "YLaGdErTm",
+    "YLaSmDyYb",
+    "LaSmGdYLu"
+  ],
+  "n_unique_cells": 68,
+  "n_done_splits": 40,
+  "model": "mace-mpa-0-medium",
+  "dtype": "float32",
+  "fmax": 0.05,
+  "cache": "outputs/a2b2o7_hafnate_top20_gamma_mace/mace_cache.json",
+  "note": "Does not write a2b2o7_hafnate/energies.json. dE_PF = min(EF,EP) - mix; positive favors P+F vs best single phase. dE_mix_minus_parentP matches supply-style split vs pyro parent.",
+  "best_per_parent": [
+    {
+      "rank_gamma_M": 3,
+      "parent": "YLaGdTmLu",
+      "split": "3+2",
+      "dE_PF_meV": -2.66265869140625,
+      "dE_mix_minus_parentP_meV": 2.66265869140625
+    },
+    {
+      "rank_gamma_M": 4,
+      "parent": "YLaSmTmLu",
+      "split": "3+2",
+      "dE_PF_meV": -5.2337646484375,
+      "dE_mix_minus_parentP_meV": 5.2337646484375
+    },
+    {
+      "rank_gamma_M": 5,
+      "parent": "YLaGdErLu",
+      "split": "3+2",
+      "dE_PF_meV": -34.27215576171605,
+      "dE_mix_minus_parentP_meV": 34.27215576171605
+    },
+    {
+      "rank_gamma_M": 18,
+      "parent": "YLaGdErTm",
+      "split": "3+2",
+      "dE_PF_meV": -36.14593505859176,
+      "dE_mix_minus_parentP_meV": 36.14593505859176
+    },
+    {
+      "rank_gamma_M": 7,
+      "parent": "YLaSmErLu",
+      "split": "3+2",
+      "dE_PF_meV": -37.42919921874943,
+      "dE_mix_minus_parentP_meV": 37.42919921874943
+    },
+    {
+      "rank_gamma_M": 12,
+      "parent": "YLaGdDyLu",
+      "split": "3+2",
+      "dE_PF_meV": -39.9075317382831,
+      "dE_mix_minus_parentP_meV": 39.9075317382831
+    },
+    {
+      "rank_gamma_M": 15,
+      "parent": "YLaSmDyLu",
+      "split": "3+2",
+      "dE_PF_meV": -41.128234863279545,
+      "dE_mix_minus_parentP_meV": 41.128234863279545
+    },
+    {
+      "rank_gamma_M": 20,
+      "parent": "LaSmGdYLu",
+      "split": "3+2",
+      "dE_PF_meV": -41.653137207028124,
+      "dE_mix_minus_parentP_meV": 41.653137207028124
+    },
+    {
+      "rank_gamma_M": 8,
+      "parent": "YLaGdHoLu",
+      "split": "3+2",
+      "dE_PF_meV": -49.770812988281676,
+      "dE_mix_minus_parentP_meV": 49.770812988281676
+    },
+    {
+      "rank_gamma_M": 11,
+      "parent": "YLaSmHoLu",
+      "split": "3+2",
+      "dE_PF_meV": -55.32958984375114,
+      "dE_mix_minus_parentP_meV": 55.32958984375114
+    },
+    {
+      "rank_gamma_M": 1,
+      "parent": "YLaGdYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -62.649230957031676,
+      "dE_mix_minus_parentP_meV": 62.649230957031676
+    },
+    {
+      "rank_gamma_M": 2,
+      "parent": "YLaSmYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -70.65399169921704,
+      "dE_mix_minus_parentP_meV": 70.65399169921704
+    },
+    {
+      "rank_gamma_M": 6,
+      "parent": "YLaGdTmYb",
+      "split": "3+2",
+      "dE_PF_meV": -85.5111694335946,
+      "dE_mix_minus_parentP_meV": 85.5111694335946
+    },
+    {
+      "rank_gamma_M": 10,
+      "parent": "YLaGdErYb",
+      "split": "3+2",
+      "dE_PF_meV": -89.92523193359503,
+      "dE_mix_minus_parentP_meV": 89.92523193359503
+    },
+    {
+      "rank_gamma_M": 9,
+      "parent": "YLaSmTmYb",
+      "split": "3+2",
+      "dE_PF_meV": -94.69848632812372,
+      "dE_mix_minus_parentP_meV": 94.69848632812372
+    },
+    {
+      "rank_gamma_M": 13,
+      "parent": "YLaSmErYb",
+      "split": "3+2",
+      "dE_PF_meV": -99.90600585937415,
+      "dE_mix_minus_parentP_meV": 99.90600585937415
+    },
+    {
+      "rank_gamma_M": 17,
+      "parent": "YLaGdDyYb",
+      "split": "2+3",
+      "dE_PF_meV": -108.30474853515426,
+      "dE_mix_minus_parentP_meV": 108.30474853515426
+    },
+    {
+      "rank_gamma_M": 14,
+      "parent": "YLaGdHoYb",
+      "split": "2+3",
+      "dE_PF_meV": -114.83551025390781,
+      "dE_mix_minus_parentP_meV": 114.83551025390781
+    },
+    {
+      "rank_gamma_M": 19,
+      "parent": "YLaSmDyYb",
+      "split": "2+3",
+      "dE_PF_meV": -115.49133300781378,
+      "dE_mix_minus_parentP_meV": 115.49133300781378
+    },
+    {
+      "rank_gamma_M": 16,
+      "parent": "YLaSmHoYb",
+      "split": "2+3",
+      "dE_PF_meV": -118.17535400390966,
+      "dE_mix_minus_parentP_meV": 118.17535400390966
+    }
+  ]
+}

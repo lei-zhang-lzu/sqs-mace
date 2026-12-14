@@ -1,0 +1,62 @@
+{
+  "rank_metric": "halves_Gamma_Abeles (best MACE split; Abeles/Wan; higher => lower kappa proxy)",
+  "gamma_G": 1.5,
+  "nu": 0.25,
+  "caveats": [
+    "Relative disorder-scattering rank only; not absolute W/m/K.",
+    "Assumes similar Umklapp/baseline phonons across the shortlist.",
+    "Weighted half Gamma is not a full effective-medium kappa.",
+    "MACE GCLP still favors single-phase pyro; split rank is conditional."
+  ],
+  "top5_low_kappa_proxy": [
+    {
+      "rank_kappa_proxy_halves": 1,
+      "parent": "YLaGdDyLu",
+      "best_split": "3+2",
+      "halves_Gamma_Abeles": 0.15219147608504108,
+      "parent_Gamma_Abeles": 0.23942786073304934,
+      "mixP_meV": 39.9075317382831
+    },
+    {
+      "rank_kappa_proxy_halves": 2,
+      "parent": "YLaGdHoLu",
+      "best_split": "3+2",
+      "halves_Gamma_Abeles": 0.14516218732058425,
+      "parent_Gamma_Abeles": 0.24716922795014443,
+      "mixP_meV": 49.77081298828168
+    },
+    {
+      "rank_kappa_proxy_halves": 3,
+      "parent": "YLaSmDyLu",
+      "best_split": "3+2",
+      "halves_Gamma_Abeles": 0.14133159960262498,
+      "parent_Gamma_Abeles": 0.24564686548497192,
+      "mixP_meV": 41.128234863279545
+    },
+    {
+      "rank_kappa_proxy_halves": 4,
+      "parent": "YLaGdErLu",
+      "best_split": "3+2",
+      "halves_Gamma_Abeles": 0.14096259732374772,
+      "parent_Gamma_Abeles": 0.2565399995515448,
+      "mixP_meV": 34.27215576171605
+    },
+    {
+      "rank_kappa_proxy_halves": 5,
+      "parent": "YLaGdErYb",
+      "best_split": "3+2",
+      "halves_Gamma_Abeles": 0.13872465751853832,
+      "parent_Gamma_Abeles": 0.2446602602382249,
+      "mixP_meV": 89.92523193359503
+    }
+  ],
+  "LaSmGdYLu": [
+    {
+      "rank_kappa_proxy_halves": 16,
+      "rank_kappa_proxy_parent": 17,
+      "halves_Gamma_Abeles": 0.11302825845036986,
+      "parent_Gamma_Abeles": 0.2345644837020591,
+      "best_split": "3+2"
+    }
+  ]
+}

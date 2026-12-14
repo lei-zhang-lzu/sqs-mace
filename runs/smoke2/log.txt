@@ -1,0 +1,2 @@
+[2026-11-28T17:17:13+08:00] /mnt/f/Users/lzu/anaconda3/python.exe F:/cursor_project/cursor_project/SQS_MACE/scripts/a2b2o7_hafnate.py --queue F:/cursor_project/cursor_project/SQS_MACE/runs/smoke2/queue/part_01.csv --out F:/cursor_project/cursor_project/SQS_MACE/runs/smoke2 --device cuda --sqs-trials 400 --seed 0
+/mnt/f/Users/lzu/anaconda3/python.exe: Invalid argument

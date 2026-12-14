@@ -1,0 +1,1692 @@
+{
+  "method": "pymatgen PhaseDiagram local GCLP per composition",
+  "entries_per_composition": "parent F, parent P, best-split large-P frag, best-split small-F frag, zero-energy elemental refs",
+  "pass_rule_dual_phase": "best_split e_hull <= 25.0 meV/cation AND not higher than parent pyro on the same local hull",
+  "note": "No RE2O3/HfO2 end-members in this light screen; hull is relative among the four MACE cells of that composition. Absolute formation energies vs elements are not physical. Dual-phase 'pass' would require the split mixture to sit on/near the hull; parent pyro on hull means single-phase wins.",
+  "n": 20,
+  "n_pyro_on_hull": 20,
+  "n_dual_pass_soft25": 0,
+  "n_split_ehull_lt_5": 1,
+  "n_split_ehull_lt_25": 2,
+  "closest_dual": [
+    {
+      "rank_gamma_M": 3,
+      "parent": "YLaGdTmLu",
+      "best_split": "3+2",
+      "best_split_ehull_meV_cation": 2.662658691505726,
+      "mixP_meV": 2.66265869140625
+    },
+    {
+      "rank_gamma_M": 4,
+      "parent": "YLaSmTmLu",
+      "best_split": "3+2",
+      "best_split_ehull_meV_cation": 5.233764648531203,
+      "mixP_meV": 5.2337646484375
+    },
+    {
+      "rank_gamma_M": 5,
+      "parent": "YLaGdErLu",
+      "best_split": "3+2",
+      "best_split_ehull_meV_cation": 34.27215576181375,
+      "mixP_meV": 34.27215576171605
+    },
+    {
+      "rank_gamma_M": 18,
+      "parent": "YLaGdErTm",
+      "best_split": "3+2",
+      "best_split_ehull_meV_cation": 36.14593505869346,
+      "mixP_meV": 36.14593505859176
+    },
+    {
+      "rank_gamma_M": 7,
+      "parent": "YLaSmErLu",
+      "best_split": "3+2",
+      "best_split_ehull_meV_cation": 37.42919921884847,
+      "mixP_meV": 37.42919921874943
+    }
+  ],
+  "rows": [
+    {
+      "rank_gamma_M": 1,
+      "parent": "YLaGdYbLu",
+      "best_split": "3+2",
+      "large": "Y-La-Gd",
+      "small": "Yb-Lu",
+      "mixP_meV": 62.64923095703168,
+      "pyro_ehull_meV_cation": -1.8562928971732617e-10,
+      "fluor_ehull_meV_cation": 299.68566894512526,
+      "best_split_ehull_meV_cation": 62.64923095684382,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "fragYLaGd_pyrochlore;YLaGdYbLu_pyrochlore;fragYbLu_fluorite"
+    },
+    {
+      "rank_gamma_M": 2,
+      "parent": "YLaSmYbLu",
+      "best_split": "3+2",
+      "large": "Y-La-Sm",
+      "small": "Yb-Lu",
+      "mixP_meV": 70.65399169921704,
+      "pyro_ehull_meV_cation": -1.8074430840897548e-10,
+      "fluor_ehull_meV_cation": 238.60015869122762,
+      "best_split_ehull_meV_cation": 70.65399169903763,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "fragYLaSm_pyrochlore;fragYbLu_fluorite;YLaSmYbLu_pyrochlore"
+    },
+    {
+      "rank_gamma_M": 3,
+      "parent": "YLaGdTmLu",
+      "best_split": "3+2",
+      "large": "Y-La-Gd",
+      "small": "Tm-Lu",
+      "mixP_meV": 2.66265869140625,
+      "pyro_ehull_meV_cation": 9.769962616701378e-11,
+      "fluor_ehull_meV_cation": 284.51843261728675,
+      "best_split_ehull_meV_cation": 2.662658691505726,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "fragYLaGd_pyrochlore;YLaGdTmLu_pyrochlore;fragTmLu_fluorite"
+    },
+    {
+      "rank_gamma_M": 4,
+      "parent": "YLaSmTmLu",
+      "best_split": "3+2",
+      "large": "Y-La-Sm",
+      "small": "Tm-Lu",
+      "mixP_meV": 5.2337646484375,
+      "pyro_ehull_meV_cation": 9.281464485866309e-11,
+      "fluor_ehull_meV_cation": 247.1649169922792,
+      "best_split_ehull_meV_cation": 5.233764648531203,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "fragYLaSm_pyrochlore;YLaSmTmLu_pyrochlore;fragTmLu_fluorite"
+    },
+    {
+      "rank_gamma_M": 5,
+      "parent": "YLaGdErLu",
+      "best_split": "3+2",
+      "large": "Y-La-Gd",
+      "small": "Er-Lu",
+      "mixP_meV": 34.27215576171605,
+      "pyro_ehull_meV_cation": 9.769962616701378e-11,
+      "fluor_ehull_meV_cation": 161.32507324228885,
+      "best_split_ehull_meV_cation": 34.27215576181375,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "fragYLaGd_pyrochlore;YLaGdErLu_pyrochlore;fragErLu_fluorite"
+    },
+    {
+      "rank_gamma_M": 6,
+      "parent": "YLaGdTmYb",
+      "best_split": "3+2",
+      "large": "Y-La-Gd",
+      "small": "Tm-Yb",
+      "mixP_meV": 85.5111694335946,
+      "pyro_ehull_meV_cation": -1.9051427102567686e-10,
+      "fluor_ehull_meV_cation": 255.55419921856705,
+      "best_split_ehull_meV_cation": 85.51116943341164,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "fragYLaGd_pyrochlore;fragTmYb_fluorite;YLaGdTmYb_pyrochlore"
+    },
+    {
+      "rank_gamma_M": 7,
+      "parent": "YLaSmErLu",
+      "best_split": "3+2",
+      "large": "Y-La-Sm",
+      "small": "Er-Lu",
+      "mixP_meV": 37.42919921874943,
+      "pyro_ehull_meV_cation": 9.281464485866309e-11,
+      "fluor_ehull_meV_cation": 234.24987792978237,
+      "best_split_ehull_meV_cation": 37.42919921884847,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "fragYLaSm_pyrochlore;fragErLu_fluorite;YLaSmErLu_pyrochlore"
+    },
+    {
+      "rank_gamma_M": 8,
+      "parent": "YLaGdHoLu",
+      "best_split": "3+2",
+      "large": "Y-La-Gd",
+      "small": "Ho-Lu",
+      "mixP_meV": 49.77081298828168,
+      "pyro_ehull_meV_cation": 9.769962616701378e-11,
+      "fluor_ehull_meV_cation": 181.53381347665797,
+      "best_split_ehull_meV_cation": 49.77081298837849,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "fragYLaGd_pyrochlore;fragHoLu_fluorite;YLaGdHoLu_pyrochlore"
+    },
+    {
+      "rank_gamma_M": 9,
+      "parent": "YLaSmTmYb",
+      "best_split": "3+2",
+      "large": "Y-La-Sm",
+      "small": "Tm-Yb",
+      "mixP_meV": 94.69848632812372,
+      "pyro_ehull_meV_cation": -1.8074430840897548e-10,
+      "fluor_ehull_meV_cation": 264.4622802732588,
+      "best_split_ehull_meV_cation": 94.69848632794209,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "YLaSmTmYb_pyrochlore;fragYLaSm_pyrochlore;fragTmYb_fluorite"
+    },
+    {
+      "rank_gamma_M": 10,
+      "parent": "YLaGdErYb",
+      "best_split": "3+2",
+      "large": "Y-La-Gd",
+      "small": "Er-Yb",
+      "mixP_meV": 89.92523193359503,
+      "pyro_ehull_meV_cation": -1.9051427102567686e-10,
+      "fluor_ehull_meV_cation": 224.5849609373165,
+      "best_split_ehull_meV_cation": 89.92523193340762,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "fragYLaGd_pyrochlore;YLaGdErYb_pyrochlore;fragErYb_fluorite"
+    },
+    {
+      "rank_gamma_M": 11,
+      "parent": "YLaSmHoLu",
+      "best_split": "3+2",
+      "large": "Y-La-Sm",
+      "small": "Ho-Lu",
+      "mixP_meV": 55.32958984375114,
+      "pyro_ehull_meV_cation": 8.79296635503124e-11,
+      "fluor_ehull_meV_cation": 272.4700927735299,
+      "best_split_ehull_meV_cation": 55.329589843844396,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "fragYLaSm_pyrochlore;fragHoLu_fluorite;YLaSmHoLu_pyrochlore"
+    },
+    {
+      "rank_gamma_M": 12,
+      "parent": "YLaGdDyLu",
+      "best_split": "3+2",
+      "large": "La-Gd-Dy",
+      "small": "Y-Lu",
+      "mixP_meV": 39.9075317382831,
+      "pyro_ehull_meV_cation": 9.769962616701378e-11,
+      "fluor_ehull_meV_cation": 215.76538085947217,
+      "best_split_ehull_meV_cation": 39.90753173837769,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "fragYLu_fluorite;YLaGdDyLu_pyrochlore;fragLaGdDy_pyrochlore"
+    },
+    {
+      "rank_gamma_M": 13,
+      "parent": "YLaSmErYb",
+      "best_split": "3+2",
+      "large": "Y-La-Sm",
+      "small": "Er-Yb",
+      "mixP_meV": 99.90600585937416,
+      "pyro_ehull_meV_cation": -1.758593271006248e-10,
+      "fluor_ehull_meV_cation": 226.69525146466452,
+      "best_split_ehull_meV_cation": 99.90600585919162,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "YLaSmErYb_pyrochlore;fragYLaSm_pyrochlore;fragErYb_fluorite"
+    },
+    {
+      "rank_gamma_M": 14,
+      "parent": "YLaGdHoYb",
+      "best_split": "2+3",
+      "large": "La-Gd",
+      "small": "Y-Ho-Yb",
+      "mixP_meV": 114.8355102539078,
+      "pyro_ehull_meV_cation": -9.281464485866309e-11,
+      "fluor_ehull_meV_cation": 241.11938476552996,
+      "best_split_ehull_meV_cation": 114.83551025380966,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "YLaGdHoYb_pyrochlore;fragLaGd_pyrochlore;fragYHoYb_fluorite"
+    },
+    {
+      "rank_gamma_M": 15,
+      "parent": "YLaSmDyLu",
+      "best_split": "3+2",
+      "large": "La-Sm-Dy",
+      "small": "Y-Lu",
+      "mixP_meV": 41.128234863279545,
+      "pyro_ehull_meV_cation": 9.281464485866309e-11,
+      "fluor_ehull_meV_cation": 248.84033203134058,
+      "best_split_ehull_meV_cation": 41.12823486337414,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "fragYLu_fluorite;fragLaSmDy_pyrochlore;YLaSmDyLu_pyrochlore"
+    },
+    {
+      "rank_gamma_M": 16,
+      "parent": "YLaSmHoYb",
+      "best_split": "2+3",
+      "large": "La-Sm",
+      "small": "Y-Ho-Yb",
+      "mixP_meV": 118.17535400390966,
+      "pyro_ehull_meV_cation": -8.79296635503124e-11,
+      "fluor_ehull_meV_cation": 241.9250488280329,
+      "best_split_ehull_meV_cation": 118.1753540038164,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "YLaSmHoYb_pyrochlore;fragYHoYb_fluorite;fragLaSm_pyrochlore"
+    },
+    {
+      "rank_gamma_M": 17,
+      "parent": "YLaGdDyYb",
+      "best_split": "2+3",
+      "large": "La-Gd",
+      "small": "Y-Dy-Yb",
+      "mixP_meV": 108.30474853515426,
+      "pyro_ehull_meV_cation": -9.281464485866309e-11,
+      "fluor_ehull_meV_cation": 271.1395263670888,
+      "best_split_ehull_meV_cation": 108.30474853506011,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "YLaGdDyYb_pyrochlore;fragLaGd_pyrochlore;fragYDyYb_fluorite"
+    },
+    {
+      "rank_gamma_M": 18,
+      "parent": "YLaGdErTm",
+      "best_split": "3+2",
+      "large": "Y-La-Gd",
+      "small": "Er-Tm",
+      "mixP_meV": 36.14593505859176,
+      "pyro_ehull_meV_cation": 9.769962616701378e-11,
+      "fluor_ehull_meV_cation": 208.16955566416428,
+      "best_split_ehull_meV_cation": 36.14593505869346,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "fragYLaGd_pyrochlore;YLaGdErTm_pyrochlore;fragErTm_fluorite"
+    },
+    {
+      "rank_gamma_M": 19,
+      "parent": "YLaSmDyYb",
+      "best_split": "2+3",
+      "large": "La-Sm",
+      "small": "Y-Dy-Yb",
+      "mixP_meV": 115.49133300781378,
+      "pyro_ehull_meV_cation": -9.281464485866309e-11,
+      "fluor_ehull_meV_cation": 255.22613525381388,
+      "best_split_ehull_meV_cation": 115.49133300772318,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "YLaSmDyYb_pyrochlore;fragYDyYb_fluorite;fragLaSm_pyrochlore"
+    },
+    {
+      "rank_gamma_M": 20,
+      "parent": "LaSmGdYLu",
+      "best_split": "3+2",
+      "large": "La-Sm-Gd",
+      "small": "Y-Lu",
+      "mixP_meV": 41.65313720702813,
+      "pyro_ehull_meV_cation": 9.769962616701378e-11,
+      "fluor_ehull_meV_cation": 233.20617675790922,
+      "best_split_ehull_meV_cation": 41.65313720712671,
+      "pyro_on_local_hull": true,
+      "decomp_is_parent_pyro": true,
+      "dual_phase_pass_soft25": false,
+      "stable_entries": "LaSmGdYLu_pyrochlore;fragYLu_fluorite;fragLaSmGd_pyrochlore"
+    }
+  ],
+  "details": {
+    "YLaGdYbLu": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaGdYbLu_fluorite",
+        "YLaGdYbLu_pyrochlore",
+        "fragYLaGd_pyrochlore",
+        "fragYbLu_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "fragYLaGd_pyrochlore",
+          "formula": "La2Gd2Y2Hf6O21"
+        },
+        {
+          "name": "YLaGdYbLu_pyrochlore",
+          "formula": "La2Yb2Gd2Y2Lu2Hf10O35"
+        },
+        {
+          "name": "fragYbLu_fluorite",
+          "formula": "YbLuHf2O7"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -26.4207275390625,
+          "e_above_hull_meV_per_atom": -6.750155989720952e-11,
+          "e_above_hull_meV_per_cation": -1.8562928971732617e-10,
+          "decomposition": [
+            {
+              "name": "YLaGdYbLu_pyrochlore",
+              "formula": "La2Yb2Gd2Y2Lu2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -26.4207275390625
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -26.12104187011719,
+          "e_above_hull_meV_per_atom": 108.97660688913646,
+          "e_above_hull_meV_per_cation": 299.68566894512526,
+          "decomposition": [
+            {
+              "name": "YLaGdYbLu_pyrochlore",
+              "formula": "La2Yb2Gd2Y2Lu2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -26.4207275390625
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -26.35807830810547,
+          "e_above_hull_meV_per_atom": 22.78153852976139,
+          "e_above_hull_meV_per_cation": 62.64923095684382,
+          "decomposition": [
+            {
+              "name": "YLaGdYbLu_pyrochlore",
+              "formula": "La2Yb2Gd2Y2Lu2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -26.4207275390625
+            }
+          ]
+        }
+      }
+    },
+    "YLaSmYbLu": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaSmYbLu_fluorite",
+        "YLaSmYbLu_pyrochlore",
+        "fragYLaSm_pyrochlore",
+        "fragYbLu_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "fragYLaSm_pyrochlore",
+          "formula": "La2Sm2Y2Hf6O21"
+        },
+        {
+          "name": "fragYbLu_fluorite",
+          "formula": "YbLuHf2O7"
+        },
+        {
+          "name": "YLaSmYbLu_pyrochlore",
+          "formula": "La2Yb2Sm2Y2Lu2Hf10O35"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -25.49768829345703,
+          "e_above_hull_meV_per_atom": -6.572520305780927e-11,
+          "e_above_hull_meV_per_cation": -1.8074430840897548e-10,
+          "decomposition": [
+            {
+              "name": "YLaSmYbLu_pyrochlore",
+              "formula": "La2Yb2Sm2Y2Lu2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -25.49768829345703
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -25.259088134765623,
+          "e_above_hull_meV_per_atom": 86.76369406953732,
+          "e_above_hull_meV_per_cation": 238.60015869122762,
+          "decomposition": [
+            {
+              "name": "YLaSmYbLu_pyrochlore",
+              "formula": "La2Yb2Sm2Y2Lu2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -25.49768829345703
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -25.42703430175781,
+          "e_above_hull_meV_per_atom": 25.692360617831866,
+          "e_above_hull_meV_per_cation": 70.65399169903763,
+          "decomposition": [
+            {
+              "name": "YLaSmYbLu_pyrochlore",
+              "formula": "La2Yb2Sm2Y2Lu2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -25.49768829345703
+            }
+          ]
+        }
+      }
+    },
+    "YLaGdTmLu": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaGdTmLu_fluorite",
+        "YLaGdTmLu_pyrochlore",
+        "fragYLaGd_pyrochlore",
+        "fragTmLu_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "fragYLaGd_pyrochlore",
+          "formula": "La2Gd2Y2Hf6O21"
+        },
+        {
+          "name": "YLaGdTmLu_pyrochlore",
+          "formula": "La2Gd2Y2Tm2Lu2Hf10O35"
+        },
+        {
+          "name": "fragTmLu_fluorite",
+          "formula": "TmLuHf2O7"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -26.91322021484375,
+          "e_above_hull_meV_per_atom": 3.552713678800501e-11,
+          "e_above_hull_meV_per_cation": 9.769962616701378e-11,
+          "decomposition": [
+            {
+              "name": "YLaGdTmLu_pyrochlore",
+              "formula": "La2Gd2Y2Tm2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.91322021484375
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -26.628701782226564,
+          "e_above_hull_meV_per_atom": 103.4612482244679,
+          "e_above_hull_meV_per_cation": 284.51843261728675,
+          "decomposition": [
+            {
+              "name": "YLaGdTmLu_pyrochlore",
+              "formula": "La2Gd2Y2Tm2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.91322021484375
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -26.910557556152344,
+          "e_above_hull_meV_per_atom": 0.9682395241839004,
+          "e_above_hull_meV_per_cation": 2.662658691505726,
+          "decomposition": [
+            {
+              "name": "YLaGdTmLu_pyrochlore",
+              "formula": "La2Gd2Y2Tm2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.91322021484375
+            }
+          ]
+        }
+      }
+    },
+    "YLaSmTmLu": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaSmTmLu_fluorite",
+        "YLaSmTmLu_pyrochlore",
+        "fragYLaSm_pyrochlore",
+        "fragTmLu_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "fragYLaSm_pyrochlore",
+          "formula": "La2Sm2Y2Hf6O21"
+        },
+        {
+          "name": "YLaSmTmLu_pyrochlore",
+          "formula": "La2Sm2Y2Tm2Lu2Hf10O35"
+        },
+        {
+          "name": "fragTmLu_fluorite",
+          "formula": "TmLuHf2O7"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -25.984747314453124,
+          "e_above_hull_meV_per_atom": 3.375077994860476e-11,
+          "e_above_hull_meV_per_cation": 9.281464485866309e-11,
+          "decomposition": [
+            {
+              "name": "YLaSmTmLu_pyrochlore",
+              "formula": "La2Sm2Y2Tm2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -25.984747314453124
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -25.737582397460937,
+          "e_above_hull_meV_per_atom": 89.87815163355606,
+          "e_above_hull_meV_per_cation": 247.1649169922792,
+          "decomposition": [
+            {
+              "name": "YLaSmTmLu_pyrochlore",
+              "formula": "La2Sm2Y2Tm2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -25.984747314453124
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -25.979513549804686,
+          "e_above_hull_meV_per_atom": 1.9031871449204374,
+          "e_above_hull_meV_per_cation": 5.233764648531203,
+          "decomposition": [
+            {
+              "name": "YLaSmTmLu_pyrochlore",
+              "formula": "La2Sm2Y2Tm2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -25.984747314453124
+            }
+          ]
+        }
+      }
+    },
+    "YLaGdErLu": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaGdErLu_fluorite",
+        "YLaGdErLu_pyrochlore",
+        "fragYLaGd_pyrochlore",
+        "fragErLu_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "fragYLaGd_pyrochlore",
+          "formula": "La2Gd2Y2Hf6O21"
+        },
+        {
+          "name": "YLaGdErLu_pyrochlore",
+          "formula": "La2Gd2Y2Er2Lu2Hf10O35"
+        },
+        {
+          "name": "fragErLu_fluorite",
+          "formula": "ErLuHf2O7"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -26.919467163085937,
+          "e_above_hull_meV_per_atom": 3.552713678800501e-11,
+          "e_above_hull_meV_per_cation": 9.769962616701378e-11,
+          "decomposition": [
+            {
+              "name": "YLaGdErLu_pyrochlore",
+              "formula": "La2Gd2Y2Er2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.919467163085937
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -26.75814208984375,
+          "e_above_hull_meV_per_atom": 58.66366299719594,
+          "e_above_hull_meV_per_cation": 161.32507324228885,
+          "decomposition": [
+            {
+              "name": "YLaGdErLu_pyrochlore",
+              "formula": "La2Gd2Y2Er2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.919467163085937
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -26.88519500732422,
+          "e_above_hull_meV_per_atom": 12.462602095205,
+          "e_above_hull_meV_per_cation": 34.27215576181375,
+          "decomposition": [
+            {
+              "name": "YLaGdErLu_pyrochlore",
+              "formula": "La2Gd2Y2Er2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.919467163085937
+            }
+          ]
+        }
+      }
+    },
+    "YLaGdTmYb": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaGdTmYb_fluorite",
+        "YLaGdTmYb_pyrochlore",
+        "fragYLaGd_pyrochlore",
+        "fragTmYb_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "fragYLaGd_pyrochlore",
+          "formula": "La2Gd2Y2Hf6O21"
+        },
+        {
+          "name": "fragTmYb_fluorite",
+          "formula": "YbTmHf2O7"
+        },
+        {
+          "name": "YLaGdTmYb_pyrochlore",
+          "formula": "La2Yb2Gd2Y2Tm2Hf10O35"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -26.420877075195317,
+          "e_above_hull_meV_per_atom": -6.927791673660977e-11,
+          "e_above_hull_meV_per_cation": -1.9051427102567686e-10,
+          "decomposition": [
+            {
+              "name": "YLaGdTmYb_pyrochlore",
+              "formula": "La2Yb2Gd2Y2Tm2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -26.420877075195314
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -26.165322875976564,
+          "e_above_hull_meV_per_atom": 92.92879971584256,
+          "e_above_hull_meV_per_cation": 255.55419921856705,
+          "decomposition": [
+            {
+              "name": "YLaGdTmYb_pyrochlore",
+              "formula": "La2Yb2Gd2Y2Tm2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -26.420877075195314
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -26.335365905761716,
+          "e_above_hull_meV_per_atom": 31.094970703058777,
+          "e_above_hull_meV_per_cation": 85.51116943341164,
+          "decomposition": [
+            {
+              "name": "YLaGdTmYb_pyrochlore",
+              "formula": "La2Yb2Gd2Y2Tm2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -26.420877075195314
+            }
+          ]
+        }
+      }
+    },
+    "YLaSmErLu": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaSmErLu_fluorite",
+        "YLaSmErLu_pyrochlore",
+        "fragYLaSm_pyrochlore",
+        "fragErLu_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "fragYLaSm_pyrochlore",
+          "formula": "La2Sm2Y2Hf6O21"
+        },
+        {
+          "name": "fragErLu_fluorite",
+          "formula": "ErLuHf2O7"
+        },
+        {
+          "name": "YLaSmErLu_pyrochlore",
+          "formula": "La2Sm2Y2Er2Lu2Hf10O35"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -25.991580200195312,
+          "e_above_hull_meV_per_atom": 3.375077994860476e-11,
+          "e_above_hull_meV_per_cation": 9.281464485866309e-11,
+          "decomposition": [
+            {
+              "name": "YLaSmErLu_pyrochlore",
+              "formula": "La2Sm2Y2Er2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -25.991580200195312
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -25.757330322265624,
+          "e_above_hull_meV_per_atom": 85.18177379264813,
+          "e_above_hull_meV_per_cation": 234.24987792978237,
+          "decomposition": [
+            {
+              "name": "YLaSmErLu_pyrochlore",
+              "formula": "La2Sm2Y2Er2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -25.991580200195312
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -25.95415100097656,
+          "e_above_hull_meV_per_atom": 13.610617897763078,
+          "e_above_hull_meV_per_cation": 37.42919921884847,
+          "decomposition": [
+            {
+              "name": "YLaSmErLu_pyrochlore",
+              "formula": "La2Sm2Y2Er2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -25.991580200195312
+            }
+          ]
+        }
+      }
+    },
+    "YLaGdHoLu": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaGdHoLu_fluorite",
+        "YLaGdHoLu_pyrochlore",
+        "fragYLaGd_pyrochlore",
+        "fragHoLu_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "fragYLaGd_pyrochlore",
+          "formula": "La2Gd2Y2Hf6O21"
+        },
+        {
+          "name": "fragHoLu_fluorite",
+          "formula": "HoLuHf2O7"
+        },
+        {
+          "name": "YLaGdHoLu_pyrochlore",
+          "formula": "La2Gd2Y2Ho2Lu2Hf10O35"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -26.921441650390626,
+          "e_above_hull_meV_per_atom": 3.552713678800501e-11,
+          "e_above_hull_meV_per_cation": 9.769962616701378e-11,
+          "decomposition": [
+            {
+              "name": "YLaGdHoLu_pyrochlore",
+              "formula": "La2Gd2Y2Ho2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.921441650390626
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -26.739907836914064,
+          "e_above_hull_meV_per_atom": 66.01229580969381,
+          "e_above_hull_meV_per_cation": 181.53381347665797,
+          "decomposition": [
+            {
+              "name": "YLaGdHoLu_pyrochlore",
+              "formula": "La2Gd2Y2Ho2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.921441650390626
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -26.87167083740234,
+          "e_above_hull_meV_per_atom": 18.09847745031945,
+          "e_above_hull_meV_per_cation": 49.77081298837849,
+          "decomposition": [
+            {
+              "name": "YLaGdHoLu_pyrochlore",
+              "formula": "La2Gd2Y2Ho2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.921441650390626
+            }
+          ]
+        }
+      }
+    },
+    "YLaSmTmYb": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaSmTmYb_fluorite",
+        "YLaSmTmYb_pyrochlore",
+        "fragYLaSm_pyrochlore",
+        "fragTmYb_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "YLaSmTmYb_pyrochlore",
+          "formula": "La2Yb2Sm2Y2Tm2Hf10O35"
+        },
+        {
+          "name": "fragYLaSm_pyrochlore",
+          "formula": "La2Sm2Y2Hf6O21"
+        },
+        {
+          "name": "fragTmYb_fluorite",
+          "formula": "YbTmHf2O7"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -25.499020385742188,
+          "e_above_hull_meV_per_atom": -6.572520305780927e-11,
+          "e_above_hull_meV_per_cation": -1.8074430840897548e-10,
+          "decomposition": [
+            {
+              "name": "YLaSmTmYb_pyrochlore",
+              "formula": "La2Yb2Sm2Y2Tm2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -25.499020385742188
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -25.23455810546875,
+          "e_above_hull_meV_per_atom": 96.16810191754865,
+          "e_above_hull_meV_per_cation": 264.4622802732588,
+          "decomposition": [
+            {
+              "name": "YLaSmTmYb_pyrochlore",
+              "formula": "La2Yb2Sm2Y2Tm2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -25.499020385742188
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -25.404321899414064,
+          "e_above_hull_meV_per_atom": 34.43581321016076,
+          "e_above_hull_meV_per_cation": 94.69848632794209,
+          "decomposition": [
+            {
+              "name": "YLaSmTmYb_pyrochlore",
+              "formula": "La2Yb2Sm2Y2Tm2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -25.499020385742188
+            }
+          ]
+        }
+      }
+    },
+    "YLaGdErYb": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaGdErYb_fluorite",
+        "YLaGdErYb_pyrochlore",
+        "fragYLaGd_pyrochlore",
+        "fragErYb_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "fragYLaGd_pyrochlore",
+          "formula": "La2Gd2Y2Hf6O21"
+        },
+        {
+          "name": "YLaGdErYb_pyrochlore",
+          "formula": "La2Yb2Gd2Y2Er2Hf10O35"
+        },
+        {
+          "name": "fragErYb_fluorite",
+          "formula": "YbErHf2O7"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -26.43243103027344,
+          "e_above_hull_meV_per_atom": -6.927791673660977e-11,
+          "e_above_hull_meV_per_cation": -1.9051427102567686e-10,
+          "decomposition": [
+            {
+              "name": "YLaGdErYb_pyrochlore",
+              "formula": "La2Yb2Gd2Y2Er2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -26.432431030273438
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -26.207846069335936,
+          "e_above_hull_meV_per_atom": 81.66725852266055,
+          "e_above_hull_meV_per_cation": 224.5849609373165,
+          "decomposition": [
+            {
+              "name": "YLaGdErYb_pyrochlore",
+              "formula": "La2Yb2Gd2Y2Er2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -26.432431030273438
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -26.342505798339847,
+          "e_above_hull_meV_per_atom": 32.700084339420954,
+          "e_above_hull_meV_per_cation": 89.92523193340762,
+          "decomposition": [
+            {
+              "name": "YLaGdErYb_pyrochlore",
+              "formula": "La2Yb2Gd2Y2Er2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -26.432431030273438
+            }
+          ]
+        }
+      }
+    },
+    "YLaSmHoLu": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaSmHoLu_fluorite",
+        "YLaSmHoLu_pyrochlore",
+        "fragYLaSm_pyrochlore",
+        "fragHoLu_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "fragYLaSm_pyrochlore",
+          "formula": "La2Sm2Y2Hf6O21"
+        },
+        {
+          "name": "fragHoLu_fluorite",
+          "formula": "HoLuHf2O7"
+        },
+        {
+          "name": "YLaSmHoLu_pyrochlore",
+          "formula": "La2Sm2Y2Ho2Lu2Hf10O35"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -25.995956420898445,
+          "e_above_hull_meV_per_atom": 3.197442310920451e-11,
+          "e_above_hull_meV_per_cation": 8.79296635503124e-11,
+          "decomposition": [
+            {
+              "name": "YLaSmHoLu_pyrochlore",
+              "formula": "La2Sm2Y2Ho2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -25.995956420898438
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -25.723486328125,
+          "e_above_hull_meV_per_atom": 99.08003373582908,
+          "e_above_hull_meV_per_cation": 272.4700927735299,
+          "decomposition": [
+            {
+              "name": "YLaSmHoLu_pyrochlore",
+              "formula": "La2Sm2Y2Ho2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -25.995956420898438
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -25.940626831054686,
+          "e_above_hull_meV_per_atom": 20.119850852307053,
+          "e_above_hull_meV_per_cation": 55.329589843844396,
+          "decomposition": [
+            {
+              "name": "YLaSmHoLu_pyrochlore",
+              "formula": "La2Sm2Y2Ho2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -25.995956420898438
+            }
+          ]
+        }
+      }
+    },
+    "YLaGdDyLu": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaGdDyLu_fluorite",
+        "YLaGdDyLu_pyrochlore",
+        "fragLaGdDy_pyrochlore",
+        "fragYLu_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "fragYLu_fluorite",
+          "formula": "YLuHf2O7"
+        },
+        {
+          "name": "YLaGdDyLu_pyrochlore",
+          "formula": "La2Gd2Dy2Y2Lu2Hf10O35"
+        },
+        {
+          "name": "fragLaGdDy_pyrochlore",
+          "formula": "La2Gd2Dy2Hf6O21"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -26.9273193359375,
+          "e_above_hull_meV_per_atom": 3.552713678800501e-11,
+          "e_above_hull_meV_per_cation": 9.769962616701378e-11,
+          "decomposition": [
+            {
+              "name": "YLaGdDyLu_pyrochlore",
+              "formula": "La2Gd2Dy2Y2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.9273193359375
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -26.711553955078124,
+          "e_above_hull_meV_per_atom": 78.46013849435352,
+          "e_above_hull_meV_per_cation": 215.76538085947217,
+          "decomposition": [
+            {
+              "name": "YLaGdDyLu_pyrochlore",
+              "formula": "La2Gd2Dy2Y2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.9273193359375
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -26.887411804199218,
+          "e_above_hull_meV_per_atom": 14.511829723046432,
+          "e_above_hull_meV_per_cation": 39.90753173837769,
+          "decomposition": [
+            {
+              "name": "YLaGdDyLu_pyrochlore",
+              "formula": "La2Gd2Dy2Y2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.9273193359375
+            }
+          ]
+        }
+      }
+    },
+    "YLaSmErYb": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaSmErYb_fluorite",
+        "YLaSmErYb_pyrochlore",
+        "fragYLaSm_pyrochlore",
+        "fragErYb_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "YLaSmErYb_pyrochlore",
+          "formula": "La2Yb2Sm2Y2Er2Hf10O35"
+        },
+        {
+          "name": "fragYLaSm_pyrochlore",
+          "formula": "La2Sm2Y2Hf6O21"
+        },
+        {
+          "name": "fragErYb_fluorite",
+          "formula": "YbErHf2O7"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -25.51136779785156,
+          "e_above_hull_meV_per_atom": -6.394884621840902e-11,
+          "e_above_hull_meV_per_cation": -1.758593271006248e-10,
+          "decomposition": [
+            {
+              "name": "YLaSmErYb_pyrochlore",
+              "formula": "La2Yb2Sm2Y2Er2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -25.511367797851562
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -25.28467254638672,
+          "e_above_hull_meV_per_atom": 82.43463689624164,
+          "e_above_hull_meV_per_cation": 226.69525146466452,
+          "decomposition": [
+            {
+              "name": "YLaSmErYb_pyrochlore",
+              "formula": "La2Yb2Sm2Y2Er2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -25.511367797851562
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -25.41146179199219,
+          "e_above_hull_meV_per_atom": 36.32945667606968,
+          "e_above_hull_meV_per_cation": 99.90600585919162,
+          "decomposition": [
+            {
+              "name": "YLaSmErYb_pyrochlore",
+              "formula": "La2Yb2Sm2Y2Er2Hf10O35",
+              "amount": 0.9999999999999929,
+              "eV_per_cation": -25.511367797851562
+            }
+          ]
+        }
+      }
+    },
+    "YLaGdHoYb": {
+      "best_split": "2+3",
+      "entries": [
+        "YLaGdHoYb_fluorite",
+        "YLaGdHoYb_pyrochlore",
+        "fragLaGd_pyrochlore",
+        "fragYHoYb_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "YLaGdHoYb_pyrochlore",
+          "formula": "La2Yb2Gd2Y2Ho2Hf10O35"
+        },
+        {
+          "name": "fragLaGd_pyrochlore",
+          "formula": "LaGdHf2O7"
+        },
+        {
+          "name": "fragYHoYb_fluorite",
+          "formula": "Yb2Y2Ho2Hf6O21"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -26.435708618164064,
+          "e_above_hull_meV_per_atom": -3.375077994860476e-11,
+          "e_above_hull_meV_per_cation": -9.281464485866309e-11,
+          "decomposition": [
+            {
+              "name": "YLaGdHoYb_pyrochlore",
+              "formula": "La2Yb2Gd2Y2Ho2Hf10O35",
+              "amount": 0.9999999999999964,
+              "eV_per_cation": -26.435708618164064
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -26.19458923339844,
+          "e_above_hull_meV_per_atom": 87.67977627837453,
+          "e_above_hull_meV_per_cation": 241.11938476552996,
+          "decomposition": [
+            {
+              "name": "YLaGdHoYb_pyrochlore",
+              "formula": "La2Yb2Gd2Y2Ho2Hf10O35",
+              "amount": 0.9999999999999964,
+              "eV_per_cation": -26.435708618164064
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_2+3",
+          "eV_per_cation": -26.32087310791016,
+          "e_above_hull_meV_per_atom": 41.7583673650217,
+          "e_above_hull_meV_per_cation": 114.83551025380966,
+          "decomposition": [
+            {
+              "name": "YLaGdHoYb_pyrochlore",
+              "formula": "La2Yb2Gd2Y2Ho2Hf10O35",
+              "amount": 0.9999999999999964,
+              "eV_per_cation": -26.435708618164064
+            }
+          ]
+        }
+      }
+    },
+    "YLaSmDyLu": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaSmDyLu_fluorite",
+        "YLaSmDyLu_pyrochlore",
+        "fragLaSmDy_pyrochlore",
+        "fragYLu_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "fragYLu_fluorite",
+          "formula": "YLuHf2O7"
+        },
+        {
+          "name": "fragLaSmDy_pyrochlore",
+          "formula": "La2Sm2Dy2Hf6O21"
+        },
+        {
+          "name": "YLaSmDyLu_pyrochlore",
+          "formula": "La2Sm2Dy2Y2Lu2Hf10O35"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -25.99581298828125,
+          "e_above_hull_meV_per_atom": 3.375077994860476e-11,
+          "e_above_hull_meV_per_cation": 9.281464485866309e-11,
+          "decomposition": [
+            {
+              "name": "YLaSmDyLu_pyrochlore",
+              "formula": "La2Sm2Dy2Y2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -25.99581298828125
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -25.74697265625,
+          "e_above_hull_meV_per_atom": 90.48739346594203,
+          "e_above_hull_meV_per_cation": 248.84033203134058,
+          "decomposition": [
+            {
+              "name": "YLaSmDyLu_pyrochlore",
+              "formula": "La2Sm2Dy2Y2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -25.99581298828125
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -25.95468475341797,
+          "e_above_hull_meV_per_atom": 14.955721768499686,
+          "e_above_hull_meV_per_cation": 41.12823486337414,
+          "decomposition": [
+            {
+              "name": "YLaSmDyLu_pyrochlore",
+              "formula": "La2Sm2Dy2Y2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -25.99581298828125
+            }
+          ]
+        }
+      }
+    },
+    "YLaSmHoYb": {
+      "best_split": "2+3",
+      "entries": [
+        "YLaSmHoYb_fluorite",
+        "YLaSmHoYb_pyrochlore",
+        "fragLaSm_pyrochlore",
+        "fragYHoYb_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "YLaSmHoYb_pyrochlore",
+          "formula": "La2Yb2Sm2Y2Ho2Hf10O35"
+        },
+        {
+          "name": "fragYHoYb_fluorite",
+          "formula": "Yb2Y2Ho2Hf6O21"
+        },
+        {
+          "name": "fragLaSm_pyrochlore",
+          "formula": "LaSmHf2O7"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -25.50693664550781,
+          "e_above_hull_meV_per_atom": -3.197442310920451e-11,
+          "e_above_hull_meV_per_cation": -8.79296635503124e-11,
+          "decomposition": [
+            {
+              "name": "YLaSmHoYb_pyrochlore",
+              "formula": "La2Yb2Sm2Y2Ho2Hf10O35",
+              "amount": 0.9999999999999964,
+              "eV_per_cation": -25.506936645507814
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -25.265011596679688,
+          "e_above_hull_meV_per_atom": 87.9727450283756,
+          "e_above_hull_meV_per_cation": 241.9250488280329,
+          "decomposition": [
+            {
+              "name": "YLaSmHoYb_pyrochlore",
+              "formula": "La2Yb2Sm2Y2Ho2Hf10O35",
+              "amount": 0.9999999999999964,
+              "eV_per_cation": -25.506936645507814
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_2+3",
+          "eV_per_cation": -25.388761291503904,
+          "e_above_hull_meV_per_atom": 42.97285600138778,
+          "e_above_hull_meV_per_cation": 118.1753540038164,
+          "decomposition": [
+            {
+              "name": "YLaSmHoYb_pyrochlore",
+              "formula": "La2Yb2Sm2Y2Ho2Hf10O35",
+              "amount": 0.9999999999999964,
+              "eV_per_cation": -25.506936645507814
+            }
+          ]
+        }
+      }
+    },
+    "YLaGdDyYb": {
+      "best_split": "2+3",
+      "entries": [
+        "YLaGdDyYb_fluorite",
+        "YLaGdDyYb_pyrochlore",
+        "fragLaGd_pyrochlore",
+        "fragYDyYb_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "YLaGdDyYb_pyrochlore",
+          "formula": "La2Yb2Gd2Dy2Y2Hf10O35"
+        },
+        {
+          "name": "fragLaGd_pyrochlore",
+          "formula": "LaGdHf2O7"
+        },
+        {
+          "name": "fragYDyYb_fluorite",
+          "formula": "Yb2Dy2Y2Hf6O21"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -26.438003540039062,
+          "e_above_hull_meV_per_atom": -3.375077994860476e-11,
+          "e_above_hull_meV_per_cation": -9.281464485866309e-11,
+          "decomposition": [
+            {
+              "name": "YLaGdDyYb_pyrochlore",
+              "formula": "La2Yb2Gd2Dy2Y2Hf10O35",
+              "amount": 0.9999999999999964,
+              "eV_per_cation": -26.438003540039062
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -26.16686401367188,
+          "e_above_hull_meV_per_atom": 98.59619140621412,
+          "e_above_hull_meV_per_cation": 271.1395263670888,
+          "decomposition": [
+            {
+              "name": "YLaGdDyYb_pyrochlore",
+              "formula": "La2Yb2Gd2Dy2Y2Hf10O35",
+              "amount": 0.9999999999999964,
+              "eV_per_cation": -26.438003540039062
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_2+3",
+          "eV_per_cation": -26.32969879150391,
+          "e_above_hull_meV_per_atom": 39.38354492184004,
+          "e_above_hull_meV_per_cation": 108.30474853506011,
+          "decomposition": [
+            {
+              "name": "YLaGdDyYb_pyrochlore",
+              "formula": "La2Yb2Gd2Dy2Y2Hf10O35",
+              "amount": 0.9999999999999964,
+              "eV_per_cation": -26.438003540039062
+            }
+          ]
+        }
+      }
+    },
+    "YLaGdErTm": {
+      "best_split": "3+2",
+      "entries": [
+        "YLaGdErTm_fluorite",
+        "YLaGdErTm_pyrochlore",
+        "fragYLaGd_pyrochlore",
+        "fragErTm_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "fragYLaGd_pyrochlore",
+          "formula": "La2Gd2Y2Hf6O21"
+        },
+        {
+          "name": "YLaGdErTm_pyrochlore",
+          "formula": "La2Gd2Y2Er2Tm2Hf10O35"
+        },
+        {
+          "name": "fragErTm_fluorite",
+          "formula": "ErTmHf2O7"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -26.923312377929687,
+          "e_above_hull_meV_per_atom": 3.552713678800501e-11,
+          "e_above_hull_meV_per_cation": 9.769962616701378e-11,
+          "decomposition": [
+            {
+              "name": "YLaGdErTm_pyrochlore",
+              "formula": "La2Gd2Y2Er2Tm2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.923312377929687
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -26.715142822265626,
+          "e_above_hull_meV_per_atom": 75.69802024151429,
+          "e_above_hull_meV_per_cation": 208.16955566416428,
+          "decomposition": [
+            {
+              "name": "YLaGdErTm_pyrochlore",
+              "formula": "La2Gd2Y2Er2Tm2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.923312377929687
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -26.88716644287109,
+          "e_above_hull_meV_per_atom": 13.143976384979439,
+          "e_above_hull_meV_per_cation": 36.14593505869346,
+          "decomposition": [
+            {
+              "name": "YLaGdErTm_pyrochlore",
+              "formula": "La2Gd2Y2Er2Tm2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.923312377929687
+            }
+          ]
+        }
+      }
+    },
+    "YLaSmDyYb": {
+      "best_split": "2+3",
+      "entries": [
+        "YLaSmDyYb_fluorite",
+        "YLaSmDyYb_pyrochlore",
+        "fragLaSm_pyrochlore",
+        "fragYDyYb_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "YLaSmDyYb_pyrochlore",
+          "formula": "La2Yb2Sm2Dy2Y2Hf10O35"
+        },
+        {
+          "name": "fragYDyYb_fluorite",
+          "formula": "Yb2Dy2Y2Hf6O21"
+        },
+        {
+          "name": "fragLaSm_pyrochlore",
+          "formula": "LaSmHf2O7"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -25.51307830810547,
+          "e_above_hull_meV_per_atom": -3.375077994860476e-11,
+          "e_above_hull_meV_per_cation": -9.281464485866309e-11,
+          "decomposition": [
+            {
+              "name": "YLaSmDyYb_pyrochlore",
+              "formula": "La2Yb2Sm2Dy2Y2Hf10O35",
+              "amount": 0.9999999999999964,
+              "eV_per_cation": -25.51307830810547
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -25.257852172851564,
+          "e_above_hull_meV_per_atom": 92.80950372865959,
+          "e_above_hull_meV_per_cation": 255.22613525381388,
+          "decomposition": [
+            {
+              "name": "YLaSmDyYb_pyrochlore",
+              "formula": "La2Yb2Sm2Dy2Y2Hf10O35",
+              "amount": 0.9999999999999964,
+              "eV_per_cation": -25.51307830810547
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_2+3",
+          "eV_per_cation": -25.397586975097656,
+          "e_above_hull_meV_per_atom": 41.996848366444794,
+          "e_above_hull_meV_per_cation": 115.49133300772318,
+          "decomposition": [
+            {
+              "name": "YLaSmDyYb_pyrochlore",
+              "formula": "La2Yb2Sm2Dy2Y2Hf10O35",
+              "amount": 0.9999999999999964,
+              "eV_per_cation": -25.51307830810547
+            }
+          ]
+        }
+      }
+    },
+    "LaSmGdYLu": {
+      "best_split": "3+2",
+      "entries": [
+        "LaSmGdYLu_fluorite",
+        "LaSmGdYLu_pyrochlore",
+        "fragLaSmGd_pyrochlore",
+        "fragYLu_fluorite"
+      ],
+      "stable_entries": [
+        {
+          "name": "LaSmGdYLu_pyrochlore",
+          "formula": "La2Sm2Gd2Y2Lu2Hf10O35"
+        },
+        {
+          "name": "fragYLu_fluorite",
+          "formula": "YLuHf2O7"
+        },
+        {
+          "name": "fragLaSmGd_pyrochlore",
+          "formula": "La2Sm2Gd2Hf6O21"
+        }
+      ],
+      "at_target": {
+        "parent_pyrochlore": {
+          "label": "parent_pyrochlore",
+          "eV_per_cation": -26.929281616210936,
+          "e_above_hull_meV_per_atom": 3.552713678800501e-11,
+          "e_above_hull_meV_per_cation": 9.769962616701378e-11,
+          "decomposition": [
+            {
+              "name": "LaSmGdYLu_pyrochlore",
+              "formula": "La2Sm2Gd2Y2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.929281616210936
+            }
+          ]
+        },
+        "parent_fluorite": {
+          "label": "parent_fluorite",
+          "eV_per_cation": -26.696075439453125,
+          "e_above_hull_meV_per_atom": 84.80224609378517,
+          "e_above_hull_meV_per_cation": 233.20617675790922,
+          "decomposition": [
+            {
+              "name": "LaSmGdYLu_pyrochlore",
+              "formula": "La2Sm2Gd2Y2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.929281616210936
+            }
+          ]
+        },
+        "best_split": {
+          "label": "best_split_3+2",
+          "eV_per_cation": -26.88762847900391,
+          "e_above_hull_meV_per_atom": 15.146595348046077,
+          "e_above_hull_meV_per_cation": 41.65313720712671,
+          "decomposition": [
+            {
+              "name": "LaSmGdYLu_pyrochlore",
+              "formula": "La2Sm2Gd2Y2Lu2Hf10O35",
+              "amount": 1.0000000000000036,
+              "eV_per_cation": -26.929281616210936
+            }
+          ]
+        }
+      }
+    }
+  }
+}

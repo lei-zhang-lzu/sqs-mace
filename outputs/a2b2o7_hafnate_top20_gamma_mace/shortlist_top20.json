@@ -1,0 +1,27 @@
+{
+  "gate": "Fan & >=2 of {La,Sm,Gd} & >=1 of {Y,Yb,Lu}",
+  "rank_by": "gamma_M descending",
+  "top_n": 20,
+  "names": [
+    "YLaGdYbLu",
+    "YLaSmYbLu",
+    "YLaGdTmLu",
+    "YLaSmTmLu",
+    "YLaGdErLu",
+    "YLaGdTmYb",
+    "YLaSmErLu",
+    "YLaGdHoLu",
+    "YLaSmTmYb",
+    "YLaGdErYb",
+    "YLaSmHoLu",
+    "YLaGdDyLu",
+    "YLaSmErYb",
+    "YLaGdHoYb",
+    "YLaSmDyLu",
+    "YLaSmHoYb",
+    "YLaGdDyYb",
+    "YLaGdErTm",
+    "YLaSmDyYb",
+    "LaSmGdYLu"
+  ]
+}

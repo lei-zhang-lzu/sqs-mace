@@ -1,0 +1,204 @@
+shortlist 20 -> F:\cursor_project\cursor_project\SQS_MACE\outputs\a2b2o7_hafnate_top20_gamma_mace\shortlist_top20.csv
+  # 1  YLaGdYbLu     gamma_M=0.04657  delta_r=6.39%
+  # 2  YLaSmYbLu     gamma_M=0.04643  delta_r=6.54%
+  # 3  YLaGdTmLu     gamma_M=0.04518  delta_r=6.24%
+  # 4  YLaSmTmLu     gamma_M=0.04490  delta_r=6.38%
+  # 5  YLaGdErLu     gamma_M=0.04468  delta_r=6.10%
+  # 6  YLaGdTmYb     gamma_M=0.04439  delta_r=6.09%
+  # 7  YLaSmErLu     gamma_M=0.04433  delta_r=6.23%
+  # 8  YLaGdHoLu     gamma_M=0.04404  delta_r=5.98%
+  # 9  YLaSmTmYb     gamma_M=0.04403  delta_r=6.22%
+  #10  YLaGdErYb     gamma_M=0.04386  delta_r=5.94%
+  #11  YLaSmHoLu     gamma_M=0.04362  delta_r=6.09%
+  #12  YLaGdDyLu     gamma_M=0.04345  delta_r=5.87%
+  #13  YLaSmErYb     gamma_M=0.04345  delta_r=6.06%
+  #14  YLaGdHoYb     gamma_M=0.04320  delta_r=5.81%
+  #15  YLaSmDyLu     gamma_M=0.04295  delta_r=5.97%
+  #16  YLaSmHoYb     gamma_M=0.04271  delta_r=5.91%
+  #17  YLaGdDyYb     gamma_M=0.04259  delta_r=5.69%
+  #18  YLaGdErTm     gamma_M=0.04228  delta_r=5.77%
+  #19  YLaSmDyYb     gamma_M=0.04201  delta_r=5.78%
+  #20  LaSmGdYLu     gamma_M=0.04179  delta_r=5.82%
+unique cells to score: 68  (parents 40, frags after dedupe in total)
+YLaGdYbLu_fluorite: 40 cat + 70 O (110 atoms)
+YLaGdYbLu_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaSmYbLu_fluorite: 40 cat + 70 O (110 atoms)
+YLaSmYbLu_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaGdTmLu_fluorite: 40 cat + 70 O (110 atoms)
+YLaGdTmLu_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaSmTmLu_fluorite: 40 cat + 70 O (110 atoms)
+YLaSmTmLu_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaGdErLu_fluorite: 40 cat + 70 O (110 atoms)
+YLaGdErLu_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaGdTmYb_fluorite: 40 cat + 70 O (110 atoms)
+YLaGdTmYb_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaSmErLu_fluorite: 40 cat + 70 O (110 atoms)
+YLaSmErLu_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaGdHoLu_fluorite: 40 cat + 70 O (110 atoms)
+YLaGdHoLu_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaSmTmYb_fluorite: 40 cat + 70 O (110 atoms)
+YLaSmTmYb_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaGdErYb_fluorite: 40 cat + 70 O (110 atoms)
+YLaGdErYb_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaSmHoLu_fluorite: 40 cat + 70 O (110 atoms)
+YLaSmHoLu_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaGdDyLu_fluorite: 40 cat + 70 O (110 atoms)
+YLaGdDyLu_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaSmErYb_fluorite: 40 cat + 70 O (110 atoms)
+YLaSmErYb_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaGdHoYb_fluorite: 40 cat + 70 O (110 atoms)
+YLaGdHoYb_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaSmDyLu_fluorite: 40 cat + 70 O (110 atoms)
+YLaSmDyLu_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaSmHoYb_fluorite: 40 cat + 70 O (110 atoms)
+YLaSmHoYb_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaGdDyYb_fluorite: 40 cat + 70 O (110 atoms)
+YLaGdDyYb_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaGdErTm_fluorite: 40 cat + 70 O (110 atoms)
+YLaGdErTm_pyrochlore: 40 cat + 70 O (110 atoms)
+YLaSmDyYb_fluorite: 40 cat + 70 O (110 atoms)
+YLaSmDyYb_pyrochlore: 40 cat + 70 O (110 atoms)
+LaSmGdYLu_fluorite: 40 cat + 70 O (110 atoms)
+LaSmGdYLu_pyrochlore: 40 cat + 70 O (110 atoms)
+fragLaGd_pyrochlore: 40 cat + 70 O (110 atoms)
+fragYYbLu_fluorite: 24 cat + 42 O (66 atoms)
+fragYLaGd_pyrochlore: 24 cat + 42 O (66 atoms)
+fragYbLu_fluorite: 40 cat + 70 O (110 atoms)
+fragLaSm_pyrochlore: 40 cat + 70 O (110 atoms)
+fragYLaSm_pyrochlore: 24 cat + 42 O (66 atoms)
+fragYTmLu_fluorite: 24 cat + 42 O (66 atoms)
+fragTmLu_fluorite: 40 cat + 70 O (110 atoms)
+fragYErLu_fluorite: 24 cat + 42 O (66 atoms)
+fragErLu_fluorite: 40 cat + 70 O (110 atoms)
+fragYTmYb_fluorite: 24 cat + 42 O (66 atoms)
+fragTmYb_fluorite: 40 cat + 70 O (110 atoms)
+fragYHoLu_fluorite: 24 cat + 42 O (66 atoms)
+fragHoLu_fluorite: 40 cat + 70 O (110 atoms)
+fragYErYb_fluorite: 24 cat + 42 O (66 atoms)
+fragErYb_fluorite: 40 cat + 70 O (110 atoms)
+fragYDyLu_fluorite: 24 cat + 42 O (66 atoms)
+fragLaGdDy_pyrochlore: 24 cat + 42 O (66 atoms)
+fragYLu_fluorite: 40 cat + 70 O (110 atoms)
+fragYHoYb_fluorite: 24 cat + 42 O (66 atoms)
+fragHoYb_fluorite: 40 cat + 70 O (110 atoms)
+fragLaSmDy_pyrochlore: 24 cat + 42 O (66 atoms)
+fragYDyYb_fluorite: 24 cat + 42 O (66 atoms)
+fragYYb_fluorite: 40 cat + 70 O (110 atoms)
+fragYErTm_fluorite: 24 cat + 42 O (66 atoms)
+fragErTm_fluorite: 40 cat + 70 O (110 atoms)
+fragYGdLu_fluorite: 24 cat + 42 O (66 atoms)
+fragLaSmGd_pyrochlore: 24 cat + 42 O (66 atoms)
+Loading MACE medium-mpa-0 float32 on cuda
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Using local MACE checkpoint C:\Users\lzu\.cache\mace\macempa0mediummodel
+Using float32 for MACECalculator, which is faster but less accurate. Recommended for MD. Use float64 for geometry optimization.
+[1/68] YLaGdYbLu_fluorite: -26121.0 meV/cation
+[2/68] YLaGdYbLu_pyrochlore: -26420.7 meV/cation
+[3/68] YLaSmYbLu_fluorite: -25259.1 meV/cation
+[4/68] YLaSmYbLu_pyrochlore: -25497.7 meV/cation
+[5/68] YLaGdTmLu_fluorite: -26628.7 meV/cation
+[6/68] YLaGdTmLu_pyrochlore: -26913.2 meV/cation
+[7/68] YLaSmTmLu_fluorite: -25737.6 meV/cation
+[8/68] YLaSmTmLu_pyrochlore: -25984.7 meV/cation
+[9/68] YLaGdErLu_fluorite: -26758.1 meV/cation
+[10/68] YLaGdErLu_pyrochlore: -26919.5 meV/cation
+[11/68] YLaGdTmYb_fluorite: -26165.3 meV/cation
+[12/68] YLaGdTmYb_pyrochlore: -26420.9 meV/cation
+[13/68] YLaSmErLu_fluorite: -25757.3 meV/cation
+[14/68] YLaSmErLu_pyrochlore: -25991.6 meV/cation
+[15/68] YLaGdHoLu_fluorite: -26739.9 meV/cation
+[16/68] YLaGdHoLu_pyrochlore: -26921.4 meV/cation
+[17/68] YLaSmTmYb_fluorite: -25234.6 meV/cation
+[18/68] YLaSmTmYb_pyrochlore: -25499.0 meV/cation
+[19/68] YLaGdErYb_fluorite: -26207.8 meV/cation
+[20/68] YLaGdErYb_pyrochlore: -26432.4 meV/cation
+[21/68] YLaSmHoLu_fluorite: -25723.5 meV/cation
+[22/68] YLaSmHoLu_pyrochlore: -25996.0 meV/cation
+[23/68] YLaGdDyLu_fluorite: -26711.6 meV/cation
+[24/68] YLaGdDyLu_pyrochlore: -26927.3 meV/cation
+[25/68] YLaSmErYb_fluorite: -25284.7 meV/cation
+[26/68] YLaSmErYb_pyrochlore: -25511.4 meV/cation
+[27/68] YLaGdHoYb_fluorite: -26194.6 meV/cation
+[28/68] YLaGdHoYb_pyrochlore: -26435.7 meV/cation
+[29/68] YLaSmDyLu_fluorite: -25747.0 meV/cation
+[30/68] YLaSmDyLu_pyrochlore: -25995.8 meV/cation
+[31/68] YLaSmHoYb_fluorite: -25265.0 meV/cation
+[32/68] YLaSmHoYb_pyrochlore: -25506.9 meV/cation
+[33/68] YLaGdDyYb_fluorite: -26166.9 meV/cation
+[34/68] YLaGdDyYb_pyrochlore: -26438.0 meV/cation
+[35/68] YLaGdErTm_fluorite: -26715.1 meV/cation
+[36/68] YLaGdErTm_pyrochlore: -26923.3 meV/cation
+[37/68] YLaSmDyYb_fluorite: -25257.9 meV/cation
+[38/68] YLaSmDyYb_pyrochlore: -25513.1 meV/cation
+[39/68] LaSmGdYLu_fluorite: -26696.1 meV/cation
+[40/68] LaSmGdYLu_pyrochlore: -26929.3 meV/cation
+[41/68] fragLaGd_pyrochlore: -28234.5 meV/cation
+[42/68] fragYYbLu_fluorite: -25042.4 meV/cation
+[43/68] fragYLaGd_pyrochlore: -27710.6 meV/cation
+[44/68] fragYbLu_fluorite: -24329.3 meV/cation
+[45/68] fragLaSm_pyrochlore: -25904.2 meV/cation
+[46/68] fragYLaSm_pyrochlore: -26158.8 meV/cation
+[47/68] fragYTmLu_fluorite: -25991.2 meV/cation
+[48/68] fragTmLu_fluorite: -25710.5 meV/cation
+[49/68] fragYErLu_fluorite: -25848.8 meV/cation
+[50/68] fragErLu_fluorite: -25647.1 meV/cation
+[51/68] fragYTmYb_fluorite: -25035.3 meV/cation
+[52/68] fragTmYb_fluorite: -24272.5 meV/cation
+[53/68] fragYHoLu_fluorite: -25915.5 meV/cation
+[54/68] fragHoLu_fluorite: -25613.3 meV/cation
+[55/68] fragYErYb_fluorite: -25051.5 meV/cation
+[56/68] fragErYb_fluorite: -24290.4 meV/cation
+[57/68] fragYDyLu_fluorite: -25908.1 meV/cation
+[58/68] fragLaGdDy_pyrochlore: -27420.4 meV/cation
+[59/68] fragYLu_fluorite: -26088.0 meV/cation
+[60/68] fragYHoYb_fluorite: -25045.1 meV/cation
+[61/68] fragHoYb_fluorite: -24215.9 meV/cation
+[62/68] fragLaSmDy_pyrochlore: -25865.8 meV/cation
+[63/68] fragYDyYb_fluorite: -25059.9 meV/cation
+[64/68] fragYYb_fluorite: -24649.6 meV/cation
+[65/68] fragYErTm_fluorite: -25932.6 meV/cation
+[66/68] fragErTm_fluorite: -25652.0 meV/cation
+[67/68] fragYGdLu_fluorite: -27496.4 meV/cation
+[68/68] fragLaSmGd_pyrochlore: -27420.7 meV/cation
+YLaGdYbLu 2+3: dE_PF=-101.5  mix-P=+101.5 meV/cation
+YLaGdYbLu 3+2: dE_PF=-62.6  mix-P=+62.6 meV/cation
+YLaSmYbLu 2+3: dE_PF=-110.6  mix-P=+110.6 meV/cation
+YLaSmYbLu 3+2: dE_PF=-70.7  mix-P=+70.7 meV/cation
+YLaGdTmLu 2+3: dE_PF=-24.7  mix-P=+24.7 meV/cation
+YLaGdTmLu 3+2: dE_PF=-2.7  mix-P=+2.7 meV/cation
+YLaSmTmLu 2+3: dE_PF=-28.4  mix-P=+28.4 meV/cation
+YLaSmTmLu 3+2: dE_PF=-5.2  mix-P=+5.2 meV/cation
+YLaGdErLu 2+3: dE_PF=-116.4  mix-P=+116.4 meV/cation
+YLaGdErLu 3+2: dE_PF=-34.3  mix-P=+34.3 meV/cation
+YLaGdTmYb 2+3: dE_PF=-105.9  mix-P=+105.9 meV/cation
+YLaGdTmYb 3+2: dE_PF=-85.5  mix-P=+85.5 meV/cation
+YLaSmErLu 2+3: dE_PF=-120.7  mix-P=+120.7 meV/cation
+YLaSmErLu 3+2: dE_PF=-37.4  mix-P=+37.4 meV/cation
+YLaGdHoLu 2+3: dE_PF=-78.4  mix-P=+78.4 meV/cation
+YLaGdHoLu 3+2: dE_PF=-49.8  mix-P=+49.8 meV/cation
+YLaSmTmYb 2+3: dE_PF=-116.1  mix-P=+116.1 meV/cation
+YLaSmTmYb 3+2: dE_PF=-94.7  mix-P=+94.7 meV/cation
+YLaGdErYb 2+3: dE_PF=-107.7  mix-P=+107.7 meV/cation
+YLaGdErYb 3+2: dE_PF=-89.9  mix-P=+89.9 meV/cation
+YLaSmHoLu 2+3: dE_PF=-85.0  mix-P=+85.0 meV/cation
+YLaSmHoLu 3+2: dE_PF=-55.3  mix-P=+55.3 meV/cation
+YLaGdDyLu 2+3: dE_PF=-88.7  mix-P=+88.7 meV/cation
+YLaGdDyLu 3+2: dE_PF=-39.9  mix-P=+39.9 meV/cation
+YLaSmErYb 2+3: dE_PF=-118.8  mix-P=+118.8 meV/cation
+YLaSmErYb 3+2: dE_PF=-99.9  mix-P=+99.9 meV/cation
+YLaGdHoYb 2+3: dE_PF=-114.8  mix-P=+114.8 meV/cation
+YLaGdHoYb 3+2: dE_PF=-123.0  mix-P=+123.0 meV/cation
+YLaSmDyLu 2+3: dE_PF=-89.3  mix-P=+89.3 meV/cation
+YLaSmDyLu 3+2: dE_PF=-41.1  mix-P=+41.1 meV/cation
+YLaSmHoYb 2+3: dE_PF=-118.2  mix-P=+118.2 meV/cation
+YLaSmHoYb 3+2: dE_PF=-125.2  mix-P=+125.2 meV/cation
+YLaGdDyYb 2+3: dE_PF=-108.3  mix-P=+108.3 meV/cation
+YLaGdDyYb 3+2: dE_PF=-125.9  mix-P=+125.9 meV/cation
+YLaGdErTm 2+3: dE_PF=-70.0  mix-P=+70.0 meV/cation
+YLaGdErTm 3+2: dE_PF=-36.1  mix-P=+36.1 meV/cation
+YLaSmDyYb 2+3: dE_PF=-115.5  mix-P=+115.5 meV/cation
+YLaSmDyYb 3+2: dE_PF=-133.7  mix-P=+133.7 meV/cation
+LaSmGdYLu 2+3: dE_PF=-69.8  mix-P=+69.8 meV/cation
+LaSmGdYLu 3+2: dE_PF=-41.7  mix-P=+41.7 meV/cation
+Wrote F:\cursor_project\cursor_project\SQS_MACE\outputs\a2b2o7_hafnate_top20_gamma_mace\ranked_dual_phase.csv
+Wrote F:\cursor_project\cursor_project\SQS_MACE\outputs\a2b2o7_hafnate_top20_gamma_mace\summary.json

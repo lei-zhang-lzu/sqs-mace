@@ -1,0 +1,3 @@
+fiber,formula,has_Yb,queue_rank,holdout,r_A_over_r_Hf,delta_r_pct,gamma_M,in_fan_box,subramanian_P,n_cations,n_oxygen,o_per_cation,delta_O,e_fluorite_eV_per_cation,e_pyrochlore_eV_per_cation,dE_F_minus_P_meV,pyrochlore_lower,error_fluorite,error_pyrochlore
+YHoErYbLu,(YHoErYbLu)2Hf2O7,1,1,1,1.4084507042253522,1.646815108019109,0.045092576781859,0,0,40,70,1.75,0.25,-25.30570174550466,-25.4404922046915,134.79045918683852,True,,
+LaSmGdYLu,(LaSmGdYLu)2Hf2O7,0,2,1,1.4895774647887323,5.821191856953385,0.0417892324425508,1,1,40,70,1.75,0.25,-26.694620746870818,-26.929283371203024,234.66262433220564,True,,

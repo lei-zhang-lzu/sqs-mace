@@ -1,0 +1,21 @@
+{
+  "tag": "end_Gd_03",
+  "energy": -956.2772216796875,
+  "per_cation": -29.883663177490234,
+  "n_atoms": 80,
+  "n_cation": 32,
+  "atomic_fmax": 0.04829948768019676,
+  "steps": 184,
+  "converged": true,
+  "volume": 1319.7893525833006,
+  "volume_per_cation": 41.24341726822814,
+  "lengths": [
+    11.023340270762784,
+    10.9317810044331,
+    10.952394202022871
+  ],
+  "min_distance": 2.1295251599832072,
+  "model": "mace-mpa-0-medium",
+  "dtype": "float32",
+  "fmax_target": 0.05
+}

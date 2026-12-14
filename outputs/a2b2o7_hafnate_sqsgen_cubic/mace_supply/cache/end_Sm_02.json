@@ -1,0 +1,21 @@
+{
+  "tag": "end_Sm_02",
+  "energy": -654.7025756835938,
+  "per_cation": -20.459455490112305,
+  "n_atoms": 80,
+  "n_cation": 32,
+  "atomic_fmax": 0.045644599944353104,
+  "steps": 85,
+  "converged": true,
+  "volume": 1378.9725159220704,
+  "volume_per_cation": 43.0928911225647,
+  "lengths": [
+    11.156331088029695,
+    11.119062081126275,
+    11.118237097458106
+  ],
+  "min_distance": 2.1422663214045747,
+  "model": "mace-mpa-0-medium",
+  "dtype": "float32",
+  "fmax_target": 0.05
+}

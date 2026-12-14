@@ -1,0 +1,45 @@
+{
+  "pipeline": "a2b2o7_hafnate_tie4_cubic",
+  "parents": [
+    "YHoErTmLu",
+    "LaSmErTmLu",
+    "YLaGdTmLu",
+    "YLaSmTmLu"
+  ],
+  "model": "mace-mpa-0-medium",
+  "dtype": "float32",
+  "parent_pyrochlore": "5x2x2",
+  "other_cells": "cubic sqsgenerator",
+  "note": "dE_PF uses the higher of 2+3 and 3+2. 5-RE pyrochlore is 5x2x2 because the cubic 5x5x5 cell is 11000 atoms.",
+  "best_vs_light": [
+    {
+      "parent": "YHoErTmLu",
+      "split_light": "3+2",
+      "dE_light_meV": 4.26788330078054,
+      "split_cubic": "3+2",
+      "dE_cubic_meV": -30.409749348962123
+    },
+    {
+      "parent": "LaSmErTmLu",
+      "split_light": "3+2",
+      "dE_light_meV": -2.593994140625,
+      "split_cubic": "3+2",
+      "dE_cubic_meV": -21.384006076388573
+    },
+    {
+      "parent": "YLaGdTmLu",
+      "split_light": "3+2",
+      "dE_light_meV": -2.745056152342329,
+      "split_cubic": "3+2",
+      "dE_cubic_meV": -25.269911024306424
+    },
+    {
+      "parent": "YLaSmTmLu",
+      "split_light": "3+2",
+      "dE_light_meV": -5.308532714842329,
+      "split_cubic": "3+2",
+      "dE_cubic_meV": -22.296820746529278
+    }
+  ],
+  "figure": "F:\\cursor_project\\cursor_project\\SQS_MACE\\outputs\\a2b2o7_subtask11\\figures\\fig4_tie4_cubic_dE.png"
+}

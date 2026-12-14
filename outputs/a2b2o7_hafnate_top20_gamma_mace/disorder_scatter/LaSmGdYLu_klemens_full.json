@@ -1,0 +1,306 @@
+{
+  "default_model": "Abeles/Wan complete Gamma (Sci. Rep. 2024 Eq. form)",
+  "formula": "(LaSmGdYLu)2Hf2O7",
+  "site": "A-site equimolar; B=Hf fixed",
+  "poisson_nu": 0.25,
+  "default_gruneisen": 1.5,
+  "Abeles_prefactor_2_9_times_6p4_sq": 9.102222222222224,
+  "fitting_status": "gamma_G swept, not least-squares fit; no in-repo measured kappa for this hafnate series.",
+  "model_catalog": {
+    "Abeles_Wan": {
+      "use_as_default": true,
+      "equation": "Gamma = sum x[(dM/M)^2 + (2/9)(6.4*gamma_G*(1+nu)/(1-nu))^2 (dR/R)^2]",
+      "papers": [
+        "Abeles B., Phys. Rev. 131, 1906 (1963)",
+        "Wan et al. form; Sci. Rep. 14, 13315 (2024) Eqs. 21-23"
+      ],
+      "code_assets": [
+        "https://github.com/BabbyMatisse/Thermal-Conductivity (SMath worksheets)"
+      ]
+    },
+    "HE_reduced_Wang2024": {
+      "use_as_default": false,
+      "equation": "Gamma = Gamma_M + 2*Gamma_r0",
+      "papers": [
+        "Wang, Lan, Song, arXiv:2405.15078 (rocksalt + pyrochlore HE ceramics)"
+      ],
+      "note": "Strain-field term dropped; lattice disorder proxies force-constant disorder."
+    },
+    "not_used_here": [
+      "phono3py / Ph3pyWF / kaldo -- DFT or MLIP BTE (heavy)",
+      "HuggingFace Phonix / auto-kappa -- anharmonic phonon DB, not analytic HE screen"
+    ]
+  },
+  "blocks": {
+    "parent": {
+      "label": "parent",
+      "metals": "La-Sm-Gd-Y-Lu",
+      "Gamma_M": 0.041789232442550894,
+      "Gamma_r0": 0.003388627463546042,
+      "default_gamma_G": 1.5,
+      "default_nu": 0.25,
+      "default_model": "Abeles_Wan_SciRep2024",
+      "default": {
+        "gamma_G": 1.5,
+        "nu": 0.25,
+        "eps0": 2.5,
+        "Abeles_prefactor": 9.102222222222224,
+        "Gamma_M": 0.041789232442550894,
+        "Gamma_r0": 0.003388627463546042,
+        "Gamma_strain_Abeles": 0.1927752512595082,
+        "Gamma_Abeles": 0.2345644837020591,
+        "Gamma_HE_reduced": 0.048566487369642974,
+        "mass_fraction_of_Abeles": 0.17815669185293653
+      },
+      "gamma_G_sweep": [
+        {
+          "gamma_G": 0.0,
+          "nu": 0.25,
+          "eps0": 0.0,
+          "Abeles_prefactor": 9.102222222222224,
+          "Gamma_M": 0.041789232442550894,
+          "Gamma_r0": 0.003388627463546042,
+          "Gamma_strain_Abeles": 0.0,
+          "Gamma_Abeles": 0.041789232442550894,
+          "Gamma_HE_reduced": 0.048566487369642974,
+          "mass_fraction_of_Abeles": 1.0
+        },
+        {
+          "gamma_G": 1.0,
+          "nu": 0.25,
+          "eps0": 1.6666666666666667,
+          "Abeles_prefactor": 9.102222222222224,
+          "Gamma_M": 0.041789232442550894,
+          "Gamma_r0": 0.003388627463546042,
+          "Gamma_strain_Abeles": 0.08567788944867032,
+          "Gamma_Abeles": 0.12746712189122122,
+          "Gamma_HE_reduced": 0.048566487369642974,
+          "mass_fraction_of_Abeles": 0.32784322594349685
+        },
+        {
+          "gamma_G": 1.5,
+          "nu": 0.25,
+          "eps0": 2.5,
+          "Abeles_prefactor": 9.102222222222224,
+          "Gamma_M": 0.041789232442550894,
+          "Gamma_r0": 0.003388627463546042,
+          "Gamma_strain_Abeles": 0.1927752512595082,
+          "Gamma_Abeles": 0.2345644837020591,
+          "Gamma_HE_reduced": 0.048566487369642974,
+          "mass_fraction_of_Abeles": 0.17815669185293653
+        },
+        {
+          "gamma_G": 2.0,
+          "nu": 0.25,
+          "eps0": 3.3333333333333335,
+          "Abeles_prefactor": 9.102222222222224,
+          "Gamma_M": 0.041789232442550894,
+          "Gamma_r0": 0.003388627463546042,
+          "Gamma_strain_Abeles": 0.34271155779468127,
+          "Gamma_Abeles": 0.38450079023723216,
+          "Gamma_HE_reduced": 0.048566487369642974,
+          "mass_fraction_of_Abeles": 0.10868438636177435
+        }
+      ]
+    },
+    "large_LaSmGd": {
+      "label": "large_LaSmGd",
+      "metals": "La-Sm-Gd",
+      "Gamma_M": 0.0025840621268794603,
+      "Gamma_r0": 0.0017242359326117738,
+      "default_gamma_G": 1.5,
+      "default_nu": 0.25,
+      "default_model": "Abeles_Wan_SciRep2024",
+      "default": {
+        "gamma_G": 1.5,
+        "nu": 0.25,
+        "eps0": 2.5,
+        "Abeles_prefactor": 9.102222222222224,
+        "Gamma_M": 0.0025840621268794603,
+        "Gamma_r0": 0.0017242359326117738,
+        "Gamma_strain_Abeles": 0.09808986638858093,
+        "Gamma_Abeles": 0.10067392851546039,
+        "Gamma_HE_reduced": 0.006032533992103008,
+        "mass_fraction_of_Abeles": 0.02566763972543923
+      },
+      "gamma_G_sweep": [
+        {
+          "gamma_G": 0.0,
+          "nu": 0.25,
+          "eps0": 0.0,
+          "Abeles_prefactor": 9.102222222222224,
+          "Gamma_M": 0.0025840621268794603,
+          "Gamma_r0": 0.0017242359326117738,
+          "Gamma_strain_Abeles": 0.0,
+          "Gamma_Abeles": 0.0025840621268794603,
+          "Gamma_HE_reduced": 0.006032533992103008,
+          "mass_fraction_of_Abeles": 1.0
+        },
+        {
+          "gamma_G": 1.0,
+          "nu": 0.25,
+          "eps0": 1.6666666666666667,
+          "Abeles_prefactor": 9.102222222222224,
+          "Gamma_M": 0.0025840621268794603,
+          "Gamma_r0": 0.0017242359326117738,
+          "Gamma_strain_Abeles": 0.04359549617270264,
+          "Gamma_Abeles": 0.046179558299582105,
+          "Gamma_HE_reduced": 0.006032533992103008,
+          "mass_fraction_of_Abeles": 0.055956839390186294
+        },
+        {
+          "gamma_G": 1.5,
+          "nu": 0.25,
+          "eps0": 2.5,
+          "Abeles_prefactor": 9.102222222222224,
+          "Gamma_M": 0.0025840621268794603,
+          "Gamma_r0": 0.0017242359326117738,
+          "Gamma_strain_Abeles": 0.09808986638858093,
+          "Gamma_Abeles": 0.10067392851546039,
+          "Gamma_HE_reduced": 0.006032533992103008,
+          "mass_fraction_of_Abeles": 0.02566763972543923
+        },
+        {
+          "gamma_G": 2.0,
+          "nu": 0.25,
+          "eps0": 3.3333333333333335,
+          "Abeles_prefactor": 9.102222222222224,
+          "Gamma_M": 0.0025840621268794603,
+          "Gamma_r0": 0.0017242359326117738,
+          "Gamma_strain_Abeles": 0.17438198469081057,
+          "Gamma_Abeles": 0.17696604681769001,
+          "Gamma_HE_reduced": 0.006032533992103008,
+          "mass_fraction_of_Abeles": 0.014602022101683465
+        }
+      ]
+    },
+    "small_YLu": {
+      "label": "small_YLu",
+      "metals": "Y-Lu",
+      "Gamma_M": 0.10637109949190629,
+      "Gamma_r0": 0.0004427693061473633,
+      "default_gamma_G": 1.5,
+      "default_nu": 0.25,
+      "default_model": "Abeles_Wan_SciRep2024",
+      "default": {
+        "gamma_G": 1.5,
+        "nu": 0.25,
+        "eps0": 2.5,
+        "Abeles_prefactor": 9.102222222222224,
+        "Gamma_M": 0.10637109949190629,
+        "Gamma_r0": 0.0004427693061473633,
+        "Gamma_strain_Abeles": 0.025188653860827782,
+        "Gamma_Abeles": 0.13155975335273407,
+        "Gamma_HE_reduced": 0.10725663810420101,
+        "mass_fraction_of_Abeles": 0.808538301274458
+      },
+      "gamma_G_sweep": [
+        {
+          "gamma_G": 0.0,
+          "nu": 0.25,
+          "eps0": 0.0,
+          "Abeles_prefactor": 9.102222222222224,
+          "Gamma_M": 0.10637109949190629,
+          "Gamma_r0": 0.0004427693061473633,
+          "Gamma_strain_Abeles": 0.0,
+          "Gamma_Abeles": 0.10637109949190629,
+          "Gamma_HE_reduced": 0.10725663810420101,
+          "mass_fraction_of_Abeles": 1.0
+        },
+        {
+          "gamma_G": 1.0,
+          "nu": 0.25,
+          "eps0": 1.6666666666666667,
+          "Abeles_prefactor": 9.102222222222224,
+          "Gamma_M": 0.10637109949190629,
+          "Gamma_r0": 0.0004427693061473633,
+          "Gamma_strain_Abeles": 0.011194957271479017,
+          "Gamma_Abeles": 0.1175660567633853,
+          "Gamma_HE_reduced": 0.10725663810420101,
+          "mass_fraction_of_Abeles": 0.9047773006964919
+        },
+        {
+          "gamma_G": 1.5,
+          "nu": 0.25,
+          "eps0": 2.5,
+          "Abeles_prefactor": 9.102222222222224,
+          "Gamma_M": 0.10637109949190629,
+          "Gamma_r0": 0.0004427693061473633,
+          "Gamma_strain_Abeles": 0.025188653860827782,
+          "Gamma_Abeles": 0.13155975335273407,
+          "Gamma_HE_reduced": 0.10725663810420101,
+          "mass_fraction_of_Abeles": 0.808538301274458
+        },
+        {
+          "gamma_G": 2.0,
+          "nu": 0.25,
+          "eps0": 3.3333333333333335,
+          "Abeles_prefactor": 9.102222222222224,
+          "Gamma_M": 0.10637109949190629,
+          "Gamma_r0": 0.0004427693061473633,
+          "Gamma_strain_Abeles": 0.044779829085916066,
+          "Gamma_Abeles": 0.15115092857782236,
+          "Gamma_HE_reduced": 0.10725663810420101,
+          "mass_fraction_of_Abeles": 0.703740959402307
+        }
+      ]
+    }
+  },
+  "parent_vs_3p2_halves": [
+    {
+      "gamma_G": 0.0,
+      "nu": 0.25,
+      "parent_Gamma_Abeles": 0.041789232442550894,
+      "parent_Gamma_M": 0.041789232442550894,
+      "parent_Gamma_strain_Abeles": 0.0,
+      "parent_mass_fraction": 1.0,
+      "parent_Gamma_HE_reduced": 0.048566487369642974,
+      "halves_Gamma_Abeles": 0.044098877072890195,
+      "ratio_halves_over_parent_Abeles": 1.055268893333096
+    },
+    {
+      "gamma_G": 1.0,
+      "nu": 0.25,
+      "parent_Gamma_Abeles": 0.12746712189122122,
+      "parent_Gamma_M": 0.041789232442550894,
+      "parent_Gamma_strain_Abeles": 0.08567788944867032,
+      "parent_mass_fraction": 0.32784322594349685,
+      "parent_Gamma_HE_reduced": 0.048566487369642974,
+      "halves_Gamma_Abeles": 0.07473415768510339,
+      "ratio_halves_over_parent_Abeles": 0.586301444453108
+    },
+    {
+      "gamma_G": 1.5,
+      "nu": 0.25,
+      "parent_Gamma_Abeles": 0.2345644837020591,
+      "parent_Gamma_M": 0.041789232442550894,
+      "parent_Gamma_strain_Abeles": 0.1927752512595082,
+      "parent_mass_fraction": 0.17815669185293653,
+      "parent_Gamma_HE_reduced": 0.048566487369642974,
+      "halves_Gamma_Abeles": 0.11302825845036986,
+      "ratio_halves_over_parent_Abeles": 0.4818643328541458
+    },
+    {
+      "gamma_G": 2.0,
+      "nu": 0.25,
+      "parent_Gamma_Abeles": 0.38450079023723216,
+      "parent_Gamma_M": 0.041789232442550894,
+      "parent_Gamma_strain_Abeles": 0.34271155779468127,
+      "parent_mass_fraction": 0.10868438636177435,
+      "parent_Gamma_HE_reduced": 0.048566487369642974,
+      "halves_Gamma_Abeles": 0.16663999952174297,
+      "ratio_halves_over_parent_Abeles": 0.43339312623760323
+    }
+  ],
+  "default_row": {
+    "gamma_G": 1.5,
+    "nu": 0.25,
+    "parent_Gamma_Abeles": 0.2345644837020591,
+    "parent_Gamma_M": 0.041789232442550894,
+    "parent_Gamma_strain_Abeles": 0.1927752512595082,
+    "parent_mass_fraction": 0.17815669185293653,
+    "parent_Gamma_HE_reduced": 0.048566487369642974,
+    "halves_Gamma_Abeles": 0.11302825845036986,
+    "ratio_halves_over_parent_Abeles": 0.4818643328541458
+  }
+}

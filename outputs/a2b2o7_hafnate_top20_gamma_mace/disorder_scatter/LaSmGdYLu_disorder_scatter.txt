@@ -1,0 +1,18 @@
+无序散射（Klemens）— (LaSmGdYLu)2Hf2O7
+
+模型：A 位等摩尔；B=Hf 固定。
+  Gamma_M = sum x_i (1 - M_i/Mbar)^2
+  Gamma_r = sum x_i (1 - r_i/rbar)^2
+  Gamma_pd = Gamma_M + Gamma_r
+  tau_PD^{-1} ~ Gamma_pd * omega^4 (相对强度，非绝对 kappa)
+
+单相: Gamma_M=0.04179, Gamma_r=0.00339, Gamma_pd=0.04518
+3+2 大端 LaSmGd: Gamma_pd=0.00431
+3+2 小端 YLu: Gamma_pd=0.10681
+3+2 加权平均: Gamma_pd=0.04531 (100.3% of parent)
+
+Fan Gamma_M 名次: 40/123
+Fan Gamma_pd 名次: 40/123
+
+结论：单相与 3+2 加权 Gamma_pd 几乎相等（~0.045）。
+无序集中到 YLu 半胞；LaSmGd 半胞很弱。未含相界；非 W/mK。

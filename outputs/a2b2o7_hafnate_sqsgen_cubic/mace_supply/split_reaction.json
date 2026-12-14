@@ -1,0 +1,27 @@
+{
+  "model": "mace-mpa-0-medium",
+  "dtype": "float32",
+  "definition": "dE = x*E(pyrochlore, large RE) + (1-x)*E(fluorite, small RE) - E(parent), eV per cation. x is 0.4 for 2+3 and 0.6 for 3+2. Parent used below is the lower single-phase cell, pyrochlore.",
+  "parent_eV_per_cation": {
+    "pyrochlore_5x2x2": -26.92981872558594,
+    "fluorite_5x5x5": -26.72422265625,
+    "lower": "pyrochlore"
+  },
+  "half_cell_eV_per_cation": {
+    "LaSm_pyrochlore_sqs": -25.904399871826172,
+    "LaSm_pyrochlore_random_mean": -25.904391288757324,
+    "YGdLu_fluorite_sqs": -27.41124810112847,
+    "YGdLu_fluorite_random_mean": -27.467801317756557,
+    "LaSmGd_pyrochlore_sqs": -27.420423719618057,
+    "LaSmGd_pyrochlore_random_mean": -27.420860007957177,
+    "YLu_fluorite_sqs": -26.11769386574074,
+    "YLu_fluorite_random_mean": -26.103898601767455
+  },
+  "dE_vs_pyrochlore_parent_meV_per_cation": {
+    "2+3_sqs": 121.3,
+    "3+2_sqs": 30.5,
+    "2+3_random_mean": 87.4,
+    "3+2_random_mean": 35.7
+  },
+  "note": "Positive dE means the split is higher than the single-phase pyrochlore. YLu SQS stopped at atomic fmax 0.099 eV/A. The pyrochlore parent is 5x2x2, not cubic 5x5x5."
+}

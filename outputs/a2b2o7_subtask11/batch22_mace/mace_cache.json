@@ -1,0 +1,882 @@
+{
+  "YHoErYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1012.7778930664062,
+    "e_per_cation_eV": -25.319447326660157,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YHoErYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YHoErYbLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1019.1962890625,
+    "e_per_cation_eV": -25.4799072265625,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YHoErYbLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaSmGdYLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1067.8427734375,
+    "e_per_cation_eV": -26.6960693359375,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaSmGdYLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaSmGdYLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1077.17138671875,
+    "e_per_cation_eV": -26.92928466796875,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaSmGdYLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "SmDyHoErYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1001.9837036132812,
+    "e_per_cation_eV": -25.049592590332033,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/SmDyHoErYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "SmDyHoErYb|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1011.294189453125,
+    "e_per_cation_eV": -25.282354736328124,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/SmDyHoErYb_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaHoYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1009.260009765625,
+    "e_per_cation_eV": -25.231500244140626,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YLaHoYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaHoYbLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1019.7061767578125,
+    "e_per_cation_eV": -25.492654418945314,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YLaHoYbLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdTmLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1065.1480712890625,
+    "e_per_cation_eV": -26.628701782226564,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YLaGdTmLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdTmLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1076.5291748046875,
+    "e_per_cation_eV": -26.913229370117186,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YLaGdTmLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmTmLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1029.5029296875,
+    "e_per_cation_eV": -25.7375732421875,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YLaSmTmLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmTmLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1039.389892578125,
+    "e_per_cation_eV": -25.984747314453124,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YLaSmTmLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaSmTmYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1002.6529541015625,
+    "e_per_cation_eV": -25.066323852539064,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaSmTmYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaSmTmYbLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1012.3690185546875,
+    "e_per_cation_eV": -25.309225463867186,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaSmTmYbLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaSmErYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1004.7516479492188,
+    "e_per_cation_eV": -25.11879119873047,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaSmErYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaSmErYbLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1013.1407470703125,
+    "e_per_cation_eV": -25.328518676757813,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaSmErYbLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaErTmYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1006.0521850585938,
+    "e_per_cation_eV": -25.151304626464842,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaErTmYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaErTmYbLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1013.1051025390625,
+    "e_per_cation_eV": -25.32762756347656,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaErTmYbLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaSmHoYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1005.3049926757812,
+    "e_per_cation_eV": -25.13262481689453,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaSmHoYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaSmHoYbLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1012.5645141601562,
+    "e_per_cation_eV": -25.314112854003906,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaSmHoYbLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaGdTmYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1038.457763671875,
+    "e_per_cation_eV": -25.961444091796874,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaGdTmYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaGdTmYbLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1049.5177001953125,
+    "e_per_cation_eV": -26.237942504882813,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaGdTmYbLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1010.363525390625,
+    "e_per_cation_eV": -25.259088134765626,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YLaSmYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmYbLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1019.9080810546875,
+    "e_per_cation_eV": -25.497702026367186,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YLaSmYbLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaSmErTmLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1023.9736938476562,
+    "e_per_cation_eV": -25.599342346191406,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaSmErTmLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaSmErTmLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1032.0340576171875,
+    "e_per_cation_eV": -25.80085144042969,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaSmErTmLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaHoTmYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1004.7857055664062,
+    "e_per_cation_eV": -25.119642639160155,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaHoTmYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaHoTmYbLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1011.64404296875,
+    "e_per_cation_eV": -25.29110107421875,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/LaHoTmYbLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YDyHoErTm|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1032.900390625,
+    "e_per_cation_eV": -25.822509765625,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YDyHoErTm_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YDyHoErTm|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1037.185302734375,
+    "e_per_cation_eV": -25.929632568359374,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YDyHoErTm_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YHoErTmYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1010.566162109375,
+    "e_per_cation_eV": -25.264154052734376,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YHoErTmYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YHoErTmYb|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1017.200927734375,
+    "e_per_cation_eV": -25.430023193359375,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YHoErTmYb_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "HoErTmYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1007.278564453125,
+    "e_per_cation_eV": -25.181964111328124,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/HoErTmYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "HoErTmYbLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1009.6805419921875,
+    "e_per_cation_eV": -25.24201354980469,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/HoErTmYbLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YDyHoErYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1011.2706298828125,
+    "e_per_cation_eV": -25.281765747070313,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YDyHoErYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YDyHoErYb|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1018.2023315429688,
+    "e_per_cation_eV": -25.455058288574218,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YDyHoErYb_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YErTmYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1013.0191650390625,
+    "e_per_cation_eV": -25.325479125976564,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YErTmYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YErTmYbLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1016.79296875,
+    "e_per_cation_eV": -25.41982421875,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YErTmYbLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "DyHoErTmYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1005.4332275390625,
+    "e_per_cation_eV": -25.135830688476563,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/DyHoErTmYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "DyHoErTmYb|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1010.2661743164062,
+    "e_per_cation_eV": -25.256654357910158,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/DyHoErTmYb_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YHoErTmLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1029.573974609375,
+    "e_per_cation_eV": -25.739349365234375,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YHoErTmLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YHoErTmLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1036.4613037109375,
+    "e_per_cation_eV": -25.911532592773437,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YHoErTmLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YDyErTmYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1012.07763671875,
+    "e_per_cation_eV": -25.30194091796875,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YDyErTmYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YDyErTmYb|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1017.46728515625,
+    "e_per_cation_eV": -25.43668212890625,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/YDyErTmYb_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYHo|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1048.2943115234375,
+    "e_per_cation_eV": -26.207357788085936,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYHo_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragErYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -594.4012451171875,
+    "e_per_cation_eV": -24.76671854654948,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragErYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYHoEr|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -625.2667846679688,
+    "e_per_cation_eV": -26.0527826944987,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYHoEr_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -973.1723022460938,
+    "e_per_cation_eV": -24.329307556152344,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaSm|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1036.1673583984375,
+    "e_per_cation_eV": -25.90418395996094,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragLaSm_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYGdLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -659.9143676757812,
+    "e_per_cation_eV": -27.496431986490887,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYGdLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaSmGd|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -658.097412109375,
+    "e_per_cation_eV": -27.420725504557293,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragLaSmGd_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1043.5194091796875,
+    "e_per_cation_eV": -26.087985229492187,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragSmDy|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1031.561279296875,
+    "e_per_cation_eV": -25.789031982421875,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragSmDy_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragHoErYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -593.1036987304688,
+    "e_per_cation_eV": -24.71265411376953,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragHoErYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragSmDyHo|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -618.701904296875,
+    "e_per_cation_eV": -25.779246012369793,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragSmDyHo_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragErYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -971.6152954101562,
+    "e_per_cation_eV": -24.290382385253906,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragErYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYLa|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1053.720947265625,
+    "e_per_cation_eV": -26.343023681640624,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYLa_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragHoYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -592.6295166015625,
+    "e_per_cation_eV": -24.692896525065105,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragHoYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYLaHo|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -627.5629272460938,
+    "e_per_cation_eV": -26.148455301920574,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYLaHo_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaGd|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1129.3782958984375,
+    "e_per_cation_eV": -28.234457397460936,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragLaGd_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYTmLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -623.7882690429688,
+    "e_per_cation_eV": -25.991177876790363,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYTmLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYLaGd|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -665.0541381835938,
+    "e_per_cation_eV": -27.710589090983074,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYLaGd_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragTmLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1028.4130859375,
+    "e_per_cation_eV": -25.7103271484375,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragTmLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYLaSm|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -627.8123168945312,
+    "e_per_cation_eV": -26.158846537272137,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYLaSm_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragTmYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -592.9055786132812,
+    "e_per_cation_eV": -24.70439910888672,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragTmYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaSmTm|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -620.3804931640625,
+    "e_per_cation_eV": -25.84918721516927,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragLaSmTm_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaSmEr|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -620.5650634765625,
+    "e_per_cation_eV": -25.85687764485677,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragLaSmEr_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaEr|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1035.4534912109375,
+    "e_per_cation_eV": -25.886337280273438,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragLaEr_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaErTm|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -619.82275390625,
+    "e_per_cation_eV": -25.825948079427082,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragLaErTm_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaSmHo|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -620.6546630859375,
+    "e_per_cation_eV": -25.860610961914062,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragLaSmHo_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaGdTm|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -657.46435546875,
+    "e_per_cation_eV": -27.39434814453125,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragLaGdTm_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -601.0177612304688,
+    "e_per_cation_eV": -25.0424067179362,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragErTmLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -616.42529296875,
+    "e_per_cation_eV": -25.68438720703125,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragErTmLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaHo|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1035.890625,
+    "e_per_cation_eV": -25.897265625,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragLaHo_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaHoTm|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -620.1341552734375,
+    "e_per_cation_eV": -25.83892313639323,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragLaHoTm_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYDy|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1048.8094482421875,
+    "e_per_cation_eV": -26.220236206054686,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYDy_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragHoErTm|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -615.0859375,
+    "e_per_cation_eV": -25.628580729166668,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragHoErTm_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYDyHo|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -625.580078125,
+    "e_per_cation_eV": -26.065836588541668,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYDyHo_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragErTm|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1026.0816650390625,
+    "e_per_cation_eV": -25.652041625976562,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragErTm_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragErTmYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -592.775390625,
+    "e_per_cation_eV": -24.698974609375,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragErTmYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragTmYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -969.6949462890625,
+    "e_per_cation_eV": -24.242373657226562,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragTmYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragHoEr|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1030.00439453125,
+    "e_per_cation_eV": -25.75010986328125,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragHoEr_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragHoErTm|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -617.6404418945312,
+    "e_per_cation_eV": -25.735018412272137,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragHoErTm_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYEr|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1048.05322265625,
+    "e_per_cation_eV": -26.20133056640625,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYEr_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYErTm|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -624.8544921875,
+    "e_per_cation_eV": -26.035603841145832,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYErTm_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragDyHo|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1030.818115234375,
+    "e_per_cation_eV": -25.770452880859374,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragDyHo_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragDyHoEr|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -618.2760620117188,
+    "e_per_cation_eV": -25.761502583821613,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragDyHoEr_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYDyEr|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -625.4830322265625,
+    "e_per_cation_eV": -26.061793009440105,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_subtask11/batch22_mace/cifs/fragYDyEr_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  }
+}

@@ -1,0 +1,682 @@
+{
+  "YLaGdYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1044.8416748046875,
+    "e_per_cation_eV": -26.12104187011719,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdYbLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1056.8291015625,
+    "e_per_cation_eV": -26.4207275390625,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdYbLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1010.363525390625,
+    "e_per_cation_eV": -25.259088134765626,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmYbLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1019.9075317382812,
+    "e_per_cation_eV": -25.49768829345703,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmYbLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdTmLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1065.1480712890625,
+    "e_per_cation_eV": -26.628701782226564,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdTmLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdTmLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1076.52880859375,
+    "e_per_cation_eV": -26.91322021484375,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdTmLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmTmLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1029.5032958984375,
+    "e_per_cation_eV": -25.737582397460937,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmTmLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmTmLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1039.389892578125,
+    "e_per_cation_eV": -25.984747314453124,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmTmLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdErLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1070.32568359375,
+    "e_per_cation_eV": -26.75814208984375,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdErLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdErLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1076.7786865234375,
+    "e_per_cation_eV": -26.919467163085937,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdErLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdTmYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1046.6129150390625,
+    "e_per_cation_eV": -26.165322875976564,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdTmYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdTmYb|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1056.8350830078125,
+    "e_per_cation_eV": -26.420877075195314,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdTmYb_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmErLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1030.293212890625,
+    "e_per_cation_eV": -25.757330322265624,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmErLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmErLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1039.6632080078125,
+    "e_per_cation_eV": -25.991580200195312,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmErLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdHoLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1069.5963134765625,
+    "e_per_cation_eV": -26.739907836914064,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdHoLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdHoLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1076.857666015625,
+    "e_per_cation_eV": -26.921441650390626,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdHoLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmTmYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1009.38232421875,
+    "e_per_cation_eV": -25.23455810546875,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmTmYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmTmYb|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1019.9608154296875,
+    "e_per_cation_eV": -25.499020385742188,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmTmYb_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdErYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1048.3138427734375,
+    "e_per_cation_eV": -26.207846069335936,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdErYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdErYb|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1057.2972412109375,
+    "e_per_cation_eV": -26.432431030273438,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdErYb_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmHoLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1028.939453125,
+    "e_per_cation_eV": -25.723486328125,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmHoLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmHoLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1039.8382568359375,
+    "e_per_cation_eV": -25.995956420898438,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmHoLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdDyLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1068.462158203125,
+    "e_per_cation_eV": -26.711553955078124,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdDyLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdDyLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1077.0927734375,
+    "e_per_cation_eV": -26.9273193359375,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdDyLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmErYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1011.3869018554688,
+    "e_per_cation_eV": -25.28467254638672,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmErYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmErYb|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1020.4547119140625,
+    "e_per_cation_eV": -25.511367797851562,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmErYb_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdHoYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1047.7835693359375,
+    "e_per_cation_eV": -26.19458923339844,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdHoYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdHoYb|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1057.4283447265625,
+    "e_per_cation_eV": -26.435708618164064,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdHoYb_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmDyLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1029.87890625,
+    "e_per_cation_eV": -25.74697265625,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmDyLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmDyLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1039.83251953125,
+    "e_per_cation_eV": -25.99581298828125,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmDyLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmHoYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1010.6004638671875,
+    "e_per_cation_eV": -25.265011596679688,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmHoYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmHoYb|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1020.2774658203125,
+    "e_per_cation_eV": -25.506936645507814,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmHoYb_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdDyYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1046.674560546875,
+    "e_per_cation_eV": -26.166864013671876,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdDyYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdDyYb|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1057.5201416015625,
+    "e_per_cation_eV": -26.438003540039062,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdDyYb_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdErTm|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1068.605712890625,
+    "e_per_cation_eV": -26.715142822265626,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdErTm_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaGdErTm|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1076.9324951171875,
+    "e_per_cation_eV": -26.923312377929687,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaGdErTm_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmDyYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1010.3140869140625,
+    "e_per_cation_eV": -25.257852172851564,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmDyYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "YLaSmDyYb|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1020.5231323242188,
+    "e_per_cation_eV": -25.51307830810547,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/YLaSmDyYb_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaSmGdYLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1067.843017578125,
+    "e_per_cation_eV": -26.696075439453125,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/LaSmGdYLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "LaSmGdYLu|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1077.1712646484375,
+    "e_per_cation_eV": -26.929281616210936,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/LaSmGdYLu_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaGd|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1129.37841796875,
+    "e_per_cation_eV": -28.23446044921875,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragLaGd_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -601.0177612304688,
+    "e_per_cation_eV": -25.0424067179362,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYLaGd|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -665.0541381835938,
+    "e_per_cation_eV": -27.710589090983074,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYLaGd_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYbLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -973.1724853515625,
+    "e_per_cation_eV": -24.329312133789063,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYbLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaSm|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -1036.167236328125,
+    "e_per_cation_eV": -25.904180908203124,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragLaSm_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYLaSm|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -627.8123779296875,
+    "e_per_cation_eV": -26.158849080403645,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYLaSm_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYTmLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -623.7882690429688,
+    "e_per_cation_eV": -25.991177876790363,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYTmLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragTmLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1028.42041015625,
+    "e_per_cation_eV": -25.71051025390625,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragTmLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYErLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -620.3701782226562,
+    "e_per_cation_eV": -25.84875742594401,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYErLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragErLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1025.8841552734375,
+    "e_per_cation_eV": -25.64710388183594,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragErLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYTmYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -600.8483276367188,
+    "e_per_cation_eV": -25.03534698486328,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYTmYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragTmYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -970.9012451171875,
+    "e_per_cation_eV": -24.27253112792969,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragTmYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYHoLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -621.9714965820312,
+    "e_per_cation_eV": -25.9154790242513,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYHoLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragHoLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1024.53173828125,
+    "e_per_cation_eV": -25.61329345703125,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragHoLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYErYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -601.2362060546875,
+    "e_per_cation_eV": -25.05150858561198,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYErYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragErYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -971.615234375,
+    "e_per_cation_eV": -24.290380859375,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragErYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYDyLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -621.7935791015625,
+    "e_per_cation_eV": -25.908065795898438,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYDyLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaGdDy|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -658.0888061523438,
+    "e_per_cation_eV": -27.420366923014324,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragLaGdDy_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1043.5191650390625,
+    "e_per_cation_eV": -26.087979125976563,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYHoYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -601.0835571289062,
+    "e_per_cation_eV": -25.045148213704426,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYHoYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragHoYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -968.6378173828125,
+    "e_per_cation_eV": -24.215945434570312,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragHoYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaSmDy|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -620.7797241210938,
+    "e_per_cation_eV": -25.865821838378906,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragLaSmDy_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYDyYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -601.4365844726562,
+    "e_per_cation_eV": -25.059857686360676,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYDyYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYYb|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -985.9837646484375,
+    "e_per_cation_eV": -24.649594116210938,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYYb_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYErTm|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -622.3829345703125,
+    "e_per_cation_eV": -25.93262227376302,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYErTm_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragErTm|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -1026.081298828125,
+    "e_per_cation_eV": -25.652032470703126,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragErTm_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragYGdLu|fluorite|relax|f32|fmax0.05": {
+    "energy_eV": -659.9143676757812,
+    "e_per_cation_eV": -27.496431986490887,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragYGdLu_fluorite_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  },
+  "fragLaSmGd|pyrochlore|relax|f32|fmax0.05": {
+    "energy_eV": -658.0974731445312,
+    "e_per_cation_eV": -27.4207280476888,
+    "relaxed": true,
+    "dtype": "float32",
+    "fmax": 0.05,
+    "max_steps": 120,
+    "cif_relaxed": "outputs/a2b2o7_hafnate_top20_gamma_mace/cifs/fragLaSmGd_pyrochlore_relaxed.cif",
+    "model": "mace-mpa-0-medium"
+  }
+}

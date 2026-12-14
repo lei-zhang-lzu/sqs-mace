@@ -1,0 +1,15 @@
+Complete Abeles/Wan Klemens Gamma -- (LaSmGdYLu)2Hf2O7
+
+Default model: Abeles/Wan (Sci. Rep. 2024); not bare Gamma_M+Gamma_r.
+nu=0.25, default gamma_G=1.5 (sweep, not kappa fit)
+Abeles prefactor (2/9)*(6.4)^2 = 9.1022
+Gamma_M=0.04179
+Gamma_r0=0.00339
+Gamma_strain=0.19278
+Gamma_Abeles parent=0.23456 (mass fraction 17.8%)
+Gamma_Abeles 3+2 halves=0.11303 (48.2% of parent)
+Gamma_HE_reduced parent=0.04857
+
+Sources: Abeles 1963; Sci.Rep.2024 + github.com/BabbyMatisse/Thermal-Conductivity;
+HE reduced arXiv:2405.15078. HF Phonix/phono3py = BTE path, not used here.
+No in-repo measured kappa => gamma_G not least-squares fitted.

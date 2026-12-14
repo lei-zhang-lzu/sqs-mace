@@ -1,0 +1,15 @@
+{
+  "pipeline": "a2b2o7_hafnate_sqsgen",
+  "parent": "LaSmGdYLu",
+  "formula": "(LaSmGdYLu)2Hf2O7",
+  "generator": "sqsgenerator",
+  "sublattice_mode": "split",
+  "shell_weights": {
+    "1": 1.0,
+    "2": 0.5,
+    "3": 0.25
+  },
+  "iterations": 100000,
+  "n_cells": 6,
+  "note": "Dual phase is two cells: large-RE pyrochlore plus small-RE defective fluorite. Vacancies are removed after SQS. No MACE energy."
+}

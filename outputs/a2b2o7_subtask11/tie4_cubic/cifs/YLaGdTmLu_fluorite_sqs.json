@@ -1,0 +1,8 @@
+{
+  "geometry": "cubic_5",
+  "sqs_objective": 1.6959047619047602,
+  "n_cations": 500,
+  "n_oxygen": 875,
+  "n_atoms": 1375,
+  "iterations": 100000
+}

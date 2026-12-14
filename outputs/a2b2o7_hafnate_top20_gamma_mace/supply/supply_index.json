@@ -1,0 +1,69 @@
+{
+  "pdf": "outputs/a2b2o7_hafnate_top20_gamma_mace/supply/top20_gamma_mace_supply.pdf",
+  "txt": "outputs/a2b2o7_hafnate_top20_gamma_mace/supply/top20_gamma_mace_supply.txt",
+  "figures": [
+    "figures/figure_t1.png",
+    "figures/figure_t2.png",
+    "figures/figure_t3.png",
+    "figures/figure_t4.png",
+    "figures/figure_t5.png",
+    "figures/figure_k1.png",
+    "figures/figure_k2.png"
+  ],
+  "best_split_csv": "best_split_per_parent.csv",
+  "phonon_rank_csv": "../disorder_scatter/top20_kappa_proxy_rank_Abeles.csv",
+  "n_3p2_better": 16,
+  "n_2p3_better": 4,
+  "closest": [
+    {
+      "rank_gamma_M": 3,
+      "parent": "YLaGdTmLu",
+      "best_split": "3+2",
+      "best_mixP": 2.66265869140625
+    },
+    {
+      "rank_gamma_M": 4,
+      "parent": "YLaSmTmLu",
+      "best_split": "3+2",
+      "best_mixP": 5.2337646484375
+    },
+    {
+      "rank_gamma_M": 5,
+      "parent": "YLaGdErLu",
+      "best_split": "3+2",
+      "best_mixP": 34.27215576171605
+    }
+  ],
+  "sample": {
+    "parent": "LaSmGdYLu",
+    "best_split": "3+2",
+    "mixP": 41.65313720702813,
+    "d23": 69.75006103515469,
+    "d32": 41.65313720702813
+  },
+  "phonon": {
+    "model": "Abeles/Wan",
+    "rank_metric": "halves_Gamma_Abeles",
+    "sample_rank": 16,
+    "top3": [
+      {
+        "rank_kappa_proxy_halves": 1,
+        "parent": "YLaGdDyLu",
+        "best_split": "3+2",
+        "halves_Gamma_Abeles": 0.152191476085041
+      },
+      {
+        "rank_kappa_proxy_halves": 2,
+        "parent": "YLaGdHoLu",
+        "best_split": "3+2",
+        "halves_Gamma_Abeles": 0.1451621873205842
+      },
+      {
+        "rank_kappa_proxy_halves": 3,
+        "parent": "YLaSmDyLu",
+        "best_split": "3+2",
+        "halves_Gamma_Abeles": 0.1413315996026249
+      }
+    ]
+  }
+}

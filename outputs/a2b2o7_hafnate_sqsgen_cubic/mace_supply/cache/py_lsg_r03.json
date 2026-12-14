@@ -1,0 +1,21 @@
+{
+  "tag": "py_lsg_r03",
+  "energy": -23691.78515625,
+  "per_cation": -27.42104763454861,
+  "n_atoms": 2376,
+  "n_cation": 864,
+  "atomic_fmax": 0.048799797892570496,
+  "steps": 181,
+  "converged": true,
+  "volume": 32964.47711354952,
+  "volume_per_cation": 38.15332999253416,
+  "lengths": [
+    32.06394245333886,
+    32.065181462515966,
+    32.06236717078231
+  ],
+  "min_distance": 2.045912526865545,
+  "model": "mace-mpa-0-medium",
+  "dtype": "float32",
+  "fmax_target": 0.05
+}

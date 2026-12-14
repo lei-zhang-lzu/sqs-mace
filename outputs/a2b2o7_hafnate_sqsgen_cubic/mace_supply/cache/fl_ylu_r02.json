@@ -1,0 +1,21 @@
+{
+  "tag": "fl_ylu_r02",
+  "energy": -2819.5986328125,
+  "per_cation": -26.10739474826389,
+  "n_atoms": 297,
+  "n_cation": 108,
+  "atomic_fmax": 0.04432672634720802,
+  "steps": 200,
+  "converged": true,
+  "volume": 3834.2570218019314,
+  "volume_per_cation": 35.50237983149936,
+  "lengths": [
+    15.683616202816234,
+    15.652272119343431,
+    15.620203899321302
+  ],
+  "min_distance": 1.9370094001057845,
+  "model": "mace-mpa-0-medium",
+  "dtype": "float32",
+  "fmax_target": 0.05
+}

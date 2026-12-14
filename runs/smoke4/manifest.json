@@ -1,0 +1,18 @@
+{
+  "run_id": "smoke4",
+  "started_at": "2026-11-28T17:17:51+08:00",
+  "root": "/mnt/f/cursor_project/cursor_project/SQS_MACE",
+  "queue": "/mnt/f/cursor_project/cursor_project/SQS_MACE/outputs/a2b2o7_hafnate/queue_ladder.csv",
+  "items": 2,
+  "chunk": 10,
+  "parts": 1,
+  "expected_cells": 4,
+  "device": "cuda",
+  "python": "/mnt/f/Users/lzu/anaconda3/envs/matterchat_5080/python.exe",
+  "git_commit": "unknown",
+  "config_sha1": "b156e1ae0685",
+  "seed": 0,
+  "sqs_trials": 400,
+  "fmax": 0.05,
+  "max_steps": 80
+}

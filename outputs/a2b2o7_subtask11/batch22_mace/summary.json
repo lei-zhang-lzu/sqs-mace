@@ -1,0 +1,148 @@
+{
+  "pipeline": "a2b2o7_hafnate_batch22_mace",
+  "n_parents": 22,
+  "n_unique_cells": 88,
+  "n_done_splits": 44,
+  "n_best_above_20": 0,
+  "n_best_within_20": 4,
+  "n_best_below_m20": 18,
+  "model": "mace-mpa-0-medium",
+  "dtype": "float32",
+  "fmax": 0.05,
+  "max_steps": 120,
+  "note": "dE_PF = min(E_F, E_P) - [x E_P(large) + (1-x) E_F(small)]. Positive means that split is below the better single phase. Bins use the higher of the 2+3 and 3+2 values.",
+  "best_per_parent": [
+    {
+      "batch_role": "low_var",
+      "parent": "YHoErTmLu",
+      "split": "3+2",
+      "dE_PF_meV": 4.2678833007805395
+    },
+    {
+      "batch_role": "high_var",
+      "parent": "LaSmErTmLu",
+      "split": "3+2",
+      "dE_PF_meV": -2.593994140625
+    },
+    {
+      "batch_role": "near_zero",
+      "parent": "YLaGdTmLu",
+      "split": "3+2",
+      "dE_PF_meV": -2.745056152342329
+    },
+    {
+      "batch_role": "near_zero",
+      "parent": "YLaSmTmLu",
+      "split": "3+2",
+      "dE_PF_meV": -5.308532714842329
+    },
+    {
+      "batch_role": "low_var",
+      "parent": "YDyHoErTm",
+      "split": "3+2",
+      "dE_PF_meV": -29.313964843748153
+    },
+    {
+      "batch_role": "fiber",
+      "parent": "LaSmGdYLu",
+      "split": "3+2",
+      "dE_PF_meV": -41.65527343749886
+    },
+    {
+      "batch_role": "high_var",
+      "parent": "LaHoTmYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -56.02416992187642
+    },
+    {
+      "batch_role": "high_var",
+      "parent": "LaSmHoYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -66.02325439452983
+    },
+    {
+      "batch_role": "low_var",
+      "parent": "YErTmYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -66.73889160156676
+    },
+    {
+      "batch_role": "high_var",
+      "parent": "LaSmTmYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -67.99011230468466
+    },
+    {
+      "batch_role": "low_var",
+      "parent": "HoErTmYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -69.27947998046946
+    },
+    {
+      "batch_role": "high_var",
+      "parent": "LaGdTmYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -69.61059570312855
+    },
+    {
+      "batch_role": "high_var",
+      "parent": "YLaSmYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -70.67108154296875
+    },
+    {
+      "batch_role": "positive",
+      "parent": "YLaHoYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -71.85821533203196
+    },
+    {
+      "batch_role": "high_var",
+      "parent": "LaSmErYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -82.66906738281321
+    },
+    {
+      "batch_role": "positive",
+      "parent": "SmDyHoErYb",
+      "split": "3+2",
+      "dE_PF_meV": -98.65417480468608
+    },
+    {
+      "batch_role": "low_var",
+      "parent": "YDyHoErYb",
+      "split": "3+2",
+      "dE_PF_meV": -99.4033813476527
+    },
+    {
+      "batch_role": "high_var",
+      "parent": "LaErTmYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -100.33569335937642
+    },
+    {
+      "batch_role": "low_var",
+      "parent": "YHoErTmYb",
+      "split": "3+2",
+      "dE_PF_meV": -101.40411376953296
+    },
+    {
+      "batch_role": "low_var",
+      "parent": "YDyErTmYb",
+      "split": "3+2",
+      "dE_PF_meV": -102.65686035155852
+    },
+    {
+      "batch_role": "low_var",
+      "parent": "DyHoErTmYb",
+      "split": "3+2",
+      "dE_PF_meV": -102.80334472656705
+    },
+    {
+      "batch_role": "fiber",
+      "parent": "YHoErYbLu",
+      "split": "3+2",
+      "dE_PF_meV": -116.51458740234233
+    }
+  ]
+}

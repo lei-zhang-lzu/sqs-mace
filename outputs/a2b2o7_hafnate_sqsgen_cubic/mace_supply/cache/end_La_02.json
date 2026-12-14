@@ -1,0 +1,21 @@
+{
+  "tag": "end_La_02",
+  "energy": -664.6806030273438,
+  "per_cation": -20.771268844604492,
+  "n_atoms": 80,
+  "n_cation": 32,
+  "atomic_fmax": 0.04587320238351822,
+  "steps": 142,
+  "converged": true,
+  "volume": 1529.6246551219497,
+  "volume_per_cation": 47.80077047256093,
+  "lengths": [
+    11.408844244534993,
+    11.634944482063563,
+    11.52464830135646
+  ],
+  "min_distance": 2.1630596535783084,
+  "model": "mace-mpa-0-medium",
+  "dtype": "float32",
+  "fmax_target": 0.05
+}

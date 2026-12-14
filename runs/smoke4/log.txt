@@ -1,0 +1,23 @@
+[2026-11-28T17:17:51+08:00] /mnt/f/Users/lzu/anaconda3/envs/matterchat_5080/python.exe F:/cursor_project/cursor_project/SQS_MACE/scripts/a2b2o7_hafnate.py --queue F:/cursor_project/cursor_project/SQS_MACE/runs/smoke4/queue/part_01.csv --out F:/cursor_project/cursor_project/SQS_MACE/runs/smoke4 --device cuda --sqs-trials 400 --seed 0
+YHoErYbLu_pyrochlore: 40 cat + 70 O (110 atoms, pyrochlore_Fd-3m, O/M=1.750)
+YHoErYbLu_fluorite: 40 cat + 70 O (110 atoms, fluorite_sqs, O/M=1.750)
+LaSmGdYLu_pyrochlore: 40 cat + 70 O (110 atoms, pyrochlore_Fd-3m, O/M=1.750)
+LaSmGdYLu_fluorite: 40 cat + 70 O (110 atoms, fluorite_sqs, O/M=1.750)
+Loading MACE medium-mpa-0 on cuda ...
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Using local MACE checkpoint C:\Users\lzu\.cache\mace\macempa0mediummodel
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+  YHoErYbLu_pyrochlore: -25440.5 meV/cation
+  YHoErYbLu_fluorite: -25305.7 meV/cation
+  LaSmGdYLu_pyrochlore: -26929.3 meV/cation
+  LaSmGdYLu_fluorite: -26694.6 meV/cation
+F:\Users\lzu\anaconda3\envs\matterchat_5080\lib\site-packages\e3nn\o3\_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+F:\Users\lzu\anaconda3\envs\matterchat_5080\lib\site-packages\mace\calculators\mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+Traceback (most recent call last):
+  File "F:\cursor_project\cursor_project\SQS_MACE\scripts\a2b2o7_hafnate.py", line 499, in <module>
+    main()
+  File "F:\cursor_project\cursor_project\SQS_MACE\scripts\a2b2o7_hafnate.py", line 473, in main
+    print(
+UnicodeEncodeError: 'gbk' codec can't encode character '\u2212' in position 23: illegal multibyte sequence

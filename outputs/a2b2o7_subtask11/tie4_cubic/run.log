@@ -1,0 +1,391 @@
+18 cells, 18 still to relax
+Loading MACE medium-mpa-0 float32 on cuda
+[1/18] SQS fragErTmLu_fluorite: 297 atoms  cubic_3  obj=0.5278
+fragErTmLu_fluorite step    0  -24.458279 eV/cation  atomic fmax 7.143
+fragErTmLu_fluorite step   10  -25.455795 eV/cation  atomic fmax 0.902
+fragErTmLu_fluorite step   20  -25.515144 eV/cation  atomic fmax 0.782
+fragErTmLu_fluorite step   30  -25.553485 eV/cation  atomic fmax 0.779
+fragErTmLu_fluorite step   40  -25.581620 eV/cation  atomic fmax 0.453
+fragErTmLu_fluorite step   50  -25.597448 eV/cation  atomic fmax 0.530
+fragErTmLu_fluorite step   60  -25.614443 eV/cation  atomic fmax 0.308
+fragErTmLu_fluorite step   70  -25.621743 eV/cation  atomic fmax 0.342
+fragErTmLu_fluorite step   80  -25.631406 eV/cation  atomic fmax 0.413
+fragErTmLu_fluorite step   90  -25.638823 eV/cation  atomic fmax 0.221
+fragErTmLu_fluorite step  100  -25.642289 eV/cation  atomic fmax 0.126
+fragErTmLu_fluorite step  110  -25.643460 eV/cation  atomic fmax 0.129
+fragErTmLu_fluorite step  120  -25.646697 eV/cation  atomic fmax 0.599
+fragErTmLu_fluorite step  130  -25.652787 eV/cation  atomic fmax 0.333
+fragErTmLu_fluorite step  140  -25.655974 eV/cation  atomic fmax 0.168
+fragErTmLu_fluorite step  150  -25.657319 eV/cation  atomic fmax 0.121
+[1/18] relaxed fragErTmLu_fluorite: -25657.9 meV/cation  steps 159  atomic fmax 0.048  converged True
+[2/18] SQS fragTmLu_fluorite: 297 atoms  cubic_3  obj=0.1314
+fragTmLu_fluorite step    0  -24.581602 eV/cation  atomic fmax 7.112
+fragTmLu_fluorite step   10  -25.484398 eV/cation  atomic fmax 1.028
+fragTmLu_fluorite step   20  -25.545089 eV/cation  atomic fmax 0.834
+fragTmLu_fluorite step   30  -25.583051 eV/cation  atomic fmax 0.593
+fragTmLu_fluorite step   40  -25.598285 eV/cation  atomic fmax 0.346
+fragTmLu_fluorite step   50  -25.611061 eV/cation  atomic fmax 0.368
+fragTmLu_fluorite step   60  -25.621329 eV/cation  atomic fmax 0.459
+fragTmLu_fluorite step   70  -25.633904 eV/cation  atomic fmax 0.709
+fragTmLu_fluorite step   80  -25.645506 eV/cation  atomic fmax 0.401
+fragTmLu_fluorite step   90  -25.652378 eV/cation  atomic fmax 0.210
+fragTmLu_fluorite step  100  -25.653879 eV/cation  atomic fmax 0.113
+fragTmLu_fluorite step  110  -25.655217 eV/cation  atomic fmax 0.271
+fragTmLu_fluorite step  120  -25.660620 eV/cation  atomic fmax 0.503
+fragTmLu_fluorite step  130  -25.664700 eV/cation  atomic fmax 0.157
+fragTmLu_fluorite step  140  -25.666269 eV/cation  atomic fmax 0.113
+fragTmLu_fluorite step  150  -25.667003 eV/cation  atomic fmax 0.058
+[2/18] relaxed fragTmLu_fluorite: -25667.2 meV/cation  steps 156  atomic fmax 0.048  converged True
+[3/18] SQS fragYTmLu_fluorite: 297 atoms  cubic_3  obj=0.4634
+fragYTmLu_fluorite step    0  -24.829441 eV/cation  atomic fmax 7.032
+fragYTmLu_fluorite step   10  -25.736030 eV/cation  atomic fmax 0.741
+fragYTmLu_fluorite step   20  -25.788712 eV/cation  atomic fmax 0.546
+fragYTmLu_fluorite step   30  -25.828197 eV/cation  atomic fmax 0.721
+fragYTmLu_fluorite step   40  -25.866254 eV/cation  atomic fmax 0.663
+fragYTmLu_fluorite step   50  -25.885322 eV/cation  atomic fmax 0.317
+fragYTmLu_fluorite step   60  -25.895915 eV/cation  atomic fmax 0.292
+fragYTmLu_fluorite step   70  -25.904505 eV/cation  atomic fmax 0.337
+fragYTmLu_fluorite step   80  -25.909141 eV/cation  atomic fmax 0.159
+fragYTmLu_fluorite step   90  -25.911782 eV/cation  atomic fmax 0.233
+fragYTmLu_fluorite step  100  -25.916135 eV/cation  atomic fmax 0.186
+fragYTmLu_fluorite step  110  -25.919160 eV/cation  atomic fmax 0.373
+fragYTmLu_fluorite step  120  -25.921314 eV/cation  atomic fmax 0.098
+[3/18] relaxed fragYTmLu_fluorite: -25921.8 meV/cation  steps 129  atomic fmax 0.050  converged True
+[4/18] SQS fragLaGd_pyrochlore: 704 atoms  cubic_2  obj=0.0000
+fragLaGd_pyrochlore step    0  -28.182659 eV/cation  atomic fmax 0.990
+fragLaGd_pyrochlore step   10  -28.203293 eV/cation  atomic fmax 0.426
+fragLaGd_pyrochlore step   20  -28.213764 eV/cation  atomic fmax 0.388
+fragLaGd_pyrochlore step   30  -28.221664 eV/cation  atomic fmax 0.278
+fragLaGd_pyrochlore step   40  -28.228001 eV/cation  atomic fmax 0.203
+fragLaGd_pyrochlore step   50  -28.232361 eV/cation  atomic fmax 0.165
+fragLaGd_pyrochlore step   60  -28.234623 eV/cation  atomic fmax 0.098
+fragLaGd_pyrochlore step   70  -28.235451 eV/cation  atomic fmax 0.061
+[4/18] relaxed fragLaGd_pyrochlore: -28235.6 meV/cation  steps 73  atomic fmax 0.050  converged True
+[5/18] SQS fragLaSm_pyrochlore: 704 atoms  cubic_2  obj=0.0000
+fragLaSm_pyrochlore step    0  -25.856339 eV/cation  atomic fmax 0.730
+fragLaSm_pyrochlore step   10  -25.869965 eV/cation  atomic fmax 0.369
+fragLaSm_pyrochlore step   20  -25.880768 eV/cation  atomic fmax 0.374
+fragLaSm_pyrochlore step   30  -25.889313 eV/cation  atomic fmax 0.295
+fragLaSm_pyrochlore step   40  -25.896019 eV/cation  atomic fmax 0.239
+fragLaSm_pyrochlore step   50  -25.901127 eV/cation  atomic fmax 0.194
+fragLaSm_pyrochlore step   60  -25.903866 eV/cation  atomic fmax 0.095
+[5/18] relaxed fragLaSm_pyrochlore: -25904.4 meV/cation  steps 67  atomic fmax 0.049  converged True
+[6/18] SQS fragYHo_pyrochlore: 704 atoms  cubic_2  obj=0.0000
+fragYHo_pyrochlore step    0  -26.127321 eV/cation  atomic fmax 0.957
+fragYHo_pyrochlore step   10  -26.178370 eV/cation  atomic fmax 0.252
+fragYHo_pyrochlore step   20  -26.187117 eV/cation  atomic fmax 0.312
+fragYHo_pyrochlore step   30  -26.195147 eV/cation  atomic fmax 0.256
+fragYHo_pyrochlore step   40  -26.201227 eV/cation  atomic fmax 0.264
+fragYHo_pyrochlore step   50  -26.205807 eV/cation  atomic fmax 0.130
+fragYHo_pyrochlore step   60  -26.207233 eV/cation  atomic fmax 0.069
+[6/18] relaxed fragYHo_pyrochlore: -26207.4 meV/cation  steps 64  atomic fmax 0.047  converged True
+[7/18] SQS LaSmErTmLu_fluorite: 1375 atoms  cubic_5  obj=1.6750
+LaSmErTmLu_fluorite step    0  -24.306105 eV/cation  atomic fmax 7.745
+LaSmErTmLu_fluorite step   10  -25.369932 eV/cation  atomic fmax 1.285
+LaSmErTmLu_fluorite step   20  -25.450695 eV/cation  atomic fmax 1.587
+LaSmErTmLu_fluorite step   30  -25.485850 eV/cation  atomic fmax 0.827
+LaSmErTmLu_fluorite step   40  -25.513225 eV/cation  atomic fmax 1.200
+LaSmErTmLu_fluorite step   50  -25.531465 eV/cation  atomic fmax 0.668
+LaSmErTmLu_fluorite step   60  -25.540238 eV/cation  atomic fmax 0.446
+LaSmErTmLu_fluorite step   70  -25.546564 eV/cation  atomic fmax 0.689
+LaSmErTmLu_fluorite step   80  -25.552609 eV/cation  atomic fmax 0.757
+LaSmErTmLu_fluorite step   90  -25.556395 eV/cation  atomic fmax 0.302
+LaSmErTmLu_fluorite step  100  -25.559383 eV/cation  atomic fmax 0.245
+LaSmErTmLu_fluorite step  110  -25.562898 eV/cation  atomic fmax 0.280
+LaSmErTmLu_fluorite step  120  -25.566090 eV/cation  atomic fmax 0.328
+LaSmErTmLu_fluorite step  130  -25.570797 eV/cation  atomic fmax 0.765
+LaSmErTmLu_fluorite step  140  -25.577621 eV/cation  atomic fmax 0.380
+LaSmErTmLu_fluorite step  150  -25.581297 eV/cation  atomic fmax 0.467
+LaSmErTmLu_fluorite step  160  -25.583875 eV/cation  atomic fmax 0.171
+LaSmErTmLu_fluorite step  170  -25.584920 eV/cation  atomic fmax 0.185
+LaSmErTmLu_fluorite step  180  -25.585865 eV/cation  atomic fmax 0.190
+LaSmErTmLu_fluorite step  190  -25.586596 eV/cation  atomic fmax 0.220
+LaSmErTmLu_fluorite step  200  -25.588143 eV/cation  atomic fmax 0.430
+LaSmErTmLu_fluorite step  210  -25.589859 eV/cation  atomic fmax 0.385
+LaSmErTmLu_fluorite step  220  -25.590508 eV/cation  atomic fmax 0.155
+LaSmErTmLu_fluorite step  230  -25.591395 eV/cation  atomic fmax 0.439
+LaSmErTmLu_fluorite step  240  -25.593148 eV/cation  atomic fmax 0.437
+LaSmErTmLu_fluorite step  250  -25.594906 eV/cation  atomic fmax 0.339
+LaSmErTmLu_fluorite step  260  -25.595729 eV/cation  atomic fmax 0.125
+LaSmErTmLu_fluorite step  270  -25.595998 eV/cation  atomic fmax 0.087
+LaSmErTmLu_fluorite step  280  -25.596150 eV/cation  atomic fmax 0.118
+LaSmErTmLu_fluorite step  290  -25.596652 eV/cation  atomic fmax 0.674
+LaSmErTmLu_fluorite step  300  -25.598207 eV/cation  atomic fmax 0.226
+LaSmErTmLu_fluorite step  310  -25.598971 eV/cation  atomic fmax 0.319
+LaSmErTmLu_fluorite step  320  -25.599523 eV/cation  atomic fmax 0.249
+LaSmErTmLu_fluorite step  330  -25.600145 eV/cation  atomic fmax 0.257
+LaSmErTmLu_fluorite step  340  -25.600697 eV/cation  atomic fmax 0.109
+LaSmErTmLu_fluorite step  350  -25.600945 eV/cation  atomic fmax 0.110
+LaSmErTmLu_fluorite step  360  -25.601305 eV/cation  atomic fmax 0.150
+LaSmErTmLu_fluorite step  370  -25.601779 eV/cation  atomic fmax 0.324
+LaSmErTmLu_fluorite step  380  -25.602475 eV/cation  atomic fmax 0.147
+LaSmErTmLu_fluorite step  390  -25.602920 eV/cation  atomic fmax 0.158
+LaSmErTmLu_fluorite step  400  -25.603227 eV/cation  atomic fmax 0.101
+[7/18] relaxed LaSmErTmLu_fluorite: -25603.2 meV/cation  steps 400  atomic fmax 0.101  converged False
+[8/18] SQS YHoErTmLu_fluorite: 1375 atoms  cubic_5  obj=1.7162
+YHoErTmLu_fluorite step    0  -24.681957 eV/cation  atomic fmax 7.306
+YHoErTmLu_fluorite step   10  -25.634746 eV/cation  atomic fmax 1.110
+YHoErTmLu_fluorite step   20  -25.694016 eV/cation  atomic fmax 0.902
+YHoErTmLu_fluorite step   30  -25.725586 eV/cation  atomic fmax 0.891
+YHoErTmLu_fluorite step   40  -25.745129 eV/cation  atomic fmax 0.579
+YHoErTmLu_fluorite step   50  -25.758937 eV/cation  atomic fmax 0.662
+YHoErTmLu_fluorite step   60  -25.768221 eV/cation  atomic fmax 0.522
+YHoErTmLu_fluorite step   70  -25.776201 eV/cation  atomic fmax 0.656
+YHoErTmLu_fluorite step   80  -25.785172 eV/cation  atomic fmax 0.420
+YHoErTmLu_fluorite step   90  -25.791193 eV/cation  atomic fmax 0.357
+YHoErTmLu_fluorite step  100  -25.796689 eV/cation  atomic fmax 0.536
+YHoErTmLu_fluorite step  110  -25.800715 eV/cation  atomic fmax 0.573
+YHoErTmLu_fluorite step  120  -25.805275 eV/cation  atomic fmax 0.685
+YHoErTmLu_fluorite step  130  -25.810689 eV/cation  atomic fmax 0.741
+YHoErTmLu_fluorite step  140  -25.814789 eV/cation  atomic fmax 0.422
+YHoErTmLu_fluorite step  150  -25.817668 eV/cation  atomic fmax 0.391
+YHoErTmLu_fluorite step  160  -25.820449 eV/cation  atomic fmax 0.518
+YHoErTmLu_fluorite step  170  -25.823994 eV/cation  atomic fmax 0.462
+YHoErTmLu_fluorite step  180  -25.825926 eV/cation  atomic fmax 0.310
+YHoErTmLu_fluorite step  190  -25.827242 eV/cation  atomic fmax 0.509
+YHoErTmLu_fluorite step  200  -25.831787 eV/cation  atomic fmax 0.544
+YHoErTmLu_fluorite step  210  -25.834586 eV/cation  atomic fmax 0.313
+YHoErTmLu_fluorite step  220  -25.836150 eV/cation  atomic fmax 0.184
+YHoErTmLu_fluorite step  230  -25.837232 eV/cation  atomic fmax 0.426
+YHoErTmLu_fluorite step  240  -25.838350 eV/cation  atomic fmax 0.255
+YHoErTmLu_fluorite step  250  -25.838840 eV/cation  atomic fmax 0.097
+YHoErTmLu_fluorite step  260  -25.839072 eV/cation  atomic fmax 0.088
+YHoErTmLu_fluorite step  270  -25.839203 eV/cation  atomic fmax 0.071
+[8/18] relaxed YHoErTmLu_fluorite: -25839.3 meV/cation  steps 277  atomic fmax 0.048  converged True
+[9/18] SQS YLaGdTmLu_fluorite: 1375 atoms  cubic_5  obj=1.6959
+YLaGdTmLu_fluorite step    0  -25.455545 eV/cation  atomic fmax 7.398
+YLaGdTmLu_fluorite step   10  -26.525928 eV/cation  atomic fmax 1.488
+YLaGdTmLu_fluorite step   20  -26.590148 eV/cation  atomic fmax 0.654
+YLaGdTmLu_fluorite step   30  -26.621340 eV/cation  atomic fmax 0.924
+YLaGdTmLu_fluorite step   40  -26.643420 eV/cation  atomic fmax 0.681
+YLaGdTmLu_fluorite step   50  -26.655355 eV/cation  atomic fmax 0.519
+YLaGdTmLu_fluorite step   60  -26.664094 eV/cation  atomic fmax 0.346
+YLaGdTmLu_fluorite step   70  -26.671811 eV/cation  atomic fmax 0.446
+YLaGdTmLu_fluorite step   80  -26.680922 eV/cation  atomic fmax 0.742
+YLaGdTmLu_fluorite step   90  -26.690787 eV/cation  atomic fmax 0.658
+YLaGdTmLu_fluorite step  100  -26.701617 eV/cation  atomic fmax 0.574
+YLaGdTmLu_fluorite step  110  -26.707703 eV/cation  atomic fmax 0.366
+YLaGdTmLu_fluorite step  120  -26.711980 eV/cation  atomic fmax 0.247
+YLaGdTmLu_fluorite step  130  -26.714473 eV/cation  atomic fmax 0.235
+YLaGdTmLu_fluorite step  140  -26.716828 eV/cation  atomic fmax 0.347
+YLaGdTmLu_fluorite step  150  -26.721451 eV/cation  atomic fmax 0.443
+YLaGdTmLu_fluorite step  160  -26.725592 eV/cation  atomic fmax 0.367
+YLaGdTmLu_fluorite step  170  -26.728338 eV/cation  atomic fmax 0.643
+YLaGdTmLu_fluorite step  180  -26.731330 eV/cation  atomic fmax 0.576
+YLaGdTmLu_fluorite step  190  -26.732982 eV/cation  atomic fmax 0.549
+YLaGdTmLu_fluorite step  200  -26.735705 eV/cation  atomic fmax 0.468
+YLaGdTmLu_fluorite step  210  -26.738654 eV/cation  atomic fmax 0.319
+YLaGdTmLu_fluorite step  220  -26.741084 eV/cation  atomic fmax 0.298
+YLaGdTmLu_fluorite step  230  -26.743113 eV/cation  atomic fmax 0.724
+YLaGdTmLu_fluorite step  240  -26.746352 eV/cation  atomic fmax 0.450
+YLaGdTmLu_fluorite step  250  -26.749094 eV/cation  atomic fmax 0.338
+YLaGdTmLu_fluorite step  260  -26.750244 eV/cation  atomic fmax 0.161
+YLaGdTmLu_fluorite step  270  -26.750752 eV/cation  atomic fmax 0.091
+YLaGdTmLu_fluorite step  280  -26.751037 eV/cation  atomic fmax 0.122
+YLaGdTmLu_fluorite step  290  -26.751287 eV/cation  atomic fmax 0.066
+YLaGdTmLu_fluorite step  300  -26.751516 eV/cation  atomic fmax 0.262
+YLaGdTmLu_fluorite step  310  -26.752879 eV/cation  atomic fmax 0.351
+YLaGdTmLu_fluorite step  320  -26.753934 eV/cation  atomic fmax 0.236
+YLaGdTmLu_fluorite step  330  -26.754320 eV/cation  atomic fmax 0.093
+[9/18] relaxed YLaGdTmLu_fluorite: -26754.4 meV/cation  steps 336  atomic fmax 0.044  converged True
+[10/18] SQS YLaSmTmLu_fluorite: 1375 atoms  cubic_5  obj=1.5301
+YLaSmTmLu_fluorite step    0  -24.473326 eV/cation  atomic fmax 7.997
+YLaSmTmLu_fluorite step   10  -25.550045 eV/cation  atomic fmax 1.729
+YLaSmTmLu_fluorite step   20  -25.625232 eV/cation  atomic fmax 0.920
+YLaSmTmLu_fluorite step   30  -25.660453 eV/cation  atomic fmax 0.754
+YLaSmTmLu_fluorite step   40  -25.683328 eV/cation  atomic fmax 0.742
+YLaSmTmLu_fluorite step   50  -25.698473 eV/cation  atomic fmax 0.909
+YLaSmTmLu_fluorite step   60  -25.708641 eV/cation  atomic fmax 0.698
+YLaSmTmLu_fluorite step   70  -25.717842 eV/cation  atomic fmax 0.545
+YLaSmTmLu_fluorite step   80  -25.728242 eV/cation  atomic fmax 0.672
+YLaSmTmLu_fluorite step   90  -25.735471 eV/cation  atomic fmax 0.691
+YLaSmTmLu_fluorite step  100  -25.745494 eV/cation  atomic fmax 1.160
+YLaSmTmLu_fluorite step  110  -25.753438 eV/cation  atomic fmax 0.478
+YLaSmTmLu_fluorite step  120  -25.758484 eV/cation  atomic fmax 0.354
+YLaSmTmLu_fluorite step  130  -25.762771 eV/cation  atomic fmax 0.368
+YLaSmTmLu_fluorite step  140  -25.766371 eV/cation  atomic fmax 0.232
+YLaSmTmLu_fluorite step  150  -25.769410 eV/cation  atomic fmax 0.457
+YLaSmTmLu_fluorite step  160  -25.772770 eV/cation  atomic fmax 0.373
+YLaSmTmLu_fluorite step  170  -25.775436 eV/cation  atomic fmax 0.267
+YLaSmTmLu_fluorite step  180  -25.777375 eV/cation  atomic fmax 0.259
+YLaSmTmLu_fluorite step  190  -25.779816 eV/cation  atomic fmax 0.361
+YLaSmTmLu_fluorite step  200  -25.781312 eV/cation  atomic fmax 0.171
+YLaSmTmLu_fluorite step  210  -25.782396 eV/cation  atomic fmax 0.152
+YLaSmTmLu_fluorite step  220  -25.783684 eV/cation  atomic fmax 0.177
+YLaSmTmLu_fluorite step  230  -25.784516 eV/cation  atomic fmax 0.265
+YLaSmTmLu_fluorite step  240  -25.785250 eV/cation  atomic fmax 0.125
+YLaSmTmLu_fluorite step  250  -25.785838 eV/cation  atomic fmax 0.273
+YLaSmTmLu_fluorite step  260  -25.787063 eV/cation  atomic fmax 0.249
+YLaSmTmLu_fluorite step  270  -25.787691 eV/cation  atomic fmax 0.156
+YLaSmTmLu_fluorite step  280  -25.788230 eV/cation  atomic fmax 0.143
+YLaSmTmLu_fluorite step  290  -25.788812 eV/cation  atomic fmax 0.724
+YLaSmTmLu_fluorite step  300  -25.790355 eV/cation  atomic fmax 0.402
+YLaSmTmLu_fluorite step  310  -25.791094 eV/cation  atomic fmax 0.172
+YLaSmTmLu_fluorite step  320  -25.791723 eV/cation  atomic fmax 0.211
+YLaSmTmLu_fluorite step  330  -25.792338 eV/cation  atomic fmax 0.109
+[10/18] relaxed YLaSmTmLu_fluorite: -25792.5 meV/cation  steps 338  atomic fmax 0.047  converged True
+[11/18] SQS LaSmErTmLu_pyrochlore: 1760 atoms  5x2x2  obj=0.8216
+LaSmErTmLu_pyrochlore step    0  -25.688977 eV/cation  atomic fmax 2.126
+LaSmErTmLu_pyrochlore step   10  -25.755515 eV/cation  atomic fmax 0.583
+LaSmErTmLu_pyrochlore step   20  -25.771689 eV/cation  atomic fmax 0.371
+LaSmErTmLu_pyrochlore step   30  -25.779944 eV/cation  atomic fmax 0.254
+LaSmErTmLu_pyrochlore step   40  -25.784323 eV/cation  atomic fmax 0.216
+LaSmErTmLu_pyrochlore step   50  -25.788092 eV/cation  atomic fmax 0.189
+LaSmErTmLu_pyrochlore step   60  -25.791055 eV/cation  atomic fmax 0.223
+LaSmErTmLu_pyrochlore step   70  -25.793857 eV/cation  atomic fmax 0.160
+LaSmErTmLu_pyrochlore step   80  -25.796021 eV/cation  atomic fmax 0.153
+LaSmErTmLu_pyrochlore step   90  -25.797958 eV/cation  atomic fmax 0.164
+LaSmErTmLu_pyrochlore step  100  -25.799597 eV/cation  atomic fmax 0.201
+LaSmErTmLu_pyrochlore step  110  -25.801047 eV/cation  atomic fmax 0.434
+LaSmErTmLu_pyrochlore step  120  -25.802505 eV/cation  atomic fmax 0.340
+LaSmErTmLu_pyrochlore step  130  -25.803302 eV/cation  atomic fmax 0.102
+LaSmErTmLu_pyrochlore step  140  -25.803696 eV/cation  atomic fmax 0.071
+[11/18] relaxed LaSmErTmLu_pyrochlore: -25803.9 meV/cation  steps 148  atomic fmax 0.050  converged True
+[12/18] SQS YHoErTmLu_pyrochlore: 1760 atoms  5x2x2  obj=0.8555
+YHoErTmLu_pyrochlore step    0  -25.809967 eV/cation  atomic fmax 1.130
+YHoErTmLu_pyrochlore step   10  -25.874533 eV/cation  atomic fmax 0.218
+YHoErTmLu_pyrochlore step   20  -25.884283 eV/cation  atomic fmax 0.434
+YHoErTmLu_pyrochlore step   30  -25.892999 eV/cation  atomic fmax 0.271
+YHoErTmLu_pyrochlore step   40  -25.899829 eV/cation  atomic fmax 0.213
+YHoErTmLu_pyrochlore step   50  -25.905020 eV/cation  atomic fmax 0.274
+YHoErTmLu_pyrochlore step   60  -25.908875 eV/cation  atomic fmax 0.194
+YHoErTmLu_pyrochlore step   70  -25.912091 eV/cation  atomic fmax 0.186
+YHoErTmLu_pyrochlore step   80  -25.914661 eV/cation  atomic fmax 0.204
+YHoErTmLu_pyrochlore step   90  -25.916827 eV/cation  atomic fmax 0.310
+YHoErTmLu_pyrochlore step  100  -25.918546 eV/cation  atomic fmax 0.559
+YHoErTmLu_pyrochlore step  110  -25.920322 eV/cation  atomic fmax 0.217
+YHoErTmLu_pyrochlore step  120  -25.921600 eV/cation  atomic fmax 0.540
+YHoErTmLu_pyrochlore step  130  -25.924680 eV/cation  atomic fmax 0.708
+YHoErTmLu_pyrochlore step  140  -25.926764 eV/cation  atomic fmax 0.578
+YHoErTmLu_pyrochlore step  150  -25.928534 eV/cation  atomic fmax 0.404
+YHoErTmLu_pyrochlore step  160  -25.930124 eV/cation  atomic fmax 0.378
+YHoErTmLu_pyrochlore step  170  -25.930975 eV/cation  atomic fmax 0.249
+YHoErTmLu_pyrochlore step  180  -25.931454 eV/cation  atomic fmax 0.102
+YHoErTmLu_pyrochlore step  190  -25.931851 eV/cation  atomic fmax 0.080
+[12/18] relaxed YHoErTmLu_pyrochlore: -25932.1 meV/cation  steps 199  atomic fmax 0.047  converged True
+[13/18] SQS YLaGdTmLu_pyrochlore: 1760 atoms  5x2x2  obj=0.8268
+YLaGdTmLu_pyrochlore step    0  -26.809964 eV/cation  atomic fmax 2.031
+YLaGdTmLu_pyrochlore step   10  -26.871655 eV/cation  atomic fmax 0.483
+YLaGdTmLu_pyrochlore step   20  -26.885870 eV/cation  atomic fmax 0.341
+YLaGdTmLu_pyrochlore step   30  -26.892682 eV/cation  atomic fmax 0.244
+YLaGdTmLu_pyrochlore step   40  -26.896991 eV/cation  atomic fmax 0.207
+YLaGdTmLu_pyrochlore step   50  -26.900513 eV/cation  atomic fmax 0.211
+YLaGdTmLu_pyrochlore step   60  -26.903458 eV/cation  atomic fmax 0.188
+YLaGdTmLu_pyrochlore step   70  -26.906018 eV/cation  atomic fmax 0.164
+YLaGdTmLu_pyrochlore step   80  -26.908295 eV/cation  atomic fmax 0.207
+YLaGdTmLu_pyrochlore step   90  -26.910461 eV/cation  atomic fmax 0.244
+YLaGdTmLu_pyrochlore step  100  -26.912555 eV/cation  atomic fmax 0.245
+YLaGdTmLu_pyrochlore step  110  -26.914575 eV/cation  atomic fmax 0.332
+YLaGdTmLu_pyrochlore step  120  -26.915683 eV/cation  atomic fmax 0.185
+YLaGdTmLu_pyrochlore step  130  -26.916660 eV/cation  atomic fmax 0.288
+YLaGdTmLu_pyrochlore step  140  -26.917688 eV/cation  atomic fmax 0.221
+YLaGdTmLu_pyrochlore step  150  -26.918228 eV/cation  atomic fmax 0.072
+YLaGdTmLu_pyrochlore step  160  -26.918433 eV/cation  atomic fmax 0.055
+YLaGdTmLu_pyrochlore step  170  -26.918585 eV/cation  atomic fmax 0.117
+YLaGdTmLu_pyrochlore step  180  -26.918787 eV/cation  atomic fmax 0.107
+YLaGdTmLu_pyrochlore step  190  -26.918976 eV/cation  atomic fmax 0.281
+YLaGdTmLu_pyrochlore step  200  -26.919208 eV/cation  atomic fmax 0.096
+YLaGdTmLu_pyrochlore step  210  -26.919333 eV/cation  atomic fmax 0.063
+[13/18] relaxed YLaGdTmLu_pyrochlore: -26919.3 meV/cation  steps 214  atomic fmax 0.049  converged True
+[14/18] SQS YLaSmTmLu_pyrochlore: 1760 atoms  5x2x2  obj=0.8008
+YLaSmTmLu_pyrochlore step    0  -25.879211 eV/cation  atomic fmax 2.063
+YLaSmTmLu_pyrochlore step   10  -25.940750 eV/cation  atomic fmax 0.662
+YLaSmTmLu_pyrochlore step   20  -25.954865 eV/cation  atomic fmax 0.357
+YLaSmTmLu_pyrochlore step   30  -25.961624 eV/cation  atomic fmax 0.251
+YLaSmTmLu_pyrochlore step   40  -25.966144 eV/cation  atomic fmax 0.248
+YLaSmTmLu_pyrochlore step   50  -25.969449 eV/cation  atomic fmax 0.201
+YLaSmTmLu_pyrochlore step   60  -25.972284 eV/cation  atomic fmax 0.200
+YLaSmTmLu_pyrochlore step   70  -25.975000 eV/cation  atomic fmax 0.192
+YLaSmTmLu_pyrochlore step   80  -25.977533 eV/cation  atomic fmax 0.312
+YLaSmTmLu_pyrochlore step   90  -25.979822 eV/cation  atomic fmax 0.270
+YLaSmTmLu_pyrochlore step  100  -25.981799 eV/cation  atomic fmax 0.151
+YLaSmTmLu_pyrochlore step  110  -25.983102 eV/cation  atomic fmax 0.121
+YLaSmTmLu_pyrochlore step  120  -25.983948 eV/cation  atomic fmax 0.148
+YLaSmTmLu_pyrochlore step  130  -25.984372 eV/cation  atomic fmax 0.065
+[14/18] relaxed YLaSmTmLu_pyrochlore: -25984.5 meV/cation  steps 138  atomic fmax 0.044  converged True
+[15/18] SQS fragLaSmEr_pyrochlore: 2376 atoms  cubic_3  obj=0.0521
+fragLaSmEr_pyrochlore step    0  -25.777280 eV/cation  atomic fmax 1.665
+fragLaSmEr_pyrochlore step   10  -25.816763 eV/cation  atomic fmax 0.586
+fragLaSmEr_pyrochlore step   20  -25.828817 eV/cation  atomic fmax 0.291
+fragLaSmEr_pyrochlore step   30  -25.834305 eV/cation  atomic fmax 0.274
+fragLaSmEr_pyrochlore step   40  -25.837787 eV/cation  atomic fmax 0.236
+fragLaSmEr_pyrochlore step   50  -25.840976 eV/cation  atomic fmax 0.207
+fragLaSmEr_pyrochlore step   60  -25.844173 eV/cation  atomic fmax 0.222
+fragLaSmEr_pyrochlore step   70  -25.846757 eV/cation  atomic fmax 0.242
+fragLaSmEr_pyrochlore step   80  -25.848877 eV/cation  atomic fmax 0.218
+fragLaSmEr_pyrochlore step   90  -25.850706 eV/cation  atomic fmax 0.214
+fragLaSmEr_pyrochlore step  100  -25.852290 eV/cation  atomic fmax 0.201
+fragLaSmEr_pyrochlore step  110  -25.853726 eV/cation  atomic fmax 0.299
+fragLaSmEr_pyrochlore step  120  -25.855051 eV/cation  atomic fmax 0.249
+fragLaSmEr_pyrochlore step  130  -25.856163 eV/cation  atomic fmax 0.130
+fragLaSmEr_pyrochlore step  140  -25.857153 eV/cation  atomic fmax 0.135
+fragLaSmEr_pyrochlore step  150  -25.857996 eV/cation  atomic fmax 0.111
+fragLaSmEr_pyrochlore step  160  -25.858864 eV/cation  atomic fmax 0.076
+fragLaSmEr_pyrochlore step  170  -25.859217 eV/cation  atomic fmax 0.052
+[15/18] relaxed fragLaSmEr_pyrochlore: -25859.3 meV/cation  steps 174  atomic fmax 0.043  converged True
+[16/18] SQS fragYHoEr_pyrochlore: 2376 atoms  cubic_3  obj=0.0451
+fragYHoEr_pyrochlore step    0  -25.968280 eV/cation  atomic fmax 0.983
+fragYHoEr_pyrochlore step   10  -26.018876 eV/cation  atomic fmax 0.189
+fragYHoEr_pyrochlore step   20  -26.024321 eV/cation  atomic fmax 0.368
+fragYHoEr_pyrochlore step   30  -26.031684 eV/cation  atomic fmax 0.295
+fragYHoEr_pyrochlore step   40  -26.037392 eV/cation  atomic fmax 0.285
+fragYHoEr_pyrochlore step   50  -26.041988 eV/cation  atomic fmax 0.235
+fragYHoEr_pyrochlore step   60  -26.045514 eV/cation  atomic fmax 0.180
+fragYHoEr_pyrochlore step   70  -26.048150 eV/cation  atomic fmax 0.186
+fragYHoEr_pyrochlore step   80  -26.050135 eV/cation  atomic fmax 0.193
+fragYHoEr_pyrochlore step   90  -26.051776 eV/cation  atomic fmax 0.137
+fragYHoEr_pyrochlore step  100  -26.053103 eV/cation  atomic fmax 0.108
+fragYHoEr_pyrochlore step  110  -26.054226 eV/cation  atomic fmax 0.106
+fragYHoEr_pyrochlore step  120  -26.055174 eV/cation  atomic fmax 0.298
+fragYHoEr_pyrochlore step  130  -26.056417 eV/cation  atomic fmax 0.536
+fragYHoEr_pyrochlore step  140  -26.057391 eV/cation  atomic fmax 0.190
+fragYHoEr_pyrochlore step  150  -26.057658 eV/cation  atomic fmax 0.097
+fragYHoEr_pyrochlore step  160  -26.057868 eV/cation  atomic fmax 0.060
+[16/18] relaxed fragYHoEr_pyrochlore: -26057.9 meV/cation  steps 164  atomic fmax 0.044  converged True
+[17/18] SQS fragYLaGd_pyrochlore: 2376 atoms  cubic_3  obj=0.0434
+fragYLaGd_pyrochlore step    0  -27.649853 eV/cation  atomic fmax 1.404
+fragYLaGd_pyrochlore step   10  -27.679547 eV/cation  atomic fmax 0.420
+fragYLaGd_pyrochlore step   20  -27.687665 eV/cation  atomic fmax 0.244
+fragYLaGd_pyrochlore step   30  -27.691763 eV/cation  atomic fmax 0.211
+fragYLaGd_pyrochlore step   40  -27.694738 eV/cation  atomic fmax 0.190
+fragYLaGd_pyrochlore step   50  -27.697189 eV/cation  atomic fmax 0.211
+fragYLaGd_pyrochlore step   60  -27.699524 eV/cation  atomic fmax 0.178
+fragYLaGd_pyrochlore step   70  -27.701502 eV/cation  atomic fmax 0.241
+fragYLaGd_pyrochlore step   80  -27.703177 eV/cation  atomic fmax 0.187
+fragYLaGd_pyrochlore step   90  -27.704739 eV/cation  atomic fmax 0.210
+fragYLaGd_pyrochlore step  100  -27.706161 eV/cation  atomic fmax 0.177
+fragYLaGd_pyrochlore step  110  -27.707463 eV/cation  atomic fmax 0.203
+fragYLaGd_pyrochlore step  120  -27.708582 eV/cation  atomic fmax 0.156
+fragYLaGd_pyrochlore step  130  -27.709626 eV/cation  atomic fmax 0.149
+fragYLaGd_pyrochlore step  140  -27.710458 eV/cation  atomic fmax 0.117
+fragYLaGd_pyrochlore step  150  -27.711349 eV/cation  atomic fmax 0.080
+fragYLaGd_pyrochlore step  160  -27.711812 eV/cation  atomic fmax 0.061
+[17/18] relaxed fragYLaGd_pyrochlore: -27711.9 meV/cation  steps 164  atomic fmax 0.049  converged True
+[18/18] SQS fragYLaSm_pyrochlore: 2376 atoms  cubic_3  obj=0.0503
+fragYLaSm_pyrochlore step    0  -26.099232 eV/cation  atomic fmax 1.352
+fragYLaSm_pyrochlore step   10  -26.125041 eV/cation  atomic fmax 0.422
+fragYLaSm_pyrochlore step   20  -26.132462 eV/cation  atomic fmax 0.265
+fragYLaSm_pyrochlore step   30  -26.136721 eV/cation  atomic fmax 0.194
+fragYLaSm_pyrochlore step   40  -26.139610 eV/cation  atomic fmax 0.177
+fragYLaSm_pyrochlore step   50  -26.142458 eV/cation  atomic fmax 0.201
+fragYLaSm_pyrochlore step   60  -26.145232 eV/cation  atomic fmax 0.242
+fragYLaSm_pyrochlore step   70  -26.147445 eV/cation  atomic fmax 0.228
+fragYLaSm_pyrochlore step   80  -26.149387 eV/cation  atomic fmax 0.201
+fragYLaSm_pyrochlore step   90  -26.151057 eV/cation  atomic fmax 0.256
+fragYLaSm_pyrochlore step  100  -26.152552 eV/cation  atomic fmax 0.220
+fragYLaSm_pyrochlore step  110  -26.153847 eV/cation  atomic fmax 0.174
+fragYLaSm_pyrochlore step  120  -26.155079 eV/cation  atomic fmax 0.173
+fragYLaSm_pyrochlore step  130  -26.156151 eV/cation  atomic fmax 0.146
+fragYLaSm_pyrochlore step  140  -26.157125 eV/cation  atomic fmax 0.130
+fragYLaSm_pyrochlore step  150  -26.157995 eV/cation  atomic fmax 0.130
+fragYLaSm_pyrochlore step  160  -26.158841 eV/cation  atomic fmax 0.062
+[18/18] relaxed fragYLaSm_pyrochlore: -26158.9 meV/cation  steps 162  atomic fmax 0.048  converged True
+YHoErTmLu 2+3: dE_PF=-54.3 meV/cation
+YHoErTmLu 3+2: dE_PF=-30.4 meV/cation
+LaSmErTmLu 2+3: dE_PF=-47.4 meV/cation
+LaSmErTmLu 3+2: dE_PF=-21.4 meV/cation
+YLaGdTmLu 2+3: dE_PF=-72.0 meV/cation
+YLaGdTmLu 3+2: dE_PF=-25.3 meV/cation
+YLaSmTmLu 2+3: dE_PF=-69.7 meV/cation
+YLaSmTmLu 3+2: dE_PF=-22.3 meV/cation
+Wrote F:\cursor_project\cursor_project\SQS_MACE\outputs\a2b2o7_subtask11\figures\fig4_tie4_cubic_dE.png

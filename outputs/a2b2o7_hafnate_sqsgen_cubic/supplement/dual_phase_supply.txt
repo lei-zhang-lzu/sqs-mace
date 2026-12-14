@@ -1,0 +1,30 @@
+Supplementary figures for the cubic dual-phase SQS
+(LaSmGdYLu)2Hf2O7, two separate crystals.
+
+2+3 = pyrochlore (LaSm)2Hf2O7 + fluorite (YGdLu)2Hf2O7
+3+2 = pyrochlore (LaSmGd)2Hf2O7 + fluorite (YLu)2Hf2O7
+
+Figure numbers follow Wolff-Goodrich, MSMSE 23 (2015) 055001.
+Energies are a fixed-volume rigid-ion Buckingham model.
+
+S1  mixing enthalpy of the cells used for the dual phase
+S2  size convergence of the random mean
+S3  SQS against the same-size random histogram
+S4  absolute gap between SQS and that random mean
+S5  unrelaxed cell and the scaled ionic displacement
+S6  A-site pair-correlation error, 704 atoms versus 88 atoms
+S7  RE-O radial distribution after relaxation
+
+Figure S1. Mixing enthalpy per cation of the four cells used here. dH = E - sum (cation fraction x end-member energy). Volume is fixed. Blue: same-size random mean. Orange: SQS. (LaSm) 704 atoms: -26 and -32 kJ/mol.  (YGdLu) 3x3x3: 93 and 54. (LaSmGd) 2376 atoms: both -47.  (YLu) 3x3x3: 0.6 and -137.
+
+Figure S2. Running mean of the relaxed random energy. Left: (YLu)2Hf2O7 fluorite, relative to the 5x5x5 mean. The 2x2x2 mean stays about 400 kJ/mol per cation below the 5x5x5 mean. Right: (LaSm)2Hf2O7 pyrochlore, relative to the 2x2x2 mean. The 88-atom mean stays about 130 kJ/mol per cation below the 704-atom mean.
+
+Figure S3. Same-size random cells, as energy minus their own mean. The orange mark is the SQS. A mark outside the random range is off scale. (LaSm) 704-atom SQS is 6 kJ/mol below its mean. (YGdLu) SQS is 39 kJ/mol below its mean. (LaSmGd) SQS is 0.1 kJ/mol above its mean. (YLu) 324-site SQS is 137 kJ/mol below its mean.
+
+Figure S4. Absolute gap between the SQS and the same-size random mean. Left: (YLu)2Hf2O7, 69 kJ/mol for 96 sites and 137 kJ/mol for 324 sites. Right: (LaSm)2Hf2O7, 26 kJ/mol for 88 atoms and 6 kJ/mol for 704 atoms. The 88-atom gap is the value stored with these figures.
+
+Figure S5. Dark spheres are the unrelaxed SQS. The pale tip is the displacement after relaxation, at the printed magnification. Cells above 500 atoms are cropped to one conventional-cell corner. Lines are cation-oxygen contacts shorter than 2.85 A.
+
+Figure S6. Pair-correlation error on the A site of relaxed (LaSm)2Hf2O7. The bar is error(704 atoms) minus error(88 atoms). Only the three A-A shells inside the 88-atom cell are compared. Blue means the 704-atom cell is closer to a random alloy. The shells at 6.66 A and 7.69 A are exactly zero.
+
+Figure S7. RE-O radial distribution after relaxation. Black is the same-size random mean. Orange is the SQS. Dashed lines are the ideal unrelaxed neighbor shells. Pyrochlore has two short RE-O distances. Fluorite has one first peak near 2.3 A.

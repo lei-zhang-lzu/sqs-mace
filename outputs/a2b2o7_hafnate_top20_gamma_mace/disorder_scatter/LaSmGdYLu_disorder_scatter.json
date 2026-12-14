@@ -1,0 +1,146 @@
+{
+  "model": "Klemens point-defect disorder (A-site only; B=Hf fixed)",
+  "formula": "(LaSmGdYLu)2Hf2O7",
+  "references": [
+    "Klemens P.G., Proc. Phys. Soc. A 68, 1113 (1955)",
+    "Project proxy: Gamma_M = sum x_i (1-M_i/Mbar)^2 (same as hafnate screen)"
+  ],
+  "assumptions": [
+    "Equimolar A-site occupation; scattering evaluated on A cations only.",
+    "tau_PD^{-1} proportional to Gamma_pd * omega^4; absolute kappa not computed.",
+    "Gamma_r is a size-mismatch proxy, not a fitted strain-field prefactor.",
+    "No phonon dispersion, no Umklapp, no phase-boundary Kapitza resistance."
+  ],
+  "parent": {
+    "label": "parent_LaSmGdYLu",
+    "metals": "La-Sm-Gd-Y-Lu",
+    "n_RE": 5,
+    "x": 0.2,
+    "mean_mass_u": 142.077622,
+    "mean_radius_cn8_A": 1.0575999999999999,
+    "delta_M_pct": 20.442414838406663,
+    "delta_r_pct": 5.821191856953385,
+    "gamma_M": 0.041789232442550894,
+    "gamma_r": 0.00338862746354604,
+    "gamma_pd": 0.045177859906096934,
+    "masses_u": {
+      "La": 138.90547,
+      "Sm": 150.36,
+      "Gd": 157.25,
+      "Y": 88.90584,
+      "Lu": 174.9668
+    },
+    "radii_cn8_A": {
+      "La": 1.16,
+      "Sm": 1.079,
+      "Gd": 1.053,
+      "Y": 1.019,
+      "Lu": 0.977
+    },
+    "term_M": {
+      "La": 9.96980387498576e-05,
+      "Sm": 0.0006796553367028196,
+      "Gd": 0.0022807933845206997,
+      "Y": 0.028011803267814273,
+      "Lu": 0.010717282414763244
+    },
+    "term_r": {
+      "La": 0.0018749384900245147,
+      "Sm": 8.188694294849711e-05,
+      "Gd": 3.783578724757904e-06,
+      "Y": 0.0002664168694111754,
+      "Lu": 0.0011616015824370953
+    }
+  },
+  "split_3p2_large": {
+    "label": "split3p2_large_LaSmGd",
+    "metals": "La-Sm-Gd",
+    "n_RE": 3,
+    "x": 0.3333333333333333,
+    "mean_mass_u": 148.83849,
+    "mean_radius_cn8_A": 1.097333333333333,
+    "delta_M_pct": 5.083367119222712,
+    "delta_r_pct": 4.152392000536283,
+    "gamma_M": 0.0025840621268794616,
+    "gamma_r": 0.001724235932611771,
+    "gamma_pd": 0.004308298059491233,
+    "masses_u": {
+      "La": 138.90547,
+      "Sm": 150.36,
+      "Gd": 157.25
+    },
+    "radii_cn8_A": {
+      "La": 1.16,
+      "Sm": 1.079,
+      "Gd": 1.053
+    },
+    "term_M": {
+      "La": 0.0014846047795979858,
+      "Sm": 3.483355959535715e-05,
+      "Gd": 0.0010646237876861184
+    },
+    "term_r": {
+      "La": 0.0010871132541694474,
+      "Sm": 9.304316415409836e-05,
+      "Gd": 0.000544079514288225
+    }
+  },
+  "split_3p2_small": {
+    "label": "split3p2_small_YLu",
+    "metals": "Y-Lu",
+    "n_RE": 2,
+    "x": 0.5,
+    "mean_mass_u": 131.93632,
+    "mean_radius_cn8_A": 0.998,
+    "delta_M_pct": 32.61458255012721,
+    "delta_r_pct": 2.104208416833658,
+    "gamma_M": 0.10637109949190625,
+    "gamma_r": 0.00044276930614736107,
+    "gamma_pd": 0.10681386879805362,
+    "masses_u": {
+      "Y": 88.90584,
+      "Lu": 174.9668
+    },
+    "radii_cn8_A": {
+      "Y": 1.019,
+      "Lu": 0.977
+    },
+    "term_M": {
+      "Y": 0.053185549745953124,
+      "Lu": 0.053185549745953124
+    },
+    "term_r": {
+      "Y": 0.00022138465307367937,
+      "Lu": 0.0002213846530736817
+    }
+  },
+  "split_3p2_weighted_half_avg": {
+    "label": "split3p2_weighted_half_avg",
+    "x_large": 0.6,
+    "gamma_M": 0.04409887707289018,
+    "gamma_r": 0.001211649282026007,
+    "gamma_pd": 0.045310526354916184,
+    "note": "Composition-weighted average of half-cell Gamma; not an interface term. Phase separation usually lowers on-site disorder relative to the five-element parent."
+  },
+  "relative_tau_PD_inv_vs_parent": {
+    "parent": 1.0,
+    "large_half": 0.09536303995908868,
+    "small_half": 2.3642967820978757,
+    "weighted_halves": 1.0029365368146035
+  },
+  "fan_rank": {
+    "n_fan": 123,
+    "rank_gamma_M": 40,
+    "gamma_M": 0.0417892324425508,
+    "rank_gamma_pd": 40,
+    "gamma_pd": 0.045177859906096796,
+    "gamma_r": 0.003388627463546
+  },
+  "verdict": {
+    "parent_gamma_M": 0.041789232442550894,
+    "parent_gamma_pd": 0.045177859906096934,
+    "weighted_halves_gamma_pd": 0.045310526354916184,
+    "ratio_halves_over_parent": 1.0029365368146035,
+    "interpretation_zh": "\u5355\u76f8 Gamma_pd\u0007pprox0.0452\uff1b3+2 \u52a0\u6743\u5e73\u5747\u0007pprox0.0453\uff08\u51e0\u4e4e\u76f8\u7b49\uff09\u3002\u65e0\u5e8f\u91cd\u5206\u914d\uff1aLaSmGd \u5f88\u5f31\uff080.0043\uff09\uff0cYLu \u5f88\u5f3a\uff080.1068\uff09\u3002\u4f53\u79ef\u52a0\u6743\u603b\u91cf\u4e0d\u589e\uff1b\u76f8\u5185\u90e8\u5f3a\u5ea6\u91cd\u5206\u5e03\u3002\u672a\u542b\u76f8\u754c\u3002"
+  }
+}

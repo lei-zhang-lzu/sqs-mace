@@ -1,0 +1,30 @@
+{
+  "YHoErYbLu|pyrochlore|d0.2500|relax=1": {
+    "energy_eV": -1017.6196882529543,
+    "e_per_cation_eV": -25.44049220632386,
+    "relaxed": true,
+    "n_steps_max": 80,
+    "cif_relaxed": "runs/smoke6/cifs/YHoErYbLu_pyrochlore_relaxed.cif"
+  },
+  "YHoErYbLu|fluorite|d0.2500|relax=1": {
+    "energy_eV": -1012.2280698201814,
+    "e_per_cation_eV": -25.305701745504535,
+    "relaxed": true,
+    "n_steps_max": 80,
+    "cif_relaxed": "runs/smoke6/cifs/YHoErYbLu_fluorite_relaxed.cif"
+  },
+  "LaSmGdYLu|pyrochlore|d0.2500|relax=1": {
+    "energy_eV": -1077.1713348481214,
+    "e_per_cation_eV": -26.929283371203034,
+    "relaxed": true,
+    "n_steps_max": 80,
+    "cif_relaxed": "runs/smoke6/cifs/LaSmGdYLu_pyrochlore_relaxed.cif"
+  },
+  "LaSmGdYLu|fluorite|d0.2500|relax=1": {
+    "energy_eV": -1067.784829874846,
+    "e_per_cation_eV": -26.694620746871152,
+    "relaxed": true,
+    "n_steps_max": 80,
+    "cif_relaxed": "runs/smoke6/cifs/LaSmGdYLu_fluorite_relaxed.cif"
+  }
+}
